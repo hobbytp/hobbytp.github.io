@@ -2191,6 +2191,60 @@
         "Fixed API key handling for the 21st.dev Magic MCP server using `TWENTY_FIRST_API_KEY`.",
         "Made Sequential and Context7 MCP references conditional in command files."
       ]
+    },
+    "esengine/estella@v0.120.0": {
+      "tag": "v0.120.0",
+      "highlights": [
+        "Added - Action games get their feel from fields, not code. A ThirdPersonController forgives a jump pressed just before landing (jumpBuffer) or just after walkin"
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.12.0": {
+      "tag": "skill-v4.12.0",
+      "highlights": [
+        "**Engine 0.1.32.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs."
+      ]
+    },
+    "glanderness/beeftv@v2.6.0": {
+      "tag": "v2.6.0",
+      "highlights": [
+        "- 画布时间线升级顶栏一等入口、本机原生 FFmpeg 合成与视频行内精确裁剪（683、685、689）：在画布顶栏直接提供「时间线」入口（空画布也可随时打开编排与预览），成片合成默认切换为本机后端原生 FFmpeg 渲染并直接绑定回画布，免去浏览器端导出再二次上传；补齐画幅比例切换、片段分割、独立音画轨道与音量调节、"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.11": {
+      "tag": "v2.100.11",
+      "highlights": [
+        "Add macOS menu bar-only mode",
+        "Show interrupted WebSocket response delivery",
+        "Expand seeded models and allow Claude models",
+        "Relay Codex host tools and multimodal conversation history"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.160": {
+      "tag": "v0.9.160",
+      "highlights": [
+        "On Pi, a pi agent host: orca line in the sheet runs each agent as an interactive pi in its own tab of the session's [Orca](https://github.com/stablyai/orca) wor"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.29.3": {
+      "tag": "v3.29.3",
+      "highlights": [
+        "@Eapp1e added the plan and progress log checks and the multi-turn shell and PowerShell tests (PR #397).",
+        "@YruLoz added phase-budget renewal, preserved worker ledger progress and covered reopened phases (PR #396)."
+      ]
+    },
+    "garrytan/gbrain@v0.60.781.0": {
+      "tag": "v0.60.781.0",
+      "highlights": [
+        "Shared skills: a file under skills/conventions/ has one copy for every skill that holds it.",
+        "Google contact pages now carry only the addresses and phones on the contact card itself."
+      ]
+    },
+    "openclaw/openclaw@v2026.11.11": {
+      "tag": "v2026.11.11",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
     }
   }
 }
