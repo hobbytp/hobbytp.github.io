@@ -2245,6 +2245,41 @@
         "[Release notes]( — formatted for people.",
         "[Changelog]( — plain Markdown for AI agents and tools."
       ]
+    },
+    "graphicle-ai/graphicle@v0.1.20": {
+      "tag": "v0.1.20",
+      "highlights": [
+        "Indexing a repository no longer looks at a path on another machine",
+        "every shared reader (file checks, path resolution, the source",
+        "a symbolic link to another machine is not followed, unless the path",
+        "a shell script's paths must also stay inside the folder being"
+      ]
+    },
+    "glanderness/beeftv@v2.6.2": {
+      "tag": "v2.6.2",
+      "highlights": [
+        "代码清理与仓库质量门禁加固（#710–#716）：清理旧版剪辑插件残留模块与未用依赖，补齐第三方开源许可审计与只读仓库卫生检查并接入 CI 质量门禁，同步更新代码地图与公开文档。"
+      ]
+    },
+    "garrytan/gbrain@v0.60.785.0": {
+      "tag": "v0.60.785.0",
+      "highlights": [
+        "The nightly race hunt (every Postgres-arm test file, at least 3 times) may now use up to 36 shards of 55 minutes instead of 24, so the 971 files it covers run again instead o"
+      ]
+    },
+    "openclaw/openclaw@v2026.11.12": {
+      "tag": "v2026.11.12",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.0.1": {
+      "tag": "v7.0.1",
+      "highlights": [
+        "**Spec-folder folding.** Count `Requirements` lines (and preserve `CAP-` source references) without a list marker when folding pre-release spec folders during migration ([#3305](",
+        "**README & docs visual system.** Refresh the v7 README banner and delivery-loop overview diagram (including the docs-site SVG) onto the shared visual system ([#3302]("
+      ]
     }
   }
 }

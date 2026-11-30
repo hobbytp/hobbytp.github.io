@@ -1,9 +1,9 @@
 {
-  "week": "2026-W48",
-  "date": "2026-11-23",
-  "title": "AI 开源项目周报 (2026-W48)：estella、openmotion、wrong-notebook 等新锐项目入库与生态追踪",
-  "description": "汇总 2026-W48 周期内 @hobbytp GitHub Stars 最新收录的 AI 开源项目（estella、openmotion、wrong-notebook 等）、核心框架版本迭代要点与 CHAOSS 健康度追踪。",
-  "url": "/zh/projects/weekly/2026-w48/",
+  "week": "2026-W49",
+  "date": "2026-11-30",
+  "title": "AI 开源项目周报 (2026-W49)：estella、openmotion、wrong-notebook 等新锐项目入库与生态追踪",
+  "description": "汇总 2026-W49 周期内 @hobbytp GitHub Stars 最新收录的 AI 开源项目（estella、openmotion、wrong-notebook 等）、核心框架版本迭代要点与 CHAOSS 健康度追踪。",
+  "url": "/zh/projects/weekly/2026-w49/",
   "newly_starred_sample": [
     "estella",
     "openmotion",
@@ -11,8 +11,8 @@
     "modern-web-guidance-src"
   ],
   "release_sample": [
-    "pstack-claude v0.9.151",
-    "openclaw v2026.11.7",
-    "OpenResearch v0.2.30"
+    "BMAD-METHOD v7.0.1",
+    "graphicle v0.1.20",
+    "BeefTV v2.6.2"
   ]
 }
