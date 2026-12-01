@@ -2280,6 +2280,113 @@
         "**Spec-folder folding.** Count `Requirements` lines (and preserve `CAP-` source references) without a list marker when folding pre-release spec folders during migration ([#3305](",
         "**README & docs visual system.** Refresh the v7 README banner and delivery-loop overview diagram (including the docs-site SVG) onto the shared visual system ([#3302]("
       ]
+    },
+    "esengine/estella@v0.121.1": {
+      "tag": "v0.121.1",
+      "highlights": [
+        "Fixed - Foliage, terrain collision and other chunked content no longer stop building when a gated plugin asks for it first. chunksOf called inside the build of "
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.12.1": {
+      "tag": "skill-v4.12.1",
+      "highlights": [
+        "**Engine 0.1.33.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs."
+      ]
+    },
+    "googlechrome/modern-web-guidance@v1.0.3": {
+      "tag": "v1.0.3",
+      "highlights": [
+        "Updated the **[dialog]( guide to correct the WCAG 2.4.11 guidance for non-modal dialogs, which must not completely obscure focused elements.",
+        "Updated the **[improve-next-page-load-performance]("
+      ]
+    },
+    "glanderness/beeftv@v2.6.3": {
+      "tag": "v2.6.3",
+      "highlights": [
+        "代码与结构清理（#720、#724）：移除已退役的独立创作历史页、语音原型测试页及冗余样式与封装，进一步收紧结构与死代码预算。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.12": {
+      "tag": "v2.100.12",
+      "highlights": [
+        "Include provider, model, and account label in upstream failure warning",
+        "Refresh RunAPI placement, referral link and runapi.host base URL",
+        "Opt in to a retryable replay-refusal status (carry #9199)",
+        "Named accounts, live ACP model discovery, and per-model reasoning levels (carry #9166 #9167 #9168)"
+      ]
+    },
+    "volcengine/openviking@v0.5.7": {
+      "tag": "v0.5.7",
+      "highlights": [
+        "**记忆与隐私能力升级**：支持基于多轨迹结构化证据提炼经验记忆（[#7957]( Compile 状态（[#8292]( Betterleaks 与 OpenViking Key 检测（[#8585](",
+        "**核心性能与稳定性修复**：",
+        "递归删除改为 URI 范围清理并跳过不必要的记忆引用扫描，大幅降低大目录删除开销（[#8190](",
+        "`grep` 正则匹配迁移至 Rust（[#8289]( 验签迁移至 PyJWT（[#8330]("
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.161": {
+      "tag": "v0.9.161",
+      "highlights": [
+        "On Pi with pi agent host: t3, a steer that T3 Code does not answer now gives up after ten times the kill grace, 50 seconds by default. The run then goes on, and"
+      ]
+    },
+    "tt-a1i/archify@v3.3.3": {
+      "tag": "v3.3.3",
+      "highlights": [
+        "chore: sync main (v3.3.2 promotion and CI fixes) back into dev",
+        "fix(code-analysis): preserve reports across failed publication",
+        "docs(site): fact-check the agent-diagrams guide against v3.3.2",
+        "docs(site): fact-check the agent-diagrams guide against v3.3.2 (main)"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.65": {
+      "tag": "v6.19.65",
+      "highlights": [
+        "patch: Check vendor installer downloads and keep tests off real downloads"
+      ]
+    },
+    "garrytan/gbrain@v0.60.791.0": {
+      "tag": "v0.60.791.0",
+      "highlights": [
+        "gbrain skillify scaffold now picks its folder the way gbrain skills save-dir does."
+      ]
+    },
+    "openclaw/openclaw@v2026.11.13": {
+      "tag": "v2026.11.13",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.2": {
+      "tag": "@upstash/context7-mcp@4.9.2",
+      "highlights": [
+        "Patch Changes - 1783909: While a library's source is being indexed, the code tools answer with an MCP task for clients that declare the Tasks extension (io.mode"
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.1.0": {
+      "tag": "v7.1.0",
+      "highlights": [
+        "**Cross-skill rules (`rules.toml` / `rules.user.toml`), unified `bmad-customize`, and `--check` validation.** Teams and individuals can apply shared `[agen"
+      ]
+    },
+    "anthropics/claude-code@v2.1.333": {
+      "tag": "v2.1.333",
+      "highlights": [
+        "Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch",
+        "Added the ability for Claude to stop one running agent of a workflow while the others continue",
+        "Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit",
+        "Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together"
+      ]
+    },
+    "agentgateway/agentgateway@v1.8.0": {
+      "tag": "v1.8.0",
+      "highlights": [
+        "Bedrock now uses the native endpoints by default, which need different IAM permissions.",
+        "The default user identity now prefers the JWT email.",
+        "`passthrough` on a model again forces passthrough for every path.",
+        "`cr.agentgateway.dev/agentgateway:v1.8.0`"
+      ]
     }
   }
 }
