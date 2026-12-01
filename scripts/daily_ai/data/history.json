@@ -1,595 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/introducing-shirudo",
-    "title": "openai and cisco introduce shirudo",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "title": "connected intelligence for in house legal",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "title": "richpanel helps companies automate 50 of support in 30 days",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-    "title": "finding faster quantum algorithms with agents and formal verification",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-    "title": "a more tailored google search that s uniquely yours",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/blog/allenai/robotrack",
-    "title": "robotrack point tracking for real world robotic manipulation",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/blog/agentic-evals",
-    "title": "how to build and maintain an agentic evaluation",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
-    "title": "anthropic launches claude ship letting ai agents review fix and approve code changes",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
-    "title": "supertake raises 20m to let ai agents turn your market predictions into stock portfolios",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal",
-    "title": "elon musk and others rejoice as jensen huang is reinstated at nvidia amid scandal",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist",
-    "title": "megaspeed the company at the center of the jensen huang scandal appears headed for a us blacklist",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq",
-    "title": "nvidia employees greet jensen huang like a hero as he returns to company s hq",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
-    "title": "google search s ai mode can now tap into drive and wallet for more personalized responses",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo",
-    "title": "jensen huang scheduled to testify next week in senate following reinstatement as nvidia ceo",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips",
-    "title": "amazon snaps up decart s ai optimization tech for 7 5b as it prepares to sell trainium chips",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet",
-    "title": "jensen huang isn t out of the woods yet",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return",
-    "title": "trump reportedly called into nvidia board meeting to advocate for huang s return",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-    "title": "trump engineered a risky comeback for jensen huang",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-    "title": "nvidia ceo jensen huang is back what happens next",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-    "title": "welcome to elite impunity jensen huang",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-    "title": "ai data centers throw another wrench into chaotic un climate talks",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-    "title": "claude ai can review pull requests and ship fixes on its own now",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-    "title": "how jensen huang ended up as nvidia ceo again",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-    "title": "nothing s upcoming ear note is a pair of earbuds with ai transcription",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-    "title": "oregon and virginia sue spacex over grok s porn deepfakes",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-    "title": "white house brags that trump was totally involved in getting jensen reinstated",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-    "title": "tech leaders are celebrating jensen huang s return",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512370.html",
-    "title": "google cloud 出海峰会报名开启",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512362.html",
-    "title": "业界首提 端侧超节点 让端侧ai组队计算 ai效率暴涨270 不用换芯片或模型",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512354.html",
-    "title": "文心 5 5 flash preview正式开源 采用 apache 2 0 协议",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512348.html",
-    "title": "八年研发 首搭方程豹钛9 全球首个折叠方向盘量产上车",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512343.html",
-    "title": "巴新总理见证 仰望u8交付巴布亚新几内亚市场",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512329.html",
-    "title": "报名从速 来meet2027 听ai前沿实践者交出 判断",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512330.html",
-    "title": "蚂蚁oceanbase发布湖库一体ai数据平台oceanlake 核心引擎向全球开源",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512305.html",
-    "title": "释放ai与出海强预期 近1500人参与亿邦产业互联网年会暨首届产业智能体大会",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512297.html",
-    "title": "得agent开发者 得天下 70 技术大咖共探ai技术演进与生态变革 2026奇点智能技术大会圆满收官",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/11/512264.html",
-    "title": "具身行业 终于等来了自己的通用智能时刻",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.investing.com/news/stock-market-news/anthropic-launches-claude-ship-to-help-developers-ship-code-faster-5046300",
-    "title": "anthropic launches claude ship to help developers ship code faster",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.helpnetsecurity.com/2026/11/24/cisco-openai-shirudo",
-    "title": "linux patches can take weeks and openai and cisco built shirudo",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://emergent.sh/learn/qwen-vs-gemini",
-    "title": "qwen vs gemini benchmarks pricing coding emergent",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/30Lcp5K4Yzo",
-    "title": "openai releases gpt 6 2 in chatgpt for everyday conversations",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.prnewswire.com/apac/news-releases/cohesity-joins-openai-daybreak-defense-network-to-strengthen-product-security-302948733.html",
-    "title": "cohesity joins openai daybreak defense network to strengthen",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.digitaltoday.co.kr/en/view/129891/anthropic-launches-claude-ship-beta-to-automate-code-review-and-approvals",
-    "title": "anthropic launches claude ship beta to automate code review and",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "title": "openai and cisco unveil ai assisted linux security tool to block",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://jobs.a16z.com/company/openai",
-    "title": "openai andreessen horowitz a16z jobs",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-    "title": "inference optimisation skill",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/pierridotite/mobile-agent-testers",
-    "title": "mobile agent testers",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/TegevoXi39/ccu-tool",
-    "title": "ccu tool",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/SodovaFo7/claude-code-unlimited",
-    "title": "claude code unlimited",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/mankidev/antialgorithm",
-    "title": "antialgorithm",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/lbc9168/antigravity-codex-worker",
-    "title": "antigravity codex worker",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
-    "title": "gemini config checker",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
-    "title": "inclusionai ling 3 2 air",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
-    "title": "inclusionai lingsante 3 1 flash",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://hermitcrm.io",
-    "title": "hermit crm free open source crm for solopreneurs",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
-    "title": "amodei reportedly suggested games could pacify masses after ai took their jobs 2015",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-    "title": "nariq bf16 level qwen3 8 27b in a 10 gb file",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50600771",
-    "title": "ask hn are the trades a safe career transition",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://z.ai/blog/glm-5.4",
-    "title": "glm 5 4 toward generalized coding with our first loop transformer",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://github.com/mjwsolo/localcode",
-    "title": "localcode open source agentic coding on your mac with one command",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.29897",
-    "title": "motion mamba 2 0 autoregressive diffusion mamba for long horizon humanoid control",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.31201",
-    "title": "embo harness towards understanding frontier model as policy harness",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.30013",
-    "title": "3agamefactory motion agentic rigging and reliable complex motion generation for diverse 3d assets",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.26389",
-    "title": "videcide teaching video diffusion models to reason and plan step by step",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.30989",
-    "title": "worldleague benchmarking physical agency",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.28202",
-    "title": "autopilot a visual agent harness for real time gameplay",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.30662",
-    "title": "wemm ecom advancing multimodal content understanding for wechat e commerce",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.29338",
-    "title": "a glimpse of training vlms as foundation models for robotic manipulation",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://huggingface.co/papers/2611.31115",
-    "title": "ruibench what makes a good robot use interface",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31240v1",
-    "title": "pruning autonomous driving vlas what to preserve for reasoning and action",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31239v1",
-    "title": "lyris layout guided long video generation with persistent 3d memory",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31238v1",
-    "title": "modern self supervised vision transformers are pareidolic",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31237v1",
-    "title": "let vision language models generate images through their representations",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31233v1",
-    "title": "towerbridge bridging the dual encoder modality gap via weight space programming",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31228v1",
-    "title": "language models steer on injected uncertainty tokens but fail to self monitor in situ",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31227v1",
-    "title": "how far can linear go bipert a unified framework for single cell perturbation modelling",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31225v1",
-    "title": "self supervised dataset distillation via mutual information maximization",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31223v1",
-    "title": "agentic ai for intent management and control in autonomous communication networks",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31222v1",
-    "title": "ctlink a text prompted segmentation model for linking radiology report findings to 3d chest ct scans",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31216v1",
-    "title": "lejepa features are not isotropic and should not be",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31215v1",
-    "title": "seeking in space benchmarking purposeful active exploration of vision language models for spatial reasoning",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31212v1",
-    "title": "flood forecasting using a physics guided conditional denoising diffusion probabilistic model",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31211v1",
-    "title": "verifying the outputs of pde solvers from finite elements to neural surrogates",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31209v1",
-    "title": "worldlatent a unified 4d latent space for world perception and generation",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31208v1",
-    "title": "matching under metric privacy",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31198v1",
-    "title": "toolsmith an automatic tool generation framework for multimodal search agents",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31194v1",
-    "title": "learning neurovascular codes for eeg to fmri synthesis",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31190v1",
-    "title": "know when to abstain conformal confidence estimation for text to sql",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31185v1",
-    "title": "co graft attributing reinforcement learning gains in search agents via role level policy grafting",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31184v1",
-    "title": "on policy codec distillation for efficient all in one video generation",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31175v1",
-    "title": "needwise generation free conversational recommendation from need level typed decisions",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31174v1",
-    "title": "reducing order sensitivity in decision models",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31171v1",
-    "title": "eeg decoding in context a framework for tuning free eeg foundation models",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31166v1",
-    "title": "precision aware learning rate transfer across block count in llm post training",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31165v1",
-    "title": "when does overriding the majority vote help",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31163v1",
-    "title": "sprout predicting objective grounded prompt utility for efficient text to image preference tuning",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31164v1",
-    "title": "analyzing and improving flowmap distillation of autoregressive video models",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31160v1",
-    "title": "habitats a framework for open ended evolution of agent objectives",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31156v1",
-    "title": "tokens as locality preserving anchors scalable novel view synthesis with target adaptive token routing",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31154v1",
-    "title": "attention latent feedback",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31149v1",
-    "title": "optimal regret lower bounds in matrix games",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31143v1",
-    "title": "head anything correspondence guided joint generation of 3d heads from few images",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31140v1",
-    "title": "holosplat real time token streaming for feed forward human reconstruction",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31139v1",
-    "title": "deneb vritra descriptions edges and names examined by blocking via restoring token representations and attention",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31135v1",
-    "title": "srcwdnet semantic relational cross window dual graph network for multi label remote sensing scene classification",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31133v1",
-    "title": "serialization and the character system measuring narrative concentration in french fiction 1800 1940",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31132v1",
-    "title": "genome to image translation reconstructing escherichia coli morphology from genomic sequences",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31129v1",
-    "title": "fatcat fault injection attacks targeting chip level alignment",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31128v1",
-    "title": "crownfusion 3d dental crown generation using geometry images and latent diffusion",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31127v1",
-    "title": "data driven identification of uncertainty sets with conformance guarantees",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31126v1",
-    "title": "weavevla 3d relational grounding for vision language action models",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31125v1",
-    "title": "site conditioned boundary closure for subsurface seepage forecasting and relief placement",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31117v1",
-    "title": "self upgrading embodied agents",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31113v1",
-    "title": "attention temperature confounds zero shot context extension",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31112v1",
-    "title": "look back draft ahead corrective prefix attention for parallel speculative decoding",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31110v1",
-    "title": "preflight agentic last mile verification for ai software supply chains",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31105v1",
-    "title": "livelora exact kv cache migration across lora updates for llm agents",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2611.31101v1",
-    "title": "saywhen set valued semantic commitment for low regret early speech",
-    "date": "2026-11-24"
-  },
-  {
     "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
     "title": "tidal bans ai generated music",
     "date": "2026-11-25"
@@ -2683,5 +2093,640 @@
     "url": "https://github.com/screedelta61/uvr5-local-ai",
     "title": "uvr5 local ai",
     "date": "2026-11-30"
+  },
+  {
+    "url": "https://localbakery.co",
+    "title": "local bakery local ai video generator for open and cloud ai models",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://books.opendb.app",
+    "title": "15 000 hn recommended books 100 ai insights per book",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://piano.alexitc.com",
+    "title": "web app to practice piano from a midi file",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/infino-ai/infino",
+    "title": "infino bm25 vector and sql search where the index is a parquet file",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "title": "baidu unlimited svg",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "title": "ibm granite granite docling v2 2b",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "title": "mistralai mistral multimodal embed 1b",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+    "title": "poseljacob inkling 2 mini tweet v5",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+    "title": "harness hub inkling 2 mini pi adapted",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+    "title": "higurashi ai haru 4b",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.crowdgpt.net",
+    "title": "crowdgpt a collaboratively trained ai",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "title": "ai is now smarter than me",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+    "title": "no wifi on british airways today ssl certificate expired",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "title": "squashfs fix a lot of ai issues and ai style issues",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+    "title": "gpt 6 astra sabotages ai safety efforts",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://weights-as-code.pages.dev",
+    "title": "i built an llm where gemini 4 wrote the initial weights as code",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+    "title": "doordash reduced llm search costs by 98 without losing accuracy",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://bel.belfortlabs.com",
+    "title": "homomorphic encrypted llama 3 1 8b at 1 7 tokens per second",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50697631",
+    "title": "ask hn apple suspended my dev account 69 days ago and no human will respond",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
+    "title": "writing a paper is no longer a signal",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "title": "netomi unlocks the agentic web for the enterprise",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+    "title": "how agents are reshaping software engineering",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "title": "we re rolling out a new model training control for search services history",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "title": "state of open source on hugging face fall 2026",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "title": "introducing olmicro small efficient hybrid models built in the open",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "title": "granite docling v2 compact vision language models for end to end document conversion",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "title": "autofa towards targeted ai improvement",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "title": "edge ai in wonderland",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+    "title": "huang defends china chip strategy denies national security violations",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+    "title": "foodmarble raises 8 9m to use breath tests and ai to decode the gut microbiome",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+    "title": "india leads soket s 27m round after vcs balked at its ai model ambitions",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+    "title": "ai rollup startup aries global lands 500m in non dilutive funding from general catalyst",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+    "title": "openai echoes anthropic s call to pace ai minus the details",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+    "title": "openai s latest model cracked a historical mystery that s a warning for the future",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+    "title": "new ai driven chemistry discovery points the way to alien science",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+    "title": "google backtracks on controversial ai training policy",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+    "title": "nvidia tightens chip controls with new hires and tracking requirements",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+    "title": "anthropic delays its next ai model as amodei calls for laws to slow the frontier",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+    "title": "read jensen huang s opening remarks to congress i made serious mistakes",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "title": "nvidia reveals ai servers designed for spacex satellites that will launch next year",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "title": "valve cancels indie game showcase amid a deluge of ai slop",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "title": "anthropic says its ai hasn t broken current encryption standards",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "title": "the college board says sat test taker data was breached with help from ai",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "title": "openai countersues apple for allegedly stealing trade secrets",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "title": "apple s improving siri ai responses through licensing deals with several news publishers",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "title": "anthropic s ceo is still calling for someone to put the brakes on ai",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "title": "now jensen huang says nvidia will get tough on ai export controls",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "title": "amazon launches ai office apps to challenge microsoft and google",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514272.html",
+    "title": "让怪兽在游戏中跳 闪身步 总共分几步",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514239.html",
+    "title": "自动驾驶大模型的六个问题 小米想明白了什么 深入解读小米自驾团队最新技术报告drivefoundry",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514193.html",
+    "title": "阶跃发布全新旗舰step 5 1t以下全球第一 5块钱直出 饥饿游戏 宣传片",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514133.html",
+    "title": "把gpt 6 2级视觉能力塞进0 5b模型 百度开源新作卷疯了",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514127.html",
+    "title": "github万星开发者批量入驻 b站加码亿级流量扶持ai开发者",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514115.html",
+    "title": "密码学突发大地震 claude内部模型连发4篇论文 385个定理全部通过lean验证",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514071.html",
+    "title": "让物理ai走进车间 亿脑万象工业大模型在联合国全球首发",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514038.html",
+    "title": "赛场煮饺子 机器人求签卜卦 自变量这届具身黑客松有点超前",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/514008.html",
+    "title": "ai游戏狂飙后 我在武汉看到了游戏工业新的方向",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/11/513962.html",
+    "title": "请以我的名字呼唤我 从这一年的变化追问商业的下一程丨wise2026圆满落幕",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://marketplace.microsoft.com/no-no/product/articentgroupllc1635512619530.ai-qwen-vllm-ubuntu-24-04-lts",
+    "title": "ai services with qwen vllm on ubuntu 24 04 lts",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+    "title": "a complete nothingburger anthropic releases lattice cryptography",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://sciencemediacentre.es/en/anthropic-says-it-has-found-way-crack-cryptographic-system-designed-protect-information-future",
+    "title": "anthropic says it has found a way to crack a cryptographic system",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.mindstudio.ai/blog/xing41-preview-benchmark-comparison",
+    "title": "xing4 1 preview vs deepseek v4 and glm 5 3 mindstudio",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://uk.news.yahoo.com/anthropic-ai-breakthrough-raises-fears-091550357.html",
+    "title": "anthropic s ai breakthrough raises fears for future of internet",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.techflowpost.com/en-US/article/35824/ethereum-foundation-anthropic-crypto-breakthrough-post-quantum-migration",
+    "title": "ethereum foundation researcher anthropic s cryptographic",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.tokenpost.com/news/technology/65479",
+    "title": "anthropic announces 14 day wait before using ai model to build",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/guides/agent-builder",
+    "title": "agent builder retirement openai api",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases",
+    "title": "releases anthropics claude code github",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://hyper.ai/en/stories/2adf6565ecc0f5645b6934cd1691b295",
+    "title": "anthropic publishes claude discovered lattice cryptography",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/samlheath/ldsr-portable-x64",
+    "title": "ldsr portable x64",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/rebecca36334/upscayl-local-ai",
+    "title": "upscayl local ai",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.38800",
+    "title": "aaaworld how far are we from generating aaa games with a single prompt",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.38132",
+    "title": "skill venus towards agent oriented skill search",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.36464",
+    "title": "embodiedexploregym completing embodied tasks through exploration interaction and memory",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.38006",
+    "title": "marrbench can multimodal agents solve classic vision tasks",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.28878",
+    "title": "eidetic code world model",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.37452",
+    "title": "when does temporal grounding help video reasoning",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.40972",
+    "title": "drivestreambench evaluating user conditioned watch and notify in streaming driving video",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.41909",
+    "title": "semantic forcing unfolding semantic evolution for streaming interactive video generation",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41910v1",
+    "title": "selfguard self supervised deviation modeling for multi modal jailbreak detection",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41908v1",
+    "title": "robopser reliable and diverse robotic pen spinning via guided model to policy refinement",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41907v1",
+    "title": "diffrac repetitive action counting with video diffusion motion priors",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41906v1",
+    "title": "when and why muon wins a complexity theoretic separation from sgd",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41905v1",
+    "title": "scaffold3d sfm conditioned pointmap prediction for multi view 3d reconstruction",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41904v1",
+    "title": "designorbit exploring the unseen sides of a design in context from a single image",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41903v1",
+    "title": "loopca joint embodied 4d world modeling with looped computation and aligned camera action control",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41901v1",
+    "title": "envopt closed loop environment optimization for agent post training",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41894v1",
+    "title": "hodge spectral concentration in simplicial complex neural networks",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41893v1",
+    "title": "flowsplat global gaussian allocation for sparse view reconstruction using normalizing flows",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41888v1",
+    "title": "the emergence of action spaces in reinforcement learning",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41887v1",
+    "title": "computational complexity of data driven configuration for integer programming clustering and learning algorithms",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41884v1",
+    "title": "qfrblima a quebec french benchmark of regional linguistic markers",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41883v1",
+    "title": "seen is set in stone do llm agents know when not to look",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41879v1",
+    "title": "vision in the era of agents toward recursive self improvement",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41874v1",
+    "title": "millie 2 streaming a 177 billion parameter language model on phones at million token context",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41871v1",
+    "title": "perception before simulation sketch based generation of multibody simulation code with vision language models",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41870v1",
+    "title": "train once transfer where better alignment does not mean better probe transfer",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41869v1",
+    "title": "mexas measuring exhaustive agentic search",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41864v1",
+    "title": "it s not too late to boost your latents semantic aware decoding for latent generative models",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41862v1",
+    "title": "sampler replay train the sampler not the trainer in reinforcement learning with verifiable rewards",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41856v1",
+    "title": "security fix dynamics the case of the linux kernel",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41851v1",
+    "title": "intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41840v1",
+    "title": "abd tda attention based deep and topological feature fusion for histopathological cancer classification",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41838v1",
+    "title": "direction aware kinematics conditioned graph hypernetwork for human trajectory prediction",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41836v1",
+    "title": "in search of machine normativity towards an approach to study normativity in large language models",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41827v1",
+    "title": "reciprocal world models mutual refinement of planning and imagination",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41825v1",
+    "title": "general purpose medical dense prediction via visual in context learning",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41823v1",
+    "title": "shrink by the tail cap by the mean per crop dosing for few shot denoiser adaptation",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41822v1",
+    "title": "dahlia an mllm based metric for fine grained text audio alignment in text to audio generation",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41820v1",
+    "title": "a self hosted time budgeted agent for lean proof refactoring with an open weight model",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41819v1",
+    "title": "prefix lm prefix invariant transformers for width adaptive progressive inference",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41815v1",
+    "title": "optimal learning of logical semantics from data",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41813v1",
+    "title": "nolbert calls it what managers will say and when the market knows it",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41809v1",
+    "title": "formalgen agentic formalization and verification of physical mechanisms for compositional design",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41807v1",
+    "title": "can small language models be fine tuned to reliably reason about cardinal directions",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41804v1",
+    "title": "priced not passed what accounting agents actually lose in a sped native audit environment",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41803v1",
+    "title": "art2sim learning physically executable full body humanoid interaction with articulated objects from video priors",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41797v1",
+    "title": "roma vlm as universal robot policy via environment scaling",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41794v1",
+    "title": "asap arbitrary step safe planning with meanflow and control barrier functions",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41793v1",
+    "title": "scaling up nonlinear constraint enforcement in neural networks via adaptive screening",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41785v1",
+    "title": "llms leak secrets through unrelated outputs",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41784v1",
+    "title": "estimating the agent actions that no log recorded six conditions for capture recapture over incomplete logs",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41781v1",
+    "title": "scaling mixture of experts image generators with better representations",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41777v1",
+    "title": "from overhead to memory consolidating visual evidence into timestamps for temporal aware token compression in streaming video llms",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41772v1",
+    "title": "conceptbasis",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41771v1",
+    "title": "terrain grounded imagination a recipe for training perceptive legged locomotion through a world model",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41768v1",
+    "title": "nothing is harder than nothing until you write it down absence conventions in stateful tool use",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.41767v1",
+    "title": "tensor network structured neural networks",
+    "date": "2026-12-01"
   }
 ]
