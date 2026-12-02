@@ -2387,6 +2387,180 @@
         "`passthrough` on a model again forces passthrough for every path.",
         "`cr.agentgateway.dev/agentgateway:v1.8.0`"
       ]
+    },
+    "google/agentmesh@v0.3.0": {
+      "tag": "v0.3.0",
+      "highlights": [
+        "**The same rule applies to an MCP service that has a backend credential.** `e"
+      ]
+    },
+    "esengine/estella@v0.123.0": {
+      "tag": "v0.123.0",
+      "highlights": [
+        "**Name pictures by category and label in a sprite library, and draw one with a SpriteResolver.** A sprite library (`."
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.13.0": {
+      "tag": "skill-v4.13.0",
+      "highlights": [
+        "**Critiques that remember.** A critique lists every finding, and when you critique the same page again it shows what changed since the last run."
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.21": {
+      "tag": "v0.1.21",
+      "highlights": [
+        "Session capture (`graphicle sessions import`, which the Claude Code,",
+        "The `cwd`, `git_branch`, `files_touched` and `tools` metadata of a",
+        "A captured turn's `capt"
+      ]
+    },
+    "glanderness/beeftv@v2.7.0": {
+      "tag": "v2.7.0",
+      "highlights": [
+        "代码减法清理与测试维护（#729、#740）：移除已无入口的旧短剧工作台页面与 1.1 万余行历史死代码，将代码高亮切换为按需加载的 `shiki/core` 以缩减客户端资源体积，并同步清理 `go vet` 警告与更新技能/助手测试契约。"
+      ]
+    },
+    "volcengine/openviking@python-sdk@0.1.22": {
+      "tag": "python-sdk@0.1.22",
+      "highlights": [
+        "发布版本 python-sdk@0.1.22，包含常规功能迭代与问题修复。"
+      ]
+    },
+    "thu-maic/openmaic@v1.6.0": {
+      "tag": "v1.6.0",
+      "highlights": [
+        "1.6.0 brings a guided PBL tutor companion with project explanation boards, an opt-in PostgreSQL video export queue, and package-only slide rendering, alongside "
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.163": {
+      "tag": "v0.9.163",
+      "highlights": [
+        "On Pi with pi agent host: orca, the next run of a worktree agent whose worktree create gave up, or whose launching pi exited while it ran, now opens its tab in "
+      ]
+    },
+    "tt-a1i/archify@v3.3.4": {
+      "tag": "v3.3.4",
+      "highlights": [
+        "release: publish v3.3.3 stable update manifest",
+        "chore: sync dev with main and start v3.3.4-dev.1 cycle",
+        "Link contributor-card replies to interactive cards",
+        "Link contributor-card replies to interactive cards (main)"
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.10": {
+      "tag": "desktop-v0.1.10",
+      "highlights": [
+        "Computer tool can read and press app menu-bar items (4191)."
+      ]
+    },
+    "twigpine/openclaude@v0.38.0": {
+      "tag": "v0.38.0",
+      "highlights": [
+        "/focus command and focus view for the fullscreen transcript ([#2546]( ([97a3158](",
+        "**bg:** add scriptable wait command for background sessions ([#2557]( ([c61b6b5](",
+        "**code-mode:** add isolated QuickJS execution runtime ([3dae0a1](",
+        "**code-mode:** bridge guest calls through canonical tool execution ([5195bc8]("
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.67": {
+      "tag": "v6.19.67",
+      "highlights": [
+        "patch: Pass per-request provider inputs as one ProviderCall"
+      ]
+    },
+    "garrytan/gbrain@v0.60.794.0": {
+      "tag": "v0.60.794.0",
+      "highlights": [
+        "Stable release v0.60.794.0: every change since the previous stable release, v0.60.793.0, newest first. What changed since v0.60.793.0: 1 change. Plus 0 fixes an"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.1": {
+      "tag": "v2026.12.1",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "openai/codex@rust-v0.173.0": {
+      "tag": "rust-v0.173.0",
+      "highlights": [
+        "Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)",
+        "Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request.",
+        "Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running.",
+        "Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy."
+      ]
+    },
+    "comfy-org/comfyui@v0.47.0": {
+      "tag": "v0.47.0",
+      "highlights": [
+        "Add Partner Node PR title check",
+        "Preserve frontend contract evidence in CodeRabbit reviews",
+        "[Partner Nodes] feat(Tripo): add Smart UV node",
+        "[Partner Nodes] feat(Ideogram): add Ideogram 4.6 to the Ideogram Text to Image, Edit and Precise Edit nodes"
+      ]
+    },
+    "cursortouch/windows-mcp@v0.9.1": {
+      "tag": "v0.9.1",
+      "highlights": [
+        "fix(screenshot): log when the 1920x1080 cap lowers the configured scale",
+        "fix(snapshot): keep the UI tree's indent when the capture is truncated",
+        "feat(screenshot): make the image cap configurable with WINDOWS_MCP_MAX_IMAGE_SIZE",
+        "fix(registry): delete (default) and wildcard value names via RegistryKey"
+      ]
+    },
+    "chromedevtools/chrome-devtools-mcp@chrome-devtools-mcp-v1.15.0": {
+      "tag": "chrome-devtools-mcp-v1.15.0",
+      "highlights": [
+        "add agents plugin marketplace ([#3534]( ([aa8b35d](",
+        "add Codex plugin manifest ([#3588]( ([ad15052](",
+        "**cli:** document --sessionId and add CHROME_DEVTOOLS_SESSION_ID ([#3562]( ([bd1bbbb](",
+        "**cli:** stop the CLI daemon after --idleTimeout ([#3620]( ([d0d47a3]( closes [#3427]("
+      ]
+    },
+    "github/spec-kit@v1.4.7": {
+      "tag": "v1.4.7",
+      "highlights": [
+        "chore: bump version to 1.4.7",
+        "fix(scripts): emit UTF-8 from the bash feature.json readers",
+        "fix: hide placeholder extension statistics",
+        "fix(workflows): escape lone surrogates in to_json output"
+      ]
+    },
+    "langchain-ai/langgraph@1.2.25": {
+      "tag": "1.2.25",
+      "highlights": [
+        "release(langgraph): 1.2.25",
+        "fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved",
+        "fix(langgraph): stream tool events live with stream_mode=\"tools\" alone",
+        "fix(langgraph): add \"tools\" to the public `StreamMode` type"
+      ]
+    },
+    "anthropics/claude-code@v2.1.334": {
+      "tag": "v2.1.334",
+      "highlights": [
+        "Windows: Added `/desktop` and `claude --desktop` on Arm computers",
+        "Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets",
+        "Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages",
+        "Added `placement: \"full\"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its `Client` taking keys from the start"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.72.0": {
+      "tag": "v0.72.0",
+      "highlights": [
+        "Changelog for v0.70.0",
+        "fix(core): handle nested .gitignore negations under dir/** patterns",
+        "fix(cli): expand Windows home-relative paths using tilde and backslash",
+        "fix(cli): resume most recently active session instead of most recently started"
+      ]
+    },
+    "agentgateway/agentgateway@v1.8.1": {
+      "tag": "v1.8.1",
+      "highlights": [
+        "`cr.agentgateway.dev/agentgateway:v1.8.1`",
+        "`cr.agentgateway.dev/controller:v1.8.1`",
+        "`cr.agentgateway.dev/charts/agentgateway:v1.8.1`",
+        "`cr.agentgateway.dev/charts/agentgateway-crds:v1.8.1`"
+      ]
     }
   }
 }
