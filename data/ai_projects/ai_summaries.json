@@ -2561,6 +2561,167 @@
         "`cr.agentgateway.dev/charts/agentgateway:v1.8.1`",
         "`cr.agentgateway.dev/charts/agentgateway-crds:v1.8.1`"
       ]
+    },
+    "esengine/estella@v0.124.0": {
+      "tag": "v0.124.0",
+      "highlights": [
+        "**Cloud shadows spend less CPU time planning when mesh shadows are disabled.** The shadow atlas uses the camera and the sky's shadow extent directly."
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.13.2": {
+      "tag": "skill-v4.13.2",
+      "highlights": [
+        "**Engine 0.1.36.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs."
+      ]
+    },
+    "openai/codex-security@npm-v0.12.1": {
+      "tag": "npm-v0.12.1",
+      "highlights": [
+        "Hosted scans attach to the executor thread before saving draft findings. [#2919](",
+        "Check model and effort when resuming a scan launched with a file profile on 0.12.0. The scanner no longer restores the original defaults for settings omitted by the profile.",
+        "fix(cli): bind hosted scans to the executor thread before saving drafts",
+        "refactor(dependencies)!: use one investi"
+      ]
+    },
+    "hkuds/deeptutor@v1.7.5": {
+      "tag": "v1.7.5",
+      "highlights": [
+        "DeepTutor v1.7.5 Release Notes Release Date: 2026.12.03 Building on [v1.7.4](past_releases/ver1-7-4.md), v1.7.5 brings Linux x64 desktop packages, guided quick "
+      ]
+    },
+    "dmtrkovalenko/fframes@v1.4.2": {
+      "tag": "v1.4.2",
+      "highlights": [
+        "**Fix nested SVG fades in the CPU renderer.** The update to `svgr` and `usvgr` 0.50.3 prevents animated group opacity from reusing a stale layer. [#266](",
+        "Windows CI uses a pinned FFmpeg 9.0 build so it can run even when upstream replaces the latest download. [#279](",
+        "The README and video-authoring skill docs were updated, and the landing page links to the current Discord invite. [#261]( · [#267]( · [#291]("
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.22": {
+      "tag": "v0.1.22",
+      "highlights": [
+        "`graphicle config set model openai`, and `setup` when `OPENAI_API_KEY` is",
+        "In read-only mode (`--read-only` or `GRAPHICLE_READ_ONLY=1`),",
+        "Python SDK: `Project.wait` returns a job that finished during its last",
+        "TypeScript SDK: an error response whose body is not JSON, such as a"
+      ]
+    },
+    "alphaxiv/openresearch@v0.2.31": {
+      "tag": "v0.2.31",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "glanderness/beeftv@v2.8.1": {
+      "tag": "v2.8.1",
+      "highlights": [
+        "微短剧过审与精品预检工作流及本地免费合规角标（#751）：新增本地免费跨平台视频合规标识工具（`canvas.video.add_label`，默认「AI生成」，支持「AI创作」「AI辅助制作」及简短自定义文案与四角定位，不破坏原视频）、官方规范技能 `beeftv-drama-precheck` 与启动台「微短剧过审与精品预检」快捷入口。",
+        "网络默认直连、诊断包全面升级与稳定性修复（#758、#761"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.13": {
+      "tag": "v2.100.13",
+      "highlights": [
+        "Surface Antigravity gateway clients in Route",
+        "Keep Codex Desktop Send open while another provider has usage",
+        "SpendCredits lifts the credit-variant limit gates in the app-server shim (carry #9053)",
+        "Let helper calls follow the conversation provider (carry #9288)"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.174": {
+      "tag": "v0.9.174",
+      "highlights": [
+        "open-pstack --only vibe now expands a leading ~ in VIBE_HOME, as Vibe does. For any other relative value it prints a warning that names the folder it installs i"
+      ]
+    },
+    "agricidaniel/claude-obsidian@v3.1.0": {
+      "tag": "v3.1.0",
+      "highlights": [
+        "**More AI apps.** Google Antigravity and ZCode join the setup script. Gemini CLI now shares `~/.agents/skills/` with Codex.",
+        "**Better search and links.** BM25 search now understands Arabic, and links resolve whether a file name uses composed or decomposed Unicode (common on macOS and iCloud).",
+        "**Works on more machines.** Python 3.9 imports are fixed, and CI now checks Linux, macOS and Windows on every change.",
+        "Rebuild the search index once: `python3 scripts/bm25-index.py --vault <VAULT> build` (index schema 2 to 3)."
+      ]
+    },
+    "earendil-works/pi@v1.8.0": {
+      "tag": "v1.8.0",
+      "highlights": [
+        "**[MCP 2026-07-28]( Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `\"protocol\": \"2026-07-28\"` is set.",
+        "**[mcp.json schema]( Add `\"$schema\": \" to `mcp.json` for editor validation and completion.",
+        "**[Unloaded llama.cpp models in `/model`]( When the router autoloads models, `/model` lists models from the Hugging Face cache and `--models-dir`, not only presets.",
+        "**[OpenRouter `/images` models]( Codemode image generation supports OpenRouter image models that are served only on `POST /images`."
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.11": {
+      "tag": "desktop-v0.1.11",
+      "highlights": [
+        "Computer use can run sandboxed shell commands on the Mac without opening Terminal (4219). Pages are asked before windows lock for an update (4184)."
+      ]
+    },
+    "othmanadi/planning-with-files@v3.29.4": {
+      "tag": "v3.29.4",
+      "highlights": [
+        "@hienlt0610 reported that unchecked tasks could disappear from completion reports .",
+        "@ujjwalD16 supplied the affected versions and advisory IDs for the dependency investigation ."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.71": {
+      "tag": "v6.19.71",
+      "highlights": [
+        "patch: Drop PowerShell 7 module paths when the installer runs in Windows PowerShell"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.2": {
+      "tag": "v2026.12.2",
+      "highlights": [
+        "**Native chat models.** Select Google Antigravity models with ACPX. The Control UI shows the connected account and full model names and applies"
+      ]
+    },
+    "promptfoo/promptfoo@0.127.0": {
+      "tag": "0.127.0",
+      "highlights": [
+        "**deps:** update proxy-agent and reject FTP-hosted PAC ([#12614](",
+        "**deps:** Promptfoo requires Node.js ^22.22.2, ^24.15.0 or >=26.",
+        "**providers:** add portable Bedrock Converse schemas ([#11825]( ([a931683](",
+        "**providers:** add portable Gemini config schemas ([#11824]( ([07a2023]("
+      ]
+    },
+    "anomalyco/opencode@v2.4.4": {
+      "tag": "v2.4.4",
+      "highlights": [
+        "Enabled each model's recommended API from `models.dev` by default and removed the `recommended_api` flag. ([#67250](",
+        "Filtered OpenRouter models using account preferences and loaded Sign in with ChatGPT models and speeds from the account's model list. ([#67375](ht"
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.0": {
+      "tag": "langchain-core==1.9.0",
+      "highlights": [
+        "Changes since langchain-core==1.8.5 release(core): 1.9.0 (42242) feat(core): give every BaseMessage an id by default (42073) feat(core): prepare message ids for"
+      ]
+    },
+    "wonderwhy-er/desktopcommandermcp@v0.3.5": {
+      "tag": "v0.3.5",
+      "highlights": [
+        "MQTT execution (trial, work in progress)",
+        "Run remote tool calls over MQTT on the device",
+        "chore(deps): upgrade production and development dependencies",
+        "feat(telemetry): align Broadcast and MQTT device events"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.3": {
+      "tag": "@upstash/context7-mcp@4.9.3",
+      "highlights": [
+        "30a0391: A code tool task ends as soon as the Context7 API reports its final answer. Before, a task whose index failed kept the agent waiting for up to 30 minutes."
+      ]
+    },
+    "anthropics/claude-code@v2.1.336": {
+      "tag": "v2.1.336",
+      "highlights": [
+        "Added answering an in-process agent teammate's permission prompt from Remote Control",
+        "Added search to the command lists in `/help`, and changed search fields to one line instead of a box",
+        "Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)",
+        "Added for mods: `$.process.open` to hold a long-lived child process, and `view.isScrolledBack` to tell when the fullscreen transcript is scrolled away from the bottom"
+      ]
     }
   }
 }
