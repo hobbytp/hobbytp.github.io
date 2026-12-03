@@ -32,14 +32,29 @@ for name, val in keys.items():
     else:
         print(f"   ⚪ {name}: 未设置")
 
-# 2. 测试 Google GenAI (新官方 SDK)
+# 2. 测试 Google GenAI (新官方 SDK，按 llm_config.json 中的实际 DAILY_REPORT 模型与 api_version 校验)
 print("\n2. 测试 Google GenAI 官方接口 (google-genai):")
 gemini_key = os.getenv('GEMINI_API_KEY')
 if gemini_key:
     try:
-        from google import genai
-        client = genai.Client(api_key=gemini_key.strip())
-        chat = client.chats.create(model='gemini-2.5-flash')
+        from pathlib import Path
+        project_root = Path(__file__).resolve().parent.parent
+        if str(project_root) not in sys.path:
+            sys.path.insert(0, str(project_root))
+
+        from scripts.daily_ai.config.config_loader import config as llm_config
+        from scripts.daily_ai.generators.ai_client import create_google_client
+
+        target_model = llm_config.model_name if llm_config.provider_name == "Google" else "gemini-3-flash-preview"
+        target_api_version = getattr(llm_config, "api_version", None) if llm_config.provider_name == "Google" else "v1beta"
+
+        client, resolved_version = create_google_client(
+            api_key=gemini_key.strip(),
+            model_name=target_model,
+            configured_version=target_api_version,
+        )
+        print(f"   目标模型: {target_model} (api_version={resolved_version or 'default(v1)'})")
+        chat = client.chats.create(model=target_model)
         response = chat.send_message('用一句话回答：1+1等于几？')
         ans = response.text if hasattr(response, 'text') else str(response)
 
@@ -49,6 +64,8 @@ if gemini_key:
         print(f"   ❌ Google Gemini API 调用失败: {e}")
         if "API key not valid" in str(e) or "INVALID_ARGUMENT" in str(e):
             print("   💡 提示: 您的 GEMINI_API_KEY 无效或已失效，请前往 Google AI Studio (https://aistudio.google.com/) 重新生成并更新到 GitHub Secrets。")
+        elif "404" in str(e) or "NOT_FOUND" in str(e):
+            print("   💡 提示: 模型未在当前 API 版本找到，请检查 llm_config.json 中的 model 名称与 apiVersion (preview 模型需 v1beta)。")
 else:
     print("   ⚪ 跳过（未设置 GEMINI_API_KEY）")
 

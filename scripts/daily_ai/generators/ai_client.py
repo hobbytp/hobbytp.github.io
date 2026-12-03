@@ -1,6 +1,7 @@
 import re
 import time
 import os
+from typing import Optional
 
 try:
     from google import genai
@@ -19,6 +20,39 @@ _MAX_RETRIES = 4
 _BASE_WAIT = 15  # seconds
 
 
+def resolve_google_api_version(model_name: str, configured_version: Optional[str] = None) -> Optional[str]:
+    """
+    解析 google-genai SDK 的 API 版本：
+    google-genai >= 3.0.0 默认使用 v1，而 *-preview / *-exp 模型仅在 v1beta 提供。
+    优先级: 显式配置 apiVersion > 环境变量 GOOGLE_GENAI_API_VERSION > preview/exp 自动回退 v1beta。
+    """
+    if configured_version:
+        return configured_version.strip()
+    env_version = (os.getenv("GOOGLE_GENAI_API_VERSION") or "").strip()
+    if env_version:
+        return env_version
+    model_lower = (model_name or "").lower()
+    if "preview" in model_lower or "exp" in model_lower:
+        return "v1beta"
+    return None
+
+
+def create_google_client(api_key: str, model_name: str, configured_version: Optional[str] = None):
+    """构建带 api_version 路由的 google-genai Client"""
+    if genai is None:
+        raise RuntimeError("google-genai 未安装，无法创建 Google GenAI 客户端")
+    api_version = resolve_google_api_version(model_name, configured_version)
+    kwargs = {"api_key": api_key.strip()}
+    if api_version:
+        types_mod = getattr(genai, "types", None)
+        http_options_cls = getattr(types_mod, "HttpOptions", None) if types_mod else None
+        if http_options_cls is not None:
+            kwargs["http_options"] = http_options_cls(api_version=api_version)
+        else:
+            kwargs["http_options"] = {"api_version": api_version}
+    return genai.Client(**kwargs), api_version
+
+
 def _parse_retry_delay(err_msg: str) -> float:
     """从错误消息中提取建议等待秒数，例如 'retryDelay: 34s'"""
     match = re.search(r"retryDelay.*?(\d+(?:\.\d+)?)s", str(err_msg))
@@ -34,12 +68,14 @@ def _parse_retry_delay(err_msg: str) -> float:
 
 
 class AIClient:
-    """统一的 AI 调用客户端，内置 429/503 自动重试及备用模型降级"""
+    """统一的 AI 调用客户端，内置 v1beta 自动路由、429/503 自动重试及备用模型降级"""
 
     def __init__(self):
         self.client = None
         self.bk_client = None
         self.use_google_sdk = False
+        self.google_api_version = None
+        self.bk_google_api_version = None
         self._init_client()
 
     def _init_client(self):
@@ -48,8 +84,14 @@ class AIClient:
             print("[ERROR] 主 API Key 未设置，主生成功能将不可用！")
         elif config.use_google_sdk and genai:
             try:
-                self.client = genai.Client(api_key=config.api_key)
+                self.client, self.google_api_version = create_google_client(
+                    api_key=config.api_key,
+                    model_name=config.model_name,
+                    configured_version=getattr(config, "api_version", None),
+                )
                 self.use_google_sdk = True
+                ver_label = self.google_api_version or "default(v1)"
+                print(f"[INFO] Google GenAI 主客户端初始化完成: model={config.model_name}, api_version={ver_label}")
             except Exception as e:
                 print(f"ERROR: Google SDK 初始化失败: {e}")
         elif openai:
@@ -59,7 +101,7 @@ class AIClient:
                     base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
 
                 self.client = openai.OpenAI(
-                    api_key=config.api_key,
+                    api_key=config.api_key.strip(),
                     base_url=base_url if base_url else None,
                 )
             except Exception as e:
@@ -69,13 +111,17 @@ class AIClient:
         if getattr(config, "bk_api_key", None):
             if getattr(config, "use_google_sdk_bk", False) and genai:
                 try:
-                    self.bk_client = genai.Client(api_key=config.bk_api_key)
+                    self.bk_client, self.bk_google_api_version = create_google_client(
+                        api_key=config.bk_api_key,
+                        model_name=config.bk_model_name,
+                        configured_version=getattr(config, "bk_api_version", None),
+                    )
                 except Exception as e:
                     print(f"ERROR: 备用 Google SDK 初始化失败: {e}")
             elif openai:
                 try:
                     self.bk_client = openai.OpenAI(
-                        api_key=config.bk_api_key,
+                        api_key=config.bk_api_key.strip(),
                         base_url=config.bk_api_base_url if getattr(config, "bk_api_base_url", None) else None,
                     )
                 except Exception as e:
@@ -124,12 +170,34 @@ class AIClient:
 
         last_err = None
         if self.client:
+            retried_v1beta = False
             for attempt in range(1, _MAX_RETRIES + 1):
                 try:
                     return self._call_once(prompt)
                 except Exception as e:
                     err_str = str(e)
                     last_err = e
+
+                    # 若 Google SDK 在 v1 上报 404 NOT_FOUND，自动切到 v1beta 重试一次
+                    if (
+                        self.use_google_sdk
+                        and not retried_v1beta
+                        and self.google_api_version != "v1beta"
+                        and ("404" in err_str or "NOT_FOUND" in err_str)
+                        and "api version v1" in err_str.lower()
+                    ):
+                        print("[WARNING] 主 LLM 在 API v1 上未找到模型，自动切换至 v1beta 重试...")
+                        try:
+                            self.client, self.google_api_version = create_google_client(
+                                api_key=config.api_key,
+                                model_name=config.model_name,
+                                configured_version="v1beta",
+                            )
+                            retried_v1beta = True
+                            continue
+                        except Exception as switch_err:
+                            last_err = switch_err
+                            break
 
                     # 只对限流 / 暂时不可用错误重试
                     is_retryable = (

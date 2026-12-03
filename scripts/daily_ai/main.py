@@ -40,8 +40,10 @@ except ImportError:
         return word_count, reading_time
 
 class Orchestrator:
+    FOCUS_NEWS_FALLBACK_THRESHOLD = 4
+
     def __init__(self):
-        # Fetchers 注册表
+        # Fetchers 主链路注册表（不含按需懒加载的兜底多引擎采集器）
         self.fetchers = {
             'official_rss': OfficialRSSFetcher(),
             'google_search': GoogleSearchFetcher(),
@@ -51,8 +53,10 @@ class Orchestrator:
             'hf_papers': HuggingFacePapersFetcher(),
             'github_projects': GitHubTrendingFetcher(),
             'applications': ApplicationsFetcher(),
-            'perplexity_news': MultiEngineNewsFetcher()
         }
+        # 兜底多引擎检索器：仅在焦点新闻不足时按需实例化并触发，避免空耗配额与耗时
+        self._fallback_fetcher_cls = MultiEngineNewsFetcher
+        self._fallback_fetcher = None
 
         
         # Processors
@@ -65,6 +69,11 @@ class Orchestrator:
         self.renderer = JinjaRenderer()
         
         self.content_dir = project_root / "content" / "zh" / "daily_ai"
+
+    def _get_fallback_fetcher(self):
+        if self._fallback_fetcher is None:
+            self._fallback_fetcher = self._fallback_fetcher_cls()
+        return self._fallback_fetcher
         
     def _fetch_all(self):
         print("====== [Pipeline Step 1] 多源高信噪比数据采集 ======")
@@ -79,7 +88,7 @@ class Orchestrator:
                  
         # 逻辑合并与归类
         data = {}
-        # 1. 焦点新闻: 官方 RSS + Google 搜索聚合
+        # 1. 焦点新闻: 官方 RSS + 全网搜索聚合 (Serper / Google News RSS)
         data['focus_news'] = raw_data.get('official_rss', []) + raw_data.get('google_search', [])
         
         # 2. 开源模型: Hugging Face Models
@@ -97,9 +106,23 @@ class Orchestrator:
         # 6. 落地应用: Product Hunt & Show HN Apps
         data['applications'] = raw_data.get('applications', [])
         
-        # 7. 感知层兜底 (仅在焦点过少时补充)
-        if len(data['focus_news']) < 2 and raw_data.get('perplexity_news'):
-            data['perplexity_news'] = raw_data.get('perplexity_news', [])
+        # 7. 感知层兜底（懒加载：仅在焦点新闻素材不足时才触发多引擎检索）
+        if len(data['focus_news']) < self.FOCUS_NEWS_FALLBACK_THRESHOLD:
+            print(
+                f"[WARNING] 今日焦点素材偏少 ({len(data['focus_news'])} 条 < {self.FOCUS_NEWS_FALLBACK_THRESHOLD})，"
+                "按需触发兜底多引擎检索 (MultiEngineNewsFetcher) ..."
+            )
+            try:
+                fallback_items = self._get_fallback_fetcher().fetch()
+                if fallback_items:
+                    data['perplexity_news'] = fallback_items
+            except Exception as e:
+                print(f"[ERROR] 兜底多引擎检索抛出异常: {e}")
+        else:
+            print(
+                f"[INFO] 今日焦点素材充足 (共 {len(data['focus_news'])} 条)，"
+                "按需跳过兜底多引擎检索 (MultiEngineNewsFetcher)。"
+            )
 
         return data
         

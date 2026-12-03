@@ -1035,6 +1035,7 @@
         "DAILY_REPORT": {
             "provider": "Google",
             "model": "gemini-3-flash-preview",
+            "apiVersion": "v1beta",
             "temperature": 0.0,
             "description": "生成每日报告"
         },

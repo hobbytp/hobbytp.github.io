@@ -12,8 +12,18 @@ class LLMConfig:
         self.api_key_env = "GEMINI_API_KEY"
         self.is_openai_compatible = False
         self.api_base_url = ""
+        self.api_version = None
         self.api_key = None
         self.use_google_sdk = False
+        self.bk_provider_name = ""
+        self.bk_model_name = ""
+        self.bk_temperature = 0.5
+        self.bk_api_base_url = ""
+        self.bk_api_version = None
+        self.bk_api_key_env = ""
+        self.bk_is_openai_compatible = False
+        self.bk_api_key = None
+        self.use_google_sdk_bk = False
         
         load_dotenv()
         self._load_config()
@@ -36,6 +46,7 @@ class LLMConfig:
                 self.api_base_url = provider_config.get("apiBaseUrl", self.api_base_url)
                 self.api_key_env = provider_config.get("apiKeyEnv", self.api_key_env)
                 self.is_openai_compatible = provider_config.get("openaiCompatible", self.is_openai_compatible)
+                self.api_version = role_config.get("apiVersion") or provider_config.get("apiVersion")
                 
                 # 备用配置 (DAILY_REPORT_BK)
                 bk_role_config = roles.get("DAILY_REPORT_BK", {})
@@ -48,13 +59,17 @@ class LLMConfig:
                     self.bk_api_base_url = bk_provider_config.get("apiBaseUrl", "")
                     self.bk_api_key_env = bk_provider_config.get("apiKeyEnv", "")
                     self.bk_is_openai_compatible = bk_provider_config.get("openaiCompatible", False)
+                    self.bk_api_version = bk_role_config.get("apiVersion") or bk_provider_config.get("apiVersion")
                 else:
                     self.bk_api_key_env = ""
+                    self.bk_api_version = None
             else:
                 self.bk_api_key_env = ""
+                self.bk_api_version = None
         except Exception as e:
             print(f"[ERROR] 读取 llm_config.json 失败: {e}，将使用默认配置")
             self.bk_api_key_env = ""
+            self.bk_api_version = None
 
             
         self.api_key = os.getenv(self.api_key_env)
