@@ -2722,6 +2722,75 @@
         "Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)",
         "Added for mods: `$.process.open` to hold a long-lived child process, and `view.isScrolledBack` to tell when the fullscreen transcript is scrolled away from the bottom"
       ]
+    },
+    "esengine/estella@v0.125.0": {
+      "tag": "v0.125.0",
+      "highlights": [
+        "**Water caustics reuse the visible instances of large placement groups.** Moving a group or changing the capture bounds or active distance limits refreshes the selection.",
+        "**Water caustics reuse mesh visibility when its capture window and mesh bounds stay the same.** M"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.37": {
+      "tag": "engine-v0.1.37",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.37). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "alphaxiv/openresearch@v0.2.32": {
+      "tag": "v0.2.32",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.14": {
+      "tag": "v2.100.14",
+      "highlights": [
+        "Stop refusing startup forever when a recorded PID is reused by another user",
+        "Release lock and pidfile owners only on positive evidence the holder is gone",
+        "Pace a refused service start instead of restarting it every few seconds",
+        "Name service locks, the mutation lease, the update marker and more lock owners by identity"
+      ]
+    },
+    "thu-maic/openmaic@v1.6.1": {
+      "tag": "v1.6.1",
+      "highlights": [
+        "Models: remove retired image models from the built-in catalogs. Saved model IDs are not rewritten: [#2461]( (by @LING-6150)"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.176": {
+      "tag": "v0.9.176",
+      "highlights": [
+        "The Antigravity SessionStart hook now keeps a saved role line whose entries carry a known reasoning effort, as in bug-fix: pro @high, and passes it on as bug-fi"
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.12": {
+      "tag": "desktop-v0.1.12",
+      "highlights": [
+        "Records meetings from the Mac app for people with the meeting_recorder flag on (3908). Computer use keeps answering after the app window is closed (4273)."
+      ]
+    },
+    "garrytan/gbrain@v0.60.800.0": {
+      "tag": "v0.60.800.0",
+      "highlights": [
+        "gbrain doctor now defaults to a concise summary showing the headline scores plus failures and warnings only, instead of printing every passing and informational check.",
+        "Upgrading @ai-sdk/openai to 3.0.147 preserves reasoningEffort on GPT-6 models instead of dropping it with an unsupported warning.",
+        "MCP HTTP request-log retention (cycle.purge.mcp_request_log_retention_days) now defaults to 90 days instead of off, so the request log stops growing without limit.",
+        "Google Contacts identity linking (google_contacts.identity_links) now defaults to on for brains that have a Google Contacts source configured."
+      ]
+    },
+    "openai/codex@rust-v0.174.0": {
+      "tag": "rust-v0.174.0",
+      "highlights": [
+        "Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)",
+        "`/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396)",
+        "Interrupting a turn during"
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.2.0": {
+      "tag": "v7.2.0",
+      "highlights": [
+        "**Advisory `spec_lint.py`, `tick"
+      ]
     }
   }
 }
