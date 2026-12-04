@@ -139,6 +139,20 @@
             "apiKeyEnv": "GOOGLE_API_KEY",
             "openaiCompatible": false,
             "models": {
+                "gemini-3.6-flash": {
+                    "displayName": "Gemini 3.6 Flash",
+                    "contextWindow": 1048576,
+                    "maxOutputTokens": 65536,
+                    "supportsFunctionCalling": true,
+                    "supportsVision": true
+                },
+                "gemini-3.5-flash-lite": {
+                    "displayName": "Gemini 3.5 Flash-Lite",
+                    "contextWindow": 1048576,
+                    "maxOutputTokens": 65536,
+                    "supportsFunctionCalling": true,
+                    "supportsVision": true
+                },
                 "gemini-3-flash-preview": {
                     "displayName": "Gemini 3 Flash Preview",
                     "contextWindow": 1114111,
@@ -152,18 +166,12 @@
                         "per": 1000000
                     }
                 },
-                "gemini-3-pro-preview": {
-                    "displayName": "Gemini 3 Pro Preview",
-                    "contextWindow": 1114111,
-                    "maxOutputTokens": 65535,
+                "gemini-3.1-pro-preview": {
+                    "displayName": "Gemini 3.1 Pro Preview",
+                    "contextWindow": 1048576,
+                    "maxOutputTokens": 65536,
                     "supportsFunctionCalling": true,
-                    "supportsVision": true,
-                    "pricing": {
-                        "inputTokensPrice": 1.2,
-                        "outputTokensPrice": 10,
-                        "currency": "USD",
-                        "per": 1000000
-                    }
+                    "supportsVision": true
                 },
                 "gemma-3n-e4b-it": {
                     "displayName": "Gemma 3N E4B IT",
@@ -1034,8 +1042,8 @@
         },
         "DAILY_REPORT": {
             "provider": "Google",
-            "model": "gemini-3-flash-preview",
-            "apiVersion": "v1beta",
+            "model": "gemini-3.6-flash",
+            "apiVersion": "v1",
             "temperature": 0.0,
             "description": "生成每日报告"
         },

@@ -45,8 +45,8 @@ if gemini_key:
         from scripts.daily_ai.config.config_loader import config as llm_config
         from scripts.daily_ai.generators.ai_client import create_google_client
 
-        target_model = llm_config.model_name if llm_config.provider_name == "Google" else "gemini-3-flash-preview"
-        target_api_version = getattr(llm_config, "api_version", None) if llm_config.provider_name == "Google" else "v1beta"
+        target_model = llm_config.model_name if llm_config.provider_name == "Google" else "gemini-3.6-flash"
+        target_api_version = getattr(llm_config, "api_version", None) if llm_config.provider_name == "Google" else "v1"
 
         client, resolved_version = create_google_client(
             api_key=gemini_key.strip(),

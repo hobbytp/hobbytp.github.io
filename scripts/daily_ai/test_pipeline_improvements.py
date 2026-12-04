@@ -264,8 +264,8 @@ class TestGeminiClientApiVersionFix(unittest.TestCase):
     def test_llm_config_loads_daily_report_api_version(self):
         cfg = LLMConfig()
         self.assertEqual(cfg.provider_name, "Google")
-        self.assertEqual(cfg.model_name, "gemini-3-flash-preview")
-        self.assertEqual(cfg.api_version, "v1beta")
+        self.assertEqual(cfg.model_name, "gemini-3.6-flash")
+        self.assertEqual(cfg.api_version, "v1")
 
     def test_resolve_google_api_version_rules(self):
         with patch.dict("os.environ", {}, clear=False):

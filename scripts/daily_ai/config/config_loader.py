@@ -7,7 +7,7 @@ from typing import Dict, Any
 class LLMConfig:
     def __init__(self):
         self.provider_name = "Google"
-        self.model_name = "gemini-3-flash-preview"
+        self.model_name = "gemini-3.6-flash"
         self.temperature = 0.5
         self.api_key_env = "GEMINI_API_KEY"
         self.is_openai_compatible = False
