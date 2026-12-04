@@ -1058,6 +1058,1739 @@
         "`gbrain pages purge-deleted --dry-run` now lists exactly what `--yes` would purge, including parked pages a consented run would release, and nothing is written before consent.",
         "A purge held to keep derived pages p"
       ]
+    },
+    "margrop/wrong-notebook@v2026.11.15": {
+      "tag": "v2026.11.15",
+      "highlights": [
+        "真题库改由管理员导入和管理，个人备份不含题库",
+        "真题库改为全站共享",
+        "抽屉式组卷支持题数、上次作答结果与知识点均衡",
+        "识别任务与批次按保留期定时清理"
+      ]
+    },
+    "pbakaus/impeccable@cli-v4.9.2": {
+      "tag": "cli-v4.9.2",
+      "highlights": [
+        "**Loop 0.1.3.** `loop install` and `loop update` verify it against its pinned checksum.",
+        "**Your taste in every agent.** `loop connect` offers to add your Impeccable taste to your agents' rule files. Answer ahead of time with `--taste` or `--no-taste`.",
+        "**Signing in does more.** `login` offers Loop when your plan includes it, and the first sign-in inside a repository adds that repository to your account."
+      ]
+    },
+    "hkuds/deeptutor@v1.7.3": {
+      "tag": "v1.7.3",
+      "highlights": [
+        "DeepTutor v1.7.3 Release Notes Release Date: 2026.11.16 Building on [v1.7.2](past_releases/ver1-7-2.md), v1.7.3 makes reading and book editing more flexible, ex"
+      ]
+    },
+    "egonex-ai/understand-anything@v2.9.8": {
+      "tag": "v2.9.8",
+      "highlights": [
+        "Source-evidence checks protect existing symbols during incremental updates, and failed finalization restores the saved graph and fingerprints (#683, #753).",
+        "Fingerprints match methods by their enclosing owner and name, keeping same-named methods in different classes distinct  —",
+        "The dashboard and graph-consuming skills report when saved analysis is stale  —",
+        "PostToolUse hooks read tool inpu"
+      ]
+    },
+    "garrytan/gbrain@v0.60.723.0": {
+      "tag": "v0.60.723.0",
+      "highlights": [
+        "`src/commands/access-rules.ts`: `rule add` checks the owner before previewing or writing; new `--allow-without-owner` flag, named in `gbrain access --help`.",
+        "`src/core/access/owner.ts`: the owner lookup and the `readers_omit_owner` error now live here and are shared with `src/core/repair/readers.ts`.",
+        "Docs: `docs/guides/access-designations.md` and the setup skill name the flag."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.8.1": {
+      "tag": "langchain-core==1.8.1",
+      "highlights": [
+        "Changes since langchain-core==1.8.0 release(core): 1.8.1 (41855) chore(deps): bump soupsieve from 4.0 to 4.1 in /libs/core (41850) feat(core): per-context LangS"
+      ]
+    },
+    "googlechrome/modern-web-guidance@v1.0.1": {
+      "tag": "v1.0.1",
+      "highlights": [
+        "Introduced a new guide for **[js]( providing best practices and modern architectural patterns for writing clean, efficient, and maintainable JavaScript in web applications.",
+        "Updated the **[modern-web-guidance]( skill to specify English action-oriented queries and updated the skill version hash.",
+        "Updated the **[translator]( guide to mandate applying the `lang` attribute to the container element with the matching BCP 47 language code for translated content.",
+        "Updated the **[css-layout]( guide to recommend `flip-block, flip-inline, flip-block flip-inline` as a robust default for `position-try-fallbacks` in anchor positioning."
+      ]
+    },
+    "saos-3624/dsh-see-now@v0.2.4": {
+      "tag": "v0.2.4",
+      "highlights": [
+        "`_minimize()` 只 `withdraw()` 了窗口，**没有停抓屏线程**：`live` 样式下 `mss`",
+        "现在 `_minimize()` 收尾调 `_stop_worker()`（连 `mss` 句柄一起释放，不是让线程",
+        "`_work()` 的循环判据补 `or self._hidden` 作为第三道闸 —— 防别的路径设了",
+        "改动在上游 `dsh-watch-together`，包内 `examples/floating-chat/window.py` 是"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.18": {
+      "tag": "v0.1.18",
+      "highlights": [
+        "OpenCode: `graphicle setup` finds OpenCode (its `~/.config/opencode`",
+        "`GRAPHICLE_PROFILE=1` also times an update's read of the stored graph,",
+        "Invalidation: a walk that reaches the 100,000-artifact limit used to stop",
+        "Updates of large graphs: matching each new community to the previous"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.4": {
+      "tag": "v2.100.4",
+      "highlights": [
+        "Skip repeated scans of fragmented frames",
+        "Route video_gen to images.videoProvider",
+        "Headless Windows Desktop updater (ocx update --desktop)",
+        "Add machine-readable cause fields to combo_unavailable"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.35": {
+      "tag": "v6.19.35",
+      "highlights": [
+        "patch: make provider retry attempts configurable, default 5"
+      ]
+    },
+    "garrytan/gbrain@v0.60.728.0": {
+      "tag": "v0.60.728.0",
+      "highlights": [
+        "The refresh-barrier TLA+ nightly now runs in its own job and checks the adoption-p"
+      ]
+    },
+    "openclaw/openclaw@v2026.11.4": {
+      "tag": "v2026.11.4",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "upstash/context7@ctx7@0.12.1": {
+      "tag": "ctx7@0.12.1",
+      "highlights": [
+        "Patch Changes - 3ec0de0: ctx7 reads the deployment URL from CONTEXT7_BASE_URL when --base-url is not passed, so on-premise users set it once instead of on every"
+      ]
+    },
+    "github/spec-kit@v1.4.1": {
+      "tag": "v1.4.1",
+      "highlights": [
+        "chore: bump version to 1.4.1",
+        "Add Elephant-Goldfish Model extension to community catalog",
+        "Add Spec Kit lifecycle for Jira extension to community catalog",
+        "[preset] Add OKR Bet Spec Section preset to community catalog"
+      ]
+    },
+    "anthropics/claude-code@v2.1.326": {
+      "tag": "v2.1.326",
+      "highlights": [
+        "Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode",
+        "Added a startup warning when an `--allowedTools`, `--disallowedTools` or `--tools` value has an entry that doesn't look like a complete rule",
+        "Added a message explaining why MCP servers stop loading when an administrator adds `managed-mcp.json` during a session",
+        "Added a row to `/status` that says when your provider or an environment variable such as `DISABLE_TELEMETRY` turns features off"
+      ]
+    },
+    "musistudio/claude-code-router@v3.1.5": {
+      "tag": "v3.1.5",
+      "highlights": [
+        "Fix provider credential fallback, vendor-qualified model routing, stale profile model selections, and context-window/reasoning metadata discovery.",
+        "Fix Codex workspace routing, shared-account credential refresh visibility, legacy per-profile auth copies and native desktop backend connections.",
+        "Update Electron to 42.11.18 and retain non-root Docker service execution."
+      ]
+    },
+    "glanderness/beeftv@v2.3.0": {
+      "tag": "v2.3.0",
+      "highlights": [
+        "升级须知：「Eagle 素材库」「AI 提示词优化器」「AI 审美批改」「媒体转换节点」四款社区插件改为在插件市场精选推荐中按需安装；之前保存的 Eagle 服务地址与「默认写入文件夹」会自动保留，打开包含这些节点的旧画布时如尚未安装会直接提示前往插件中心安装。",
+        "ComfyUI 与 AutoDL 工作流更新：本机与局域网「ComfyUI」插件支持含注释或跳转节点的工作流、画布画面比例与时长自动带入以及自定义采样流程的正向提示词识别，工作流在远端增删节点后重新读取即可原地更新；云端「AutoDL ComfyUI」内置连接更新至新版工作流列表。",
+        "画布图片抽卡历史与看图工作台：同一图片节点重新生成时保留历次结果叠放在后方，双击可进入看图工作台切换回看或双图并排对比，右侧新增生成信息栏显示模型、比例、分辨率、像素尺寸、文件大小、完整提示词与生成时间；底部参考图栏改为点击缩略图预览原图、点击名称插入 `@图片` 引用。",
+        "视频处理、参考顺序与音视频分离：新增画布视频智能擦除（支持去字幕增强、字幕提取翻译、去水印与隐私打码）；视频全能参考固定按画布参考槽位顺序编号，区分首尾帧与固定槽位角标，不再随提示词书写顺序变动；音视频分离输出可直接用于参考生成的音频格式并补充右键菜单入口；修复部分自定义视频渠道结果地址嵌套时取不回及模型专属参数串用的问题。"
+      ]
+    },
+    "twigpine/openclaude@v0.37.0": {
+      "tag": "v0.37.0",
+      "highlights": [
+        "/scroll-speed and /tui commands, unattended retry, idle compaction ([#2525]( ([766d48d](",
+        "add /todos, /cd, /reload-skills and four CLAUDE_CODE_* env toggles ([#2521]( ([d8a35c4](",
+        "**buddy:** procedural hero art with moods that follow the agent ([#2515]( ([b932e2b](",
+        "**buddy:** sharp image tier for terminals with kitty graphics, and Keynote ([#2516]( ([0c6b6f9]("
+      ]
+    },
+    "alchaincyf/nuwa-skill@v2.0.2": {
+      "tag": "v2.0.2",
+      "highlights": [
+        "Trigger phrases now also match \"what would X think\", \"X's take\", \"channel X\", \"in X's voice\", \"think like\".",
+        "Source groups now also accept \"first-hand\" / \"second-hand\" headings."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.37": {
+      "tag": "v6.19.37",
+      "highlights": [
+        "patch: Preserve tool calls in automatic WebSearch"
+      ]
+    },
+    "garrytan/gbrain@v0.60.734.0": {
+      "tag": "v0.60.734.0",
+      "highlights": [
+        "The upkeep consolidate step no longer ends a fact at the next copy of the same claim. A fact now ends at the next fact in"
+      ]
+    },
+    "openclaw/openclaw@v2026.11.5": {
+      "tag": "v2026.11.5",
+      "highlights": [
+        "**Restart-safe conversations:** Queued messages, send permissions, and final chat writes are retained across Gateway restarts. (#196923, #196540, #196493) Authored",
+        "**Telegram widgets:** Interactive widgets now render in Telegram messages, including private-chat topics. (#196991, #198022). Related #197923 Thanks @obviyus and @dankarization.",
+        "**Compaction:**"
+      ]
+    },
+    "anomalyco/opencode@v1.19.6": {
+      "tag": "v1.19.6",
+      "highlights": [
+        "Sessions with many images no longer send oversized requests. When the images in a session's history pass 25 MiB, the oldest are replaced with a placeholder.",
+        "A provider error for a request body that is too large now starts compaction and a retry instead of failing the turn."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.8.2": {
+      "tag": "langchain-core==1.8.2",
+      "highlights": [
+        "Changes since langchain-core==1.8.1 feat(core): add headers to langsmith_gateway and ignore proxies (41900) docs(core): clarify when to override aparse_result ("
+      ]
+    },
+    "openai/codex@rust-v0.170.0": {
+      "tag": "rust-v0.170.0",
+      "highlights": [
+        "Added WebRTC negotiation for realtime voice calls in the TUI.",
+        "Added automatically refreshed authentication headers for OpenTelemetry HTTP exporters.",
+        "Added experimental support for using identically named MCP servers across environments.",
+        "Oversized WebSocket requests now fall back to HTTP without unnecessary retries. (#60840, #60841)"
+      ]
+    },
+    "upstash/context7@@upstash/context7-opencode@0.2.2": {
+      "tag": "@upstash/context7-opencode@0.2.2",
+      "highlights": [
+        "Patch Changes - 7fe6e09: The rules and skills that ctx7 setup and the plugins install are back to their text from before the source code and upgrade guide tools"
+      ]
+    },
+    "github/spec-kit@v1.4.2": {
+      "tag": "v1.4.2",
+      "highlights": [
+        "chore: bump version to 1.4.2",
+        "fix(extensions): omit config hint when no scaffolding fails",
+        "fix(powershell): write -Json output of the PowerShell helpers as ASCII",
+        "Add ghp community bundle entry"
+      ]
+    },
+    "anthropics/claude-code@v2.1.327": {
+      "tag": "v2.1.327",
+      "highlights": [
+        "Added a confirmation before `/install-github-app` changes a repository",
+        "Added `claude mcp add-json <name> -` to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session",
+        "Added a line when a resumed session's earlier messages can't be loaded",
+        "Added a note in `/config` when other settings override a row"
+      ]
+    },
+    "nexu-io/openmotion@v0.1.1": {
+      "tag": "v0.1.1",
+      "highlights": [
+        "Drop in a clip, cut to the best moment, and give it captions. OpenMotion 0.1.1 brings caption editing and export into Studio, makes clip placement easier to see"
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.10.0": {
+      "tag": "skill-v4.10.0",
+      "highlights": [
+        "**Drift you can act on.** When the code contradicts DESIGN.md, Impeccable names what it contradicts.",
+        "**Motion you can check.** `animate` captures the motion it built and reviews it from that evidence.",
+        "**Finished world runs.** A world run ends with the site, walks its direction over the captures before the final review, and records DESIGN.md from what shipped.",
+        "**Steadier Live.** The Live bar stays still under the pointer, and the missing PRODUCT.md notice shows once."
+      ]
+    },
+    "openai/codex-security@npm-v0.10.1": {
+      "tag": "npm-v0.10.1",
+      "highlights": [
+        "**Deep Scan.** When Codex blocks a worker request because of a misalignment policy violation, Deep Scan now stops and reports the refusal without retrying the request.",
+        "**Threat modeling.** When a route appears in a test or on a deleted line, the threat-modeling instructions now ask the scanner to verify that the application still serves it."
+      ]
+    },
+    "saos-3624/dsh-see-now@v0.2.5": {
+      "tag": "v0.2.5",
+      "highlights": [
+        "路由改成声明 `auth: 'required'`：认证由内核做，`peer` 作为 handler 的第三个参数交进来。",
+        "复刻判据对齐内核的 `isTrustedApiRequest()`：只看 Host / `sec-fetch-site` / Origin，**不看 Referer**。",
+        "`/status` 多一个 `trust.path`（`peer` / `legacy`）。退到兜底时面板上写一行灰字：",
+        "新增 `test/settings-trust.test.mjs`（7 项）—— 这个模块此前零测试覆盖，"
+      ]
+    },
+    "alphaxiv/openresearch@v0.2.28": {
+      "tag": "v0.2.28",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "glanderness/beeftv@v2.3.1": {
+      "tag": "v2.3.1",
+      "highlights": [
+        "MCP 调用记录与账号、模型、提示词设置升级：左侧导航「插件」下方整合 MCP 管理入口，新增近期调用记录（展示时间、客户端、工具、模型与已结算费用）并简化连接配置布局；模型服务支持搜索筛选模型，账号设置补充切换账号、带确认的退出登录与问题诊断页；画布提示词预设支持重命名并修复深色模式保存按钮显示，偏好设置新增图片与视频自定义反推提示词及生成完成提示音开关。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.5": {
+      "tag": "v2.100.5",
+      "highlights": [
+        "Add Kimi (Responses) as its own row under the Kimi login",
+        "Add GPT-6.2 Sol and Astra and upgrade subagent defaults",
+        "Stream the Linux listener table so a busy host is not refused",
+        "Refuse Anthropic redirects, keep chat caller restrictions, gate explicit SSH routes"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.141": {
+      "tag": "v0.9.141",
+      "highlights": [
+        "watch-pr no longer reads a fork PR whose workflows wait for maintainer approval as a repository with no checks. GitHub shows no check runs and no rollup for suc"
+      ]
+    },
+    "everyinc/compound-engineering-plugin@compound-engineering-v3.38.2": {
+      "tag": "compound-engineering-v3.38.2",
+      "highlights": [
+        "**ce-babysit-pr:** hold a failed check while its rerun is still running ([#2077]( ([0f7ae5e](",
+        "**ce-debug:** fix every site that repeats the root-cause mistake ([#2080]( ([a3d6a8e](",
+        "**ce-explain:** answer plain why/how questions from the record ([#2079]( ([8d9796f](",
+        "**ce-noslop:** keep passing sentences unchanged in edit mode ([#2069]( ([41216b7]("
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.39": {
+      "tag": "v6.19.39",
+      "highlights": [
+        "patch: Restore release publishing"
+      ]
+    },
+    "garrytan/gbrain@v0.60.739.0": {
+      "tag": "v0.60.739.0",
+      "highlights": [
+        "gbrain auth create <name> --member <id> without --scopes now mints a key with read and write only.",
+        "gbrain setup claude-code|codex --serves several --members <ids> --shape company"
+      ]
+    },
+    "promptfoo/promptfoo@code-scan-action-0.2.3": {
+      "tag": "code-scan-action-0.2.3",
+      "highlights": [
+        "The action now uses Undici 7.30.2, which includes fixes for handling credentials across redirects and for response integrity. [#12437]("
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.8.3": {
+      "tag": "langchain-core==1.8.3",
+      "highlights": [
+        "Changes since langchain-core==1.8.2 release(core): 1.8.3 (41942) fix(core): keep warning suppression context-local (41881) chore(infra): update vulnerable devel"
+      ]
+    },
+    "wonderwhy-er/desktopcommandermcp@v0.3.4": {
+      "tag": "v0.3.4",
+      "highlights": [
+        "Feature flag for transport layers +  rollout flags listeners"
+      ]
+    },
+    "comfy-org/comfyui@v0.46.0": {
+      "tag": "v0.46.0",
+      "highlights": [
+        "[Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes",
+        "[Partner Nodes] feat(MiniMax): add MiniMax H3 Image node",
+        "Update workflow templates to v0.11.106",
+        "Fix for some workflows not working properly."
+      ]
+    },
+    "microsoft/playwright-mcp@v0.0.86": {
+      "tag": "v0.0.86",
+      "highlights": [
+        "✨ Highlights - 🗂️ Resume extension tab groups — the connection page now lets you select a whole tab group or several individual tabs, rather than one tab at a t"
+      ]
+    },
+    "anthropics/claude-code@v2.1.328": {
+      "tag": "v2.1.328",
+      "highlights": [
+        "Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action",
+        "Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session",
+        "Added a notice in `/status` and `claude doctor` when an OpenTelemetry exporter has no endpoint and its data would likely be lost",
+        "Added `CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME`, which lets a host stop `claude -p --resume` and `--continue` from running a tool call that a hook deferred"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.69.0": {
+      "tag": "v0.69.0",
+      "highlights": [
+        "fix(core,cli): preserve literal `$` characters during template placeholder replacement",
+        "feat(cli): add /stats heatmap subcommand for daily token usage",
+        "fix(core): prevent __GCLI_EXPAND_TARGET__ env collision in expandEnvVars",
+        "chore(release): bump version to 0.69.0-nightly.20261104.g89e9d25d6"
+      ]
+    },
+    "microsoft/pyrit@v1.2.1": {
+      "tag": "v1.2.1",
+      "highlights": [
+        "Corrected package metadata so declared license files, third-party notices, and provenance files are included in wheel distributions ([#4257](",
+        "Included the ComicJailbreak MIT license in the declared license files."
+      ]
+    },
+    "margrop/wrong-notebook@v2026.11.19": {
+      "tag": "v2026.11.19",
+      "highlights": [
+        "新增 OpenAI Responses API 通用渠道",
+        "新增 MiniMax Code 国际站渠道",
+        "新增硅基流动国内站与国际站渠道",
+        "MCP 配图参数与 SVG 内嵌位图支持"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.28": {
+      "tag": "engine-v0.1.28",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.28). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "glanderness/beeftv@v2.3.2": {
+      "tag": "v2.3.2",
+      "highlights": [
+        "Windows 内置创作助手画布读写修复：修复升级至 `v2.3.1` 后 Windows 桌面端内置创作助手无法读取或修改画布（提示请求被中断、返回失败）的问题；本地命名管道连接正确归一化读超时与关闭错误，连续对话复用同一连接时不再提前取消后续画布读写请求。",
+        "合作伙伴展示更新：特别鸣谢新增「Infistar 无限星河」合作伙伴与一键接入说明。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.6": {
+      "tag": "v2.100.6",
+      "highlights": [
+        "Decide effort on every pinned turn with sessionPin.effort per-turn",
+        "Add LLMTR to the free directory",
+        "Support Business/Enterprise group-based spend_control quota",
+        "Expose native Claude passthrough as a dashboard, CLI and API setting"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.143": {
+      "tag": "v0.9.143",
+      "highlights": [
+        "watch-pr no longer calls a fork PR ready while its Actions workflows wait for maintainer approval and another app, such as a CLA bot, has reported a passing che"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.40": {
+      "tag": "v6.19.40",
+      "highlights": [
+        "patch: bump the dependencies group across 1 directory with 9 updates"
+      ]
+    },
+    "garrytan/gbrain@v0.60.743.0": {
+      "tag": "v0.60.743.0",
+      "highlights": [
+        "The plugin now finds OpenClaw's `assertActive` check under `ctx.hookInvocation`, so a run that OpenClaw already ended no longer counts toward the session.",
+        "An upgrade does not rewrite the plugin on its own. To install the fixed plugin, run `gbrain setup openclaw --skill-loading resolve` (or `shadow`) again, then restart the gateway."
+      ]
+    },
+    "openclaw/openclaw@v2026.11.6": {
+      "tag": "v2026.11.6",
+      "highlights": [
+        "**Smoother upgrades:** bridge the 2026.11.5 updater to the current release path and validate staged plugin dependencies correctly on Windows. (#200662, #200595) Authored",
+        "**Git updates:** skip unnecessary declaration builds during ordinary Git updates while preserving explicit build settings and release-build behavior.  Thanks @vincentkoc.",
+        "**Responses recovery:** recover saved conversation item conflicts before output and across run"
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.8.4": {
+      "tag": "langchain-core==1.8.4",
+      "highlights": [
+        "Changes since langchain-core==1.8.3 release(core): 1.8.4 (41964) feat(core): standardize finish reason on message-finish events (41926) feat(langchain): tag syn"
+      ]
+    },
+    "openai/codex@rust-v0.171.0": {
+      "tag": "rust-v0.171.0",
+      "highlights": [
+        "Added GPT-6.2 Sol and Astra to model catalogs, with Sol as the default catalog selection.",
+        "Added configurable undo and redo shortcuts to the non-Vim prompt composer, including restoration of attachments and large pastes.",
+        "Added `codex exec --remote <ADDR>` to start or resume noninteractive sessions on an existing app server.",
+        "Added `/rc` and `/remote` to manage local remote control and display device pairing codes from the TUI."
+      ]
+    },
+    "github/spec-kit@v1.4.3": {
+      "tag": "v1.4.3",
+      "highlights": [
+        "chore: bump version to 1.4.3",
+        "fix(extensions): report missing command files on install",
+        "test(integrations): make unknown integration checks independent of network",
+        "fix(git): handle non-ASCII branches over legacy pipes in create_new_feature_branch.py"
+      ]
+    },
+    "langchain-ai/langgraph@1.2.24": {
+      "tag": "1.2.24",
+      "highlights": [
+        "release(langgraph): 1.2.24",
+        "fix(langgraph): handle `REMOVE_ALL_MESSAGES` in `_messages_delta_reducer` and `None` checkpoints in `DeltaChannel`"
+      ]
+    },
+    "anthropics/claude-code@v2.1.329": {
+      "tag": "v2.1.329",
+      "highlights": [
+        "Added a trust dialog warning that says where a folder's hooks are declared",
+        "Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load",
+        "Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking",
+        "Added a \"Server message\" row to a server's page in `/mcp` that shows the JSON-RPC error message of a remote HTTP MCP server that refuses the connection"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.70.0": {
+      "tag": "v0.70.0",
+      "highlights": [
+        "Changelog for v0.69.0-preview.0",
+        "Changelog for v0.68.0",
+        "chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab",
+        "test(cli): remove redundant lowercase restart test in AdminSettingsChangedDialog"
+      ]
+    },
+    "nexu-io/openmotion@v0.2.0": {
+      "tag": "v0.2.0",
+      "highlights": [
+        "🎥 **A clearer home for video creation.** Find camera control, multi-shot video, native audio and model-specific video options in Cinema Studio. [#738](",
+        "🏷️ **152 Brand Kits for a consistent look.** Explore reusable brand identities and carry colors, typography and visual direction into the next cut. [#480]( · [#714](",
+        "🧩 **One workspace across more creative modes.** Explore now connects media studios, templates, Skills and project entry points so you can move f"
+      ]
+    },
+    "hkuds/deeptutor@v1.7.4": {
+      "tag": "v1.7.4",
+      "highlights": [
+        "**Windows:** Quit DeepTutor and use the v1.7.4 installer or portable ZIP. The Windows installer and portable app use the same new runtime verification key."
+      ]
+    },
+    "glanderness/beeftv@v2.4.0": {
+      "tag": "v2.4.0",
+      "highlights": [
+        "桌面端批量下载原生直拷与文件命名同步：桌面端多选批量下载素材改由原生后台流式直拷到所选目录，不再把大视频与高清图塞进页面内存或误跳报错页，重名自动追加序号防覆盖；导入本地文件时画布节点自动沿用原文件主名，单图与单视频下载及全屏预览保存同步沿用节点名与原格式后缀。",
+        "创作工作台统一体验、Windows 更新加固与前端依赖安全升级：统一图片/视频生成面板、模型供应商选择、参数记忆与全屏预览菜单，修复 macOS 多轨剪辑面板折叠与片段分割时长截短问题；Windows 自动更新准备阶段新增文件占用重试、早退检测与清晰中文失败诊断码；升级并加固前端依赖中的已知安全漏洞。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.7": {
+      "tag": "v2.100.7",
+      "highlights": [
+        "Run StepCode as a Step Plan transport",
+        "Drop Start at Login from the desktop Getting started and let Home hide it",
+        "Switch models on/off from Providers and an Overall tab in Models",
+        "Collapse account pool settings to title and switch; stack quota rows again"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.146": {
+      "tag": "v0.9.146",
+      "highlights": [
+        "watch-pr --expect-app <slug names a GitHub App that runs the repository's CI. The watcher used to skip any check suite that an app other than Actions had queued"
+      ]
+    },
+    "earendil-works/pi@v1.6.0": {
+      "tag": "v1.6.0",
+      "highlights": [
+        "Added `qwen4-max-preview` to the Qwen Token Plan Individual providers ([#12259](",
+        "Qwen Token Plan providers now use the current gateways (`tok"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.29.0": {
+      "tag": "v3.29.0",
+      "highlights": [
+        "Completion reports count statuses inside each phase. Fenced examples and quoted statuses stay out of the count. UTF-8 byte-order marks and indented headings no longer hide phases.",
+        "@kuei51307-hub for phase-scoped counting and shared fixtures in #381.",
+        "@ankitjha1405 for the checkbox-only proposal and initial implementation in #367."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.41": {
+      "tag": "v6.19.41",
+      "highlights": [
+        "patch: Stop re-running failed background message deliveries"
+      ]
+    },
+    "garrytan/gbrain@v0.60.748.0": {
+      "tag": "v0.60.748.0",
+      "highlights": [
+        "From 40 shards up, the largest shard is `test/setup.test.ts` on its own, so more shards cannot make it smaller."
+      ]
+    },
+    "anthropics/claude-code@v2.1.330": {
+      "tag": "v2.1.330",
+      "highlights": [
+        "Added `CLAUDE_CODE_FULL_SIGN_IN_LINK=1` to print the full sign-in link, if the short one shows an error or a script reads values from it",
+        "Self-hosted runner: Added `--start-dir` / `SELF_HOSTED_RUNNER_START_DIR` to have Claude start its work in a folder of a repository, while settings and hooks load as without it",
+        "Added a notice in cloud and self-hosted runner sessions when a plugin marketplace can't be fetched because its repository isn't one of the session's",
+        "Self-hosted runner: Added a notice when Anthropic-managed git refuses a plugin's own repository, naming the plugin and what to do"
+      ]
+    },
+    "nexu-io/openmotion@v0.2.1": {
+      "tag": "v0.2.1",
+      "highlights": [
+        "🎞️ **Start your next cut in Cinema Studio.** Browse Cinema templates, inspect generation presets and jump straight into a video project with a stronger starting point. [#729]("
+      ]
+    },
+    "saos-3624/dsh-see-now@v0.2.6": {
+      "tag": "v0.2.6",
+      "highlights": [
+        "`openWindow` 现在走一道\"同时只开一次\"的闸：启动在飞时，后到的调用直接拿同一个 promise。",
+        "收旧窗改用 `killWindowTree()`（Windows 走 `taskkill /T /F`）：原来 `process.kill(pid)` 杀的只是",
+        "窗口脚本同步上游（dsh-watch-together）：`chat.jsonl` 撞 `EACCES` 时 `append_user` 会用"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.19": {
+      "tag": "v0.1.19",
+      "highlights": [
+        "zlib: libz-sys goes from 1.1.31 to 1.1.33 in every crate, for",
+        "Read-only mode: `--read-only` on any command, or `GRAPHICLE_READ_ONLY=1`,",
+        "Releases check known vulnerabilities: a `vulnerabilities` workflow ranks",
+        "A folder n"
+      ]
+    },
+    "alphaxiv/openresearch@v0.2.29": {
+      "tag": "v0.2.29",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "glanderness/beeftv@v2.4.1": {
+      "tag": "v2.4.1",
+      "highlights": [
+        "本地 SQLite 单源存储、冷启动按需加载与画布交互优化：项目列表升级为按需摘要加载，大量重画布项目冷启动时不再逐张拉取完整详情，并修复桌面冷启动偶发清空画布摘要或未保存草稿的问题；画布文件夹、画板、创作对话与素材库收敛为本机 SQLite 单源读写，清理旧版浏览器镜像与历史废弃代码；支持画布标题原位编辑并优化窗口切回后的同步恢复。",
+        "模型能力驱动与内置助手升级：已声明视频模型的能力控件、参考素材约束与预计费用改由服务端实时目录与统一估价接口驱动，移除 H3 与人像档模型的客户端能力与报价硬编码，单张连线图给不支持参考模式的视频模型提交时自动匹配首帧生视频；移除内置创作助手官方渠道模型白名单限制，支持直接选用目录内所有具备文本对话能力的官方模型。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.8": {
+      "tag": "v2.100.8",
+      "highlights": [
+        "Grok Imagine 2.0/Video 1.5 bridges and quota/reset parity",
+        "Reuse normalized tools for text recovery",
+        "Publish local opt-out catalog status once",
+        "Live quota updates for provider account lists"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.46": {
+      "tag": "v6.19.46",
+      "highlights": [
+        "patch: Show FCC's failure category in provider error messages"
+      ]
+    },
+    "garrytan/gbrain@v0.60.753.0": {
+      "tag": "v0.60.753.0",
+      "highlights": [
+        "The check is now worked out once per query instead of once per fact row, so these reads do no extra lookups per row."
+      ]
+    },
+    "hkuds/nanobot@v0.4.2": {
+      "tag": "v0.4.2",
+      "highlights": [
+        "Long messages you send can collapse to keep the conversation easier to scan. Expand them with **Show more**, or copy the full text without expanding. [#6739](",
+        "Align the footer controls in the settings sidebar, and keep the model picker open when you reopen it quickly after switching presets. [Settings sidebar fix]( [#6743](",
+        "Dream can organize detailed knowledge in a Markdown wiki and keep a short memory summary in context. Existing memory files and custom Dream guides remain supported. [#4477]("
+      ]
+    },
+    "cursortouch/windows-mcp@v0.9.0": {
+      "tag": "v0.9.0",
+      "highlights": [
+        "fix(tree): skip windows that close during a capture instead of retrying them",
+        "fix(screenshot): add the capture origin to the image-to-screen conversion",
+        "fix(input): check that every MultiEdit text is a string before typing",
+        "fix(tree): sleep each window retry delay once instead of twice"
+      ]
+    },
+    "musistudio/claude-code-router@v3.1.6": {
+      "tag": "v3.1.6",
+      "highlights": [
+        "View CCR provider usage in the Codex desktop app.",
+        "Fix signed Node runtime discovery in current macOS Codex app layouts."
+      ]
+    },
+    "esengine/estella@v0.113.0": {
+      "tag": "v0.113.0",
+      "highlights": [
+        "Added - GPU compute jobs can overlap independent graphics passes on Metal. Enable asyncCompute in the app options or set Renderer.consoleVariables['r.rdg.asyncc"
+      ]
+    },
+    "margrop/wrong-notebook@v2026.11.22": {
+      "tag": "v2026.11.22",
+      "highlights": [
+        "MCP 补充记录作答、生成变式与判题工具",
+        "手机底栏第4项支持试卷和复习切换",
+        "接入题型专属讲解规则",
+        "文字分题缺口限制为 2 题，避免 OCR 错号并入前一题"
+      ]
+    },
+    "alphaxiv/openresearch@v0.2.30": {
+      "tag": "v0.2.30",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "glanderness/beeftv@v2.4.2": {
+      "tag": "v2.4.2",
+      "highlights": [
+        "内置创作助手整片提案崩溃修复与跨版本兼容：修复通过内置创作助手发起不含参考图的整片生成提案（例如文生图节点）后，再次打开画布触发页面报错异常的问题；后端新建提案统一输出空参考数组并归一化历史提案与任务校验比对，升级前已保存的历史提案、确认授权与进行中任务在升级后均可正常打开、确认与续跑。",
+        "画布顶栏长标题与素材接口修复：修复 macOS 与 Windows 上画布名较长时左上角画布切换按钮文字向左右溢出、与项目标题及保存状态图标重叠的问题（长名称自动省略并保留完整悬停提示）；修复删除不存在的素材记录时误返回 500 的问题，改为返回清晰的 404 提示。"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.151": {
+      "tag": "v0.9.151",
+      "highlights": [
+        "A Claude Code cloud session refuses GitHub GraphQL, so gh pr checks, gh pr merge, ship-pr, and watch-pr fail there. When gh pr checks fails with that refusal, f"
+      ]
+    },
+    "tt-a1i/archify@v3.3.0": {
+      "tag": "v3.3.0",
+      "highlights": [
+        "Sync labs/code-analysis with dev (3.1.x)",
+        "Sync labs/code-analysis with dev and address #998 review findings",
+        "release: enable v3.2.0 update notice and fix demo card clipping",
+        "Code Analysis module  synced with labs/code-analysis"
+      ]
+    },
+    "codewhale-hq/codewhale@v0.10.3": {
+      "tag": "v0.10.3",
+      "highlights": [
+        "What's in v0.10.3 Codewhale v0.10.3 brings a unified Plugins surface with Creator mode ([features] plugin_creator) and unmodified DeepSeek Harness (@deepseek-ai"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.47": {
+      "tag": "v6.19.47",
+      "highlights": [
+        "patch: Keep Claude sessions on FCC when Claude settings set env"
+      ]
+    },
+    "garrytan/gbrain@v0.60.761.0": {
+      "tag": "v0.60.761.0",
+      "highlights": [
+        "A history read that timed out used to drop everything it had read for its group of notes. It now keeps the versions it found, so those notes can still clear.",
+        "`gbrain book-mirror` marks a chapter the provider refused, or whose output filter stopped it, as failed with \"provider refusal or output fil"
+      ]
+    },
+    "openclaw/openclaw@v2026.11.7": {
+      "tag": "v2026.11.7",
+      "highlights": [
+        "**Conversation recovery:** Recover interrupted replies and child results across Gateway restarts without losing pending work. (#198905, #201544, #200924, #200967) Authored",
+        "**Talk transcription:** Use a saved Deepgram, ElevenLabs, or Mistral API key for live transcription.  Relat"
+      ]
+    },
+    "esengine/estella@v0.115.0": {
+      "tag": "v0.115.0",
+      "highlights": [
+        "Added - The Content Browser's columns can be sized. In the Columns view, drag the edge between two column headers to move it: the column on its left takes the w"
+      ]
+    },
+    "pbakaus/impeccable@loop-v0.2.2": {
+      "tag": "loop-v0.2.2",
+      "highlights": [
+        "With nothing waiting, Loop's first card copies a short prompt so your agent can say hi, and its hello arrives as its first card. Loop no longer wakes a Codex se"
+      ]
+    },
+    "googlechrome/modern-web-guidance@v1.0.2": {
+      "tag": "v1.0.2",
+      "highlights": [
+        "Updated the **[modern-web-guidance]( skill to list `js` among the broader discipline guides to retrieve alongside use-case guides and updated the skill version hash.",
+        "Updated the **[conditional-async-dependencies]( guide to fix a typo in the conditional polyfill pattern description.",
+        "Updated the **[passkey-authentication]( guide to give every sign-in input a visible `<label>` associated through"
+      ]
+    },
+    "glanderness/beeftv@v2.4.4": {
+      "tag": "v2.4.4",
+      "highlights": [
+        "视频超分纯元数据估价与统一零拷贝预检：视频超分估价改为纯元数据单路径，移除估价期静默上传兜底，并与字幕擦除共用单次打开零拷贝预检及真实宽高/时长回填；统一单源大小限额校验与 4xx/5xx 真实中文报错透传，环境检查补充 `ffprobe` 可执行性检测。"
+      ]
+    },
+    "volcengine/openviking@v0.5.6": {
+      "tag": "v0.5.6",
+      "highlights": [
+        "**QueueFS 任务顺序与恢复**：后台消息新增按目标串行和按组固定处理归属的调度能力。External、Compile 和 Memory 任务在忙碌、重试、取消与进程恢复时保留原消息及顺序，SessionCommit 会等待已接受的记忆批次真正落稳后再确认队列消息。[#7584](",
+        "**Compile 配置、执行与快照分离**：Compile 现在以 `compile_name` 管理持久配置，每次执行使用独立任务 ID、冻结输入、增量基线和 Git 快照；复杂模式改为隔离的 Markdown 文件 worker，VikingBot 另增简单编译模式。配置、定时触发、运行、输出和回滚的职责更清楚。[#7737](",
+        "**Privacy 安全执行外部命令**：新增 `ov privacy run`，可在环境变量、env 文件或命令参数中解析 `{{ov_privacy:...}}` 引用，并在子进程标准输出和错误输出中重新遮蔽敏感值；解析失败时不会启动子进程。隐私检测也统一了匹配逻辑并减少误报。[#7760](",
+        "**检索与 MCP**：MCP 检索工具支持标签过滤，关键词搜索开放高级参数，召回会用剩余上下文预算补齐摘要；Grep 达到结果上限时会明确告知调用方。[#7808]("
+      ]
+    },
+    "thu-maic/openmaic@v1.5.0": {
+      "tag": "v1.5.0",
+      "highlights": [
+        "Coming from 1.5.0-rc.3, there are no new migrations.",
+        "Read **Behavior Changes** below: the package canvases become the default for slide editing and playback, and conversation compaction is on by default where the agent runtime runs."
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.153": {
+      "tag": "v0.9.153",
+      "highlights": [
+        "On Windows, open-pstack launches a harness installed as a .cmd or .bat shim through cmd.exe. It wrapped each argument in double quotes, which leave %NAME% open "
+      ]
+    },
+    "codewhale-hq/codewhale@v0.10.4": {
+      "tag": "v0.10.4",
+      "highlights": [
+        "What's in v0.10.4 Codewhale v0.10.4 is a hotfix release. Ctrl+V no longer pastes text twice in Windows Terminal, which also doubled API keys pasted into /provid"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.29.1": {
+      "tag": "v3.29.1",
+      "highlights": [
+        "Arian Valdivieso (@arianvaldivieso) wrote the evaluation guide correction, submitted",
+        "@inverteum corrected the named-plan walkthrough ."
+      ]
+    },
+    "garrytan/gbrain@v0.60.766.0": {
+      "tag": "v0.60.766.0",
+      "highlights": [
+        "perplexity-research sends only the topic and public facts by default and asks before sending page content; its example keeps the API key off the command line.",
+        "brain-pdf hands back the file and sends it elsewhere only to a recipient the user confirms.",
+        "meeting-ingestion, two-tier-extraction, research-compendium and company-brainify say what paid or scheduled work they start, and ask first.",
+        "Examples use placeholder names, paths and sizes, and leftover provenance tags and test-only notes are gone from skill files."
+      ]
+    },
+    "openai/codex@rust-v0.172.0": {
+      "tag": "rust-v0.172.0",
+      "highlights": [
+        "Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal.",
+        "Press `Tab` to complete arguments for supported slash commands. For example, `/mcp lo` completes to `/mcp login`.",
+        "Jump between task groups in the agent command center with `Shift+Up` and `Shift+Down`.",
+        "Optional stdio MCP servers with cached tool lists now start on their first tool call by default."
+      ]
+    },
+    "getzep/graphiti@mcp-v1.1.4": {
+      "tag": "mcp-v1.1.4",
+      "highlights": [
+        "The `--temperature` help text states that the Anthropic provider ignores it.",
+        "The combined FalkorDB guide uses the correct Compose file name, and its port example keeps the `127.0.0.1` bindings.",
+        "MCP server 1.1.4 requires `graphiti-core>=0.32.0`. The Docker images use graphiti-core 0.32.0 (#2178, #2203).",
+        "Upgraded Pillow, aiohttp, OpenTelemetry, setuptools, and nbconvert for Dependabot alerts ."
+      ]
+    },
+    "github/spec-kit@v1.4.4": {
+      "tag": "v1.4.4",
+      "highlights": [
+        "chore: bump version to 1.4.4",
+        "Update T-Shirt Sizing Gate to v0.2.1",
+        "Exit non-zero from integration upgrade when no integration is installed",
+        "fix: prevent integration catalog removal under environment override"
+      ]
+    },
+    "anthropics/claude-code@v2.1.331": {
+      "tag": "v2.1.331",
+      "highlights": [
+        "Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS",
+        "Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)",
+        "Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested",
+        "Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute limit"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.71.1": {
+      "tag": "v0.71.1",
+      "highlights": [
+        "fix(patch): cherry-pick aafdfdf to release/v0.71.0-pr-30420 to patch version v0.71.0 and create version 0.71.1"
+      ]
+    },
+    "esengine/estella@v0.116.0": {
+      "tag": "v0.116.0",
+      "highlights": [
+        "Added - A stop clip can land where the character stops. An animator state gains distanceParameter: a float saying how far the character has left to go, and the "
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.11.0": {
+      "tag": "skill-v4.11.0",
+      "highlights": [
+        "**Every save says where it went.** A critique, audit or scan ends with `Saved to Impeccable` and its link, or says plainly why it wasn't saved.",
+        "**Critiques carry their pictures.** A saved critique names the page it viewed, so Impeccable can show that page on desktop and phone beside the findings.",
+        "**Taste for the kind of work.** Your agent reads the design rules for what it is making (web, slides or motion), not all of them at once."
+      ]
+    },
+    "openai/codex-security@npm-v0.11.0": {
+      "tag": "npm-v0.11.0",
+      "highlights": [
+        "**Deep Scan on Windows.** Deep Scan retries a heartbeat or receipt update when another process briefly holds the file open. If the write fails, the previous file stays intact.",
+        "**Workbench.** Listing global findings no longer"
+      ]
+    },
+    "saos-3624/dsh-see-now@v0.2.8": {
+      "tag": "v0.2.8",
+      "highlights": [
+        "没有功能变化，是 0.2.7 的收尾 0.2.7 发布的那一版，工具 description 超了项目自己的常驻文案预算（3946 3800 字符）， CI 在两个 Node 版本上都红。 这一版把那段总开关说明从 350 字压成三句 —— 「这是什么 reason / 你打不开 / 请用户开」—— 细节留在 see_"
+      ]
+    },
+    "glanderness/beeftv@v2.4.5": {
+      "tag": "v2.4.5",
+      "highlights": [
+        "官方算力无感热同步、声音克隆参考与有声无画视频兼容回退：BeefTV 官方算力模型目录与价格升级为 `ETag/304` 与内联价格静默热更新，无需手动刷新即可获取最新模型和实时计费；声音克隆与音频全能参考按服务端能力动态放行参考音轨，补齐画布连线与本地音频直传；视频播放器新增有声无画与不可解码视频轨检测，统一自动回退兼容 H.264 转码播放。",
+        "插件隔离、大画布稳定性与自定义渠道修复：加固插件异常 OOM 隔离与安装目录布局，修复自定义渠道（BYOK）生成确认卡死、切画布偶发丢节点、大画布读取超时及托管视频约束校验问题。"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.155": {
+      "tag": "v0.9.155",
+      "highlights": [
+        "`/poteto-help` lists `/reframe` in its table of skills."
+      ]
+    },
+    "tt-a1i/archify@v3.3.1": {
+      "tag": "v3.3.1",
+      "highlights": [
+        "release: publish stable 3.3.0 update manifest",
+        "chore: sync dev with main and start v3.3.1-dev.1 cycle",
+        "feat(dsh): prepare 1.2.0 bundling Archify 3.3.0 for DSH 0.2.2-rc.5",
+        "docs(dsh): record published 1.2.0 release"
+      ]
+    },
+    "byoungd/up@v1.1.0": {
+      "tag": "v1.1.0",
+      "highlights": [
+        "**中文版**：455 页 PDF · 88 章 EPUB 3.3 · 中文为主版本。",
+        "**Covers** carry the new titles; EPUB metadata now includes a subtitle, UUID identifier, date, subjects, edition 1.1.0 and series information. No ISBN or publisher was invented.",
+        "EPUBCheck error: the NCX `dtb:uid` now matches the OPF unique identifier.",
+        "English PDF rendered Chinese glossary terms as black squares; both editions now embed the OFL Noto subsets and check glyph coverage."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.54": {
+      "tag": "v6.19.54",
+      "highlights": [
+        "patch: Accept unsigned thinking from native Messages providers"
+      ]
+    },
+    "garrytan/gbrain@v0.60.768.0": {
+      "tag": "v0.60.768.0",
+      "highlights": [
+        "gbrain repair ghost-pages now soft-deletes a page only when a commit deleted its file, because only then does Git still hold what the file held.",
+        "The skill resolver's per-session budget for skill lists, skills.resolver.session_token_budget, now defaults to 8,000 tokens instead of 2,000."
+      ]
+    },
+    "openclaw/openclaw@v2026.11.9": {
+      "tag": "v2026.11.9",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools.",
+        "npm package:",
+        "registry tarball:"
+      ]
+    },
+    "getzep/graphiti@mcp-v1.1.5": {
+      "tag": "mcp-v1.1.5",
+      "highlights": [
+        "The combined FalkorDB image builds in one stage on `falkordb/falkordb:latest`, and it does not run apt. Before, the apt step failed because the FalkorDB image has no perl .",
+        "The `--temperature` help text states that the Anthropic provider ignores it.",
+        "The combined FalkorDB guide uses the correct Compose file name, and its port example keeps the `127.0.0.1` bindings.",
+        "MCP server 1.1.5 requires `graphiti-core>=0.32.0`. The Docker images use graphiti-core 0.32.1 (#2178, #2203, #2208)."
+      ]
+    },
+    "upstash/context7@@upstash/context7-pi@0.2.0": {
+      "tag": "@upstash/context7-pi@0.2.0",
+      "highlights": [
+        "Minor Changes - 32dccfd: Agents pass the version a project uses as its own value, not as a suffix of the library ID. query-docs (MCP and pi) takes a version inp"
+      ]
+    },
+    "chromedevtools/chrome-devtools-mcp@chrome-devtools-mcp-v1.14.0": {
+      "tag": "chrome-devtools-mcp-v1.14.0",
+      "highlights": [
+        "add --backgroundNewPages to keep new_page tabs in the background ([#3539]( ([7a39d6d](",
+        "add abort and allow-origin network mocks ([#3421]( ([eb4b53d](",
+        "add inspect-in-devtools skill and claude plugin command ([#2696]( ([aa977a6](",
+        "add network requests from service workers ([#3554]( ([11162da]("
+      ]
+    },
+    "anthropics/claude-code@v2.1.332": {
+      "tag": "v2.1.332",
+      "highlights": [
+        "Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names",
+        "Added \"Always deliver\" to the prompt for held messages from other sessions",
+        "Added a footer line that stays while a flagged message has your session on a different model, until you pick one with `/model`",
+        "Added an OpenTelemetry `assistant_response` event for text Claude sends through SendUserMessage or Cowork's message tool, when response logging is on"
+      ]
+    },
+    "tauricresearch/tradingagents@v1.0.0": {
+      "tag": "v1.0.0",
+      "highlights": [
+        "TradingAgents: Towards Agentic Finance Research.",
+        "Agents: Equity Research, Macro Strategy, Quant Research and Risk Analysis research in parallel and report back.",
+        "Skills: sixteen built-in research methods, from an earnings review to a DCF valuation.",
+        "Your own agents and skills, as Markdown files."
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.11.1": {
+      "tag": "skill-v4.11.1",
+      "highlights": [
+        "**Init gets straight to your product.** `/impeccable init` opens with its first question."
+      ]
+    },
+    "saos-3624/dsh-see-now@v0.2.9": {
+      "tag": "v0.2.9",
+      "highlights": [
+        "`mic.py` 写死 `D:/asr-local/models-sherpa`；",
+        "`window.py` 把子进程 stderr 丢掉；",
+        "`_poll_chat()` 每 250ms 把状态清空。"
+      ]
+    },
+    "nicobailon/visual-explainer@v0.16.0": {
+      "tag": "v0.16.0",
+      "highlights": [
+        "**Figures number themselves.** Leave a caption's number empty and the page writes `Fig. 1`, `Fig. 2`, … in order, and links to a figure get its number too.",
+        "**A sidebar for long pages.** On a wide screen, the section list can sit in a left column with subsections indented under their section. Phones keep the bar across the top.",
+        "**Diagrams with fewer misplaced labels.** Plain box-and-arrow diagrams are laid out automatically; diagrams that need more are still drawn by hand.",
+        "**The page check sees every figure.** Figures in collapsed sections are checked and pictured, and figures that don't fit on the contact sheets are saved as their own images."
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.10": {
+      "tag": "v2.100.10",
+      "highlights": [
+        "Follow Codex GPT-Live defaults and gpt-transcribe fields",
+        "RunAPI Standard sponsor preset, README row and docs",
+        "Relay public GPT-Live sessions for API-key providers",
+        "Opt the legacy opencodex provider table into Cyber access programs"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.157": {
+      "tag": "v0.9.157",
+      "highlights": [
+        "On Codex, codex-tools.md now says how to save a resume checkpoint under the workspace-write sandbox, which makes .git read-only and so blocked every checkpoint "
+      ]
+    },
+    "tt-a1i/archify@v3.3.2": {
+      "tag": "v3.3.2",
+      "highlights": [
+        "release: publish stable 3.3.1 update manifest",
+        "fix(story): keep playback seeking usable on narrow screens",
+        "chore: sync dev with main and start v3.3.2-dev.1 cycle",
+        "fix(seo): resolve Bing SEO warnings and ship GEO v4 v3.3 capabilities & 100k drafts"
+      ]
+    },
+    "earendil-works/pi@v1.6.1": {
+      "tag": "v1.6.1",
+      "highlights": [
+        "New Features - Decision models in codemode: GitHub Copilot's gpt-6-luna-decisions and Radius decision models can be called from codemode models.classify(), and "
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.55": {
+      "tag": "v6.19.55",
+      "highlights": [
+        "patch: Skip replay for unsigned Messages thinking in Chat output"
+      ]
+    },
+    "garrytan/gbrain@v0.60.772.0": {
+      "tag": "v0.60.772.0",
+      "highlights": [
+        "chat_fallback_on_refusal now defaults to false.",
+        "`gbrain doctor --only chat_fallback_chain` says when refusal fallback is off by default and names the command that turns it on."
+      ]
+    },
+    "openclaw/openclaw@v2026.11.10": {
+      "tag": "v2026.11.10",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.8.5": {
+      "tag": "langchain-core==1.8.5",
+      "highlights": [
+        "Changes since langchain-core==1.8.4 release(core): 1.8.5 (42103) fix(core): reuse provider message id on later stream chunks (42050) docs(core): clarify v3 runt"
+      ]
+    },
+    "github/spec-kit@v1.4.5": {
+      "tag": "v1.4.5",
+      "highlights": [
+        "chore: bump version to 1.4.5",
+        "fix(extensions): keep TOML command prompts identical to the body",
+        "fix(scripts): reconfigure setup_plan.py streams as UTF-8",
+        "Update SpecKit Grill Me extension to v1.0.3"
+      ]
+    },
+    "langchain-ai/langgraph@cli==0.4.44": {
+      "tag": "cli==0.4.44",
+      "highlights": [
+        "feat(cli): add url to deploy list --json",
+        "release(cli): 0.4.44",
+        "fix(cli): omit an empty secrets list when updating a deployment",
+        "chore(deps): bump opentelemetry-api from 1.45.1 to 1.45.2 in /libs/cli"
+      ]
+    },
+    "tauricresearch/tradingagents@v1.0.1": {
+      "tag": "v1.0.1",
+      "highlights": [
+        "Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of \"Carry out the plan\".",
+        "Reports: the report starts with the answer; progress notes written along the way are left out.",
+        "Price history: a one-year window that spans February 29 is no longer refused.",
+        "Correlation: returns over only three shared dates are refused instead of reported as a perfect +1 or -1; four dates are the minimum."
+      ]
+    },
+    "esengine/estella@v0.118.0": {
+      "tag": "v0.118.0",
+      "highlights": [
+        "Added - VR is switched on in Project Settings, and Play offers Enter VR. Project Settings Rendering has a VR headsets (WebXR) switch, so features.rendering.vr n"
+      ]
+    },
+    "glanderness/beeftv@v2.5.0": {
+      "tag": "v2.5.0",
+      "highlights": [
+        "画布媒体工作流、本地素材自动导出与批量下载升级：桌面端支持按项目自动保存生成结果到本地目录及一键下载全部项目素材，画布批量下载默认沿用节点原名、不再强制拼接序号前缀；整合优化图层拆分排布、画布内视频快捷裁剪与局部重拍、AI 画质提升节点交互及活跃任务面板；修复视频全屏退出与空格键播放、竖图缩放比例、个人素材库文件夹筛选、停止取回与多角度编辑器图片预览问题。"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.158": {
+      "tag": "v0.9.158",
+      "highlights": [
+        "On Pi, a pi agent host: t3 line in the sheet runs each agent without a worktree as a T3 Code child thread of the session's thread, when the session runs inside "
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.56": {
+      "tag": "v6.19.56",
+      "highlights": [
+        "patch: decode DuckDuckGo result URLs and titles once"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.0": {
+      "tag": "@upstash/context7-mcp@4.9.0",
+      "highlights": [
+        "4c98769: The hosted HTTP server serves the Agent Skills a teamspace installed in the Context7 dashboard over the MCP skills extension, next to the `context7-mcp` skill."
+      ]
+    },
+    "margrop/wrong-notebook@v2026.11.28": {
+      "tag": "v2026.11.28",
+      "highlights": [
+        "错题打印支持关闭原题图片",
+        "支持批量修改来源与年级，多题预览页统一设置来源",
+        "试卷批改进度按已批改题数显示",
+        "MCP 错题工具兼容 6 位短 ID"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.32": {
+      "tag": "engine-v0.1.32",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.32). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "glanderness/beeftv@v2.5.1": {
+      "tag": "v2.5.1",
+      "highlights": [
+        "- Midjourney v8.2 风格参数面板与默认 2K 生图尺寸调整：新增 Midjourney v8.2 风格参数面板（支持 Raw、质量、风格化、构图多样性、排除词与风格/个性化码，提交时自动拼接且提示词手写参数优先），扩展 1K/2K（--hd）16 档尺寸预设（含 21:9），支持提示词输入 --ar /"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.159": {
+      "tag": "v0.9.159",
+      "highlights": [
+        "On Windows with pi agent host: hc, /pstack-agents now reports an agent as finished when its run ends. A compiled Pi binary reports its script as a path under Bu"
+      ]
+    },
+    "earendil-works/pi@v1.7.0": {
+      "tag": "v1.7.0",
+      "highlights": [
+        "**[Terminal session resume]( Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.",
+        "**[Image generation in codemode]( Generate images with Radius, or set the aspect ratio and size when using OpenRouter image models.",
+        "Added optional `{ aspectRatio, size }` as the third argument to codemode `models.generateImages()`"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.58": {
+      "tag": "v6.19.58",
+      "highlights": [
+        "patch: Continue streams after unsigned Messages thinking"
+      ]
+    },
+    "garrytan/gbrain@v0.60.778.0": {
+      "tag": "v0.60.778.0",
+      "highlights": [
+        "The built-in model defaults now name the newest models in each family.",
+        "search and query now widen a hit on a long page to its matching section by default."
+      ]
+    },
+    "yusufkaraaslan/skill_seekers@v3.11.0": {
+      "tag": "v3.11.0",
+      "highlights": [
+        "The OpenAI extras require SDK 1.76.0 or newer for Responses API file search. Installing from `requirements.txt` now uses the package’s Anthropic SDK minimum of 0.76.0.",
+        "The Chinese README clarifies terminology for scraping, source merging, and quality checks .",
+        "Video setup can create a virtual environment with a uv-managed Python 3.10 installation on POSIX systems.",
+        "OpenAI upload publishes an indexed Responses API knowledge base. The returned `skill_id` is a vector store ID (`vs_...`). Store metadata contains the model and instructions file"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.1": {
+      "tag": "@upstash/context7-mcp@4.9.1",
+      "highlights": [
+        "41f84a1: The hosted HTTP server sends the version of the snapshots it holds in `X-Context7-Snapshot-Version`, so polls without a change skip the download again."
+      ]
+    },
+    "superclaude-org/superclaude_framework@v4.3.1": {
+      "tag": "v4.3.1",
+      "highlights": [
+        "Fixed the broken AIRIS MCP Gateway Docker Compose download URL. (#564, #584)",
+        "Added automatic setup of AIRIS configuration files and bind-mount directories to prevent Docker from creating root-owned paths.",
+        "Fixed API key handling for the 21st.dev Magic MCP server using `TWENTY_FIRST_API_KEY`.",
+        "Made Sequential and Context7 MCP references conditional in command files."
+      ]
+    },
+    "esengine/estella@v0.120.0": {
+      "tag": "v0.120.0",
+      "highlights": [
+        "Added - Action games get their feel from fields, not code. A ThirdPersonController forgives a jump pressed just before landing (jumpBuffer) or just after walkin"
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.12.0": {
+      "tag": "skill-v4.12.0",
+      "highlights": [
+        "**Engine 0.1.32.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs."
+      ]
+    },
+    "glanderness/beeftv@v2.6.0": {
+      "tag": "v2.6.0",
+      "highlights": [
+        "- 画布时间线升级顶栏一等入口、本机原生 FFmpeg 合成与视频行内精确裁剪（683、685、689）：在画布顶栏直接提供「时间线」入口（空画布也可随时打开编排与预览），成片合成默认切换为本机后端原生 FFmpeg 渲染并直接绑定回画布，免去浏览器端导出再二次上传；补齐画幅比例切换、片段分割、独立音画轨道与音量调节、"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.11": {
+      "tag": "v2.100.11",
+      "highlights": [
+        "Add macOS menu bar-only mode",
+        "Show interrupted WebSocket response delivery",
+        "Expand seeded models and allow Claude models",
+        "Relay Codex host tools and multimodal conversation history"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.160": {
+      "tag": "v0.9.160",
+      "highlights": [
+        "On Pi, a pi agent host: orca line in the sheet runs each agent as an interactive pi in its own tab of the session's [Orca](https://github.com/stablyai/orca) wor"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.29.3": {
+      "tag": "v3.29.3",
+      "highlights": [
+        "@Eapp1e added the plan and progress log checks and the multi-turn shell and PowerShell tests (PR #397).",
+        "@YruLoz added phase-budget renewal, preserved worker ledger progress and covered reopened phases (PR #396)."
+      ]
+    },
+    "garrytan/gbrain@v0.60.781.0": {
+      "tag": "v0.60.781.0",
+      "highlights": [
+        "Shared skills: a file under skills/conventions/ has one copy for every skill that holds it.",
+        "Google contact pages now carry only the addresses and phones on the contact card itself."
+      ]
+    },
+    "openclaw/openclaw@v2026.11.11": {
+      "tag": "v2026.11.11",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.20": {
+      "tag": "v0.1.20",
+      "highlights": [
+        "Indexing a repository no longer looks at a path on another machine",
+        "every shared reader (file checks, path resolution, the source",
+        "a symbolic link to another machine is not followed, unless the path",
+        "a shell script's paths must also stay inside the folder being"
+      ]
+    },
+    "glanderness/beeftv@v2.6.2": {
+      "tag": "v2.6.2",
+      "highlights": [
+        "代码清理与仓库质量门禁加固（#710–#716）：清理旧版剪辑插件残留模块与未用依赖，补齐第三方开源许可审计与只读仓库卫生检查并接入 CI 质量门禁，同步更新代码地图与公开文档。"
+      ]
+    },
+    "garrytan/gbrain@v0.60.785.0": {
+      "tag": "v0.60.785.0",
+      "highlights": [
+        "The nightly race hunt (every Postgres-arm test file, at least 3 times) may now use up to 36 shards of 55 minutes instead of 24, so the 971 files it covers run again instead o"
+      ]
+    },
+    "openclaw/openclaw@v2026.11.12": {
+      "tag": "v2026.11.12",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.0.1": {
+      "tag": "v7.0.1",
+      "highlights": [
+        "**Spec-folder folding.** Count `Requirements` lines (and preserve `CAP-` source references) without a list marker when folding pre-release spec folders during migration ([#3305](",
+        "**README & docs visual system.** Refresh the v7 README banner and delivery-loop overview diagram (including the docs-site SVG) onto the shared visual system ([#3302]("
+      ]
+    },
+    "esengine/estella@v0.121.1": {
+      "tag": "v0.121.1",
+      "highlights": [
+        "Fixed - Foliage, terrain collision and other chunked content no longer stop building when a gated plugin asks for it first. chunksOf called inside the build of "
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.12.1": {
+      "tag": "skill-v4.12.1",
+      "highlights": [
+        "**Engine 0.1.33.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs."
+      ]
+    },
+    "googlechrome/modern-web-guidance@v1.0.3": {
+      "tag": "v1.0.3",
+      "highlights": [
+        "Updated the **[dialog]( guide to correct the WCAG 2.4.11 guidance for non-modal dialogs, which must not completely obscure focused elements.",
+        "Updated the **[improve-next-page-load-performance]("
+      ]
+    },
+    "glanderness/beeftv@v2.6.3": {
+      "tag": "v2.6.3",
+      "highlights": [
+        "代码与结构清理（#720、#724）：移除已退役的独立创作历史页、语音原型测试页及冗余样式与封装，进一步收紧结构与死代码预算。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.12": {
+      "tag": "v2.100.12",
+      "highlights": [
+        "Include provider, model, and account label in upstream failure warning",
+        "Refresh RunAPI placement, referral link and runapi.host base URL",
+        "Opt in to a retryable replay-refusal status (carry #9199)",
+        "Named accounts, live ACP model discovery, and per-model reasoning levels (carry #9166 #9167 #9168)"
+      ]
+    },
+    "volcengine/openviking@v0.5.7": {
+      "tag": "v0.5.7",
+      "highlights": [
+        "**记忆与隐私能力升级**：支持基于多轨迹结构化证据提炼经验记忆（[#7957]( Compile 状态（[#8292]( Betterleaks 与 OpenViking Key 检测（[#8585](",
+        "**核心性能与稳定性修复**：",
+        "递归删除改为 URI 范围清理并跳过不必要的记忆引用扫描，大幅降低大目录删除开销（[#8190](",
+        "`grep` 正则匹配迁移至 Rust（[#8289]( 验签迁移至 PyJWT（[#8330]("
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.161": {
+      "tag": "v0.9.161",
+      "highlights": [
+        "On Pi with pi agent host: t3, a steer that T3 Code does not answer now gives up after ten times the kill grace, 50 seconds by default. The run then goes on, and"
+      ]
+    },
+    "tt-a1i/archify@v3.3.3": {
+      "tag": "v3.3.3",
+      "highlights": [
+        "chore: sync main (v3.3.2 promotion and CI fixes) back into dev",
+        "fix(code-analysis): preserve reports across failed publication",
+        "docs(site): fact-check the agent-diagrams guide against v3.3.2",
+        "docs(site): fact-check the agent-diagrams guide against v3.3.2 (main)"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.65": {
+      "tag": "v6.19.65",
+      "highlights": [
+        "patch: Check vendor installer downloads and keep tests off real downloads"
+      ]
+    },
+    "garrytan/gbrain@v0.60.791.0": {
+      "tag": "v0.60.791.0",
+      "highlights": [
+        "gbrain skillify scaffold now picks its folder the way gbrain skills save-dir does."
+      ]
+    },
+    "openclaw/openclaw@v2026.11.13": {
+      "tag": "v2026.11.13",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.2": {
+      "tag": "@upstash/context7-mcp@4.9.2",
+      "highlights": [
+        "Patch Changes - 1783909: While a library's source is being indexed, the code tools answer with an MCP task for clients that declare the Tasks extension (io.mode"
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.1.0": {
+      "tag": "v7.1.0",
+      "highlights": [
+        "**Cross-skill rules (`rules.toml` / `rules.user.toml`), unified `bmad-customize`, and `--check` validation.** Teams and individuals can apply shared `[agen"
+      ]
+    },
+    "anthropics/claude-code@v2.1.333": {
+      "tag": "v2.1.333",
+      "highlights": [
+        "Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch",
+        "Added the ability for Claude to stop one running agent of a workflow while the others continue",
+        "Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit",
+        "Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together"
+      ]
+    },
+    "agentgateway/agentgateway@v1.8.0": {
+      "tag": "v1.8.0",
+      "highlights": [
+        "Bedrock now uses the native endpoints by default, which need different IAM permissions.",
+        "The default user identity now prefers the JWT email.",
+        "`passthrough` on a model again forces passthrough for every path.",
+        "`cr.agentgateway.dev/agentgateway:v1.8.0`"
+      ]
+    },
+    "google/agentmesh@v0.3.0": {
+      "tag": "v0.3.0",
+      "highlights": [
+        "**The same rule applies to an MCP service that has a backend credential.** `e"
+      ]
+    },
+    "esengine/estella@v0.123.0": {
+      "tag": "v0.123.0",
+      "highlights": [
+        "**Name pictures by category and label in a sprite library, and draw one with a SpriteResolver.** A sprite library (`."
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.13.0": {
+      "tag": "skill-v4.13.0",
+      "highlights": [
+        "**Critiques that remember.** A critique lists every finding, and when you critique the same page again it shows what changed since the last run."
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.21": {
+      "tag": "v0.1.21",
+      "highlights": [
+        "Session capture (`graphicle sessions import`, which the Claude Code,",
+        "The `cwd`, `git_branch`, `files_touched` and `tools` metadata of a",
+        "A captured turn's `capt"
+      ]
+    },
+    "glanderness/beeftv@v2.7.0": {
+      "tag": "v2.7.0",
+      "highlights": [
+        "代码减法清理与测试维护（#729、#740）：移除已无入口的旧短剧工作台页面与 1.1 万余行历史死代码，将代码高亮切换为按需加载的 `shiki/core` 以缩减客户端资源体积，并同步清理 `go vet` 警告与更新技能/助手测试契约。"
+      ]
+    },
+    "volcengine/openviking@python-sdk@0.1.22": {
+      "tag": "python-sdk@0.1.22",
+      "highlights": [
+        "发布版本 python-sdk@0.1.22，包含常规功能迭代与问题修复。"
+      ]
+    },
+    "thu-maic/openmaic@v1.6.0": {
+      "tag": "v1.6.0",
+      "highlights": [
+        "1.6.0 brings a guided PBL tutor companion with project explanation boards, an opt-in PostgreSQL video export queue, and package-only slide rendering, alongside "
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.163": {
+      "tag": "v0.9.163",
+      "highlights": [
+        "On Pi with pi agent host: orca, the next run of a worktree agent whose worktree create gave up, or whose launching pi exited while it ran, now opens its tab in "
+      ]
+    },
+    "tt-a1i/archify@v3.3.4": {
+      "tag": "v3.3.4",
+      "highlights": [
+        "release: publish v3.3.3 stable update manifest",
+        "chore: sync dev with main and start v3.3.4-dev.1 cycle",
+        "Link contributor-card replies to interactive cards",
+        "Link contributor-card replies to interactive cards (main)"
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.10": {
+      "tag": "desktop-v0.1.10",
+      "highlights": [
+        "Computer tool can read and press app menu-bar items (4191)."
+      ]
+    },
+    "twigpine/openclaude@v0.38.0": {
+      "tag": "v0.38.0",
+      "highlights": [
+        "/focus command and focus view for the fullscreen transcript ([#2546]( ([97a3158](",
+        "**bg:** add scriptable wait command for background sessions ([#2557]( ([c61b6b5](",
+        "**code-mode:** add isolated QuickJS execution runtime ([3dae0a1](",
+        "**code-mode:** bridge guest calls through canonical tool execution ([5195bc8]("
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.67": {
+      "tag": "v6.19.67",
+      "highlights": [
+        "patch: Pass per-request provider inputs as one ProviderCall"
+      ]
+    },
+    "garrytan/gbrain@v0.60.794.0": {
+      "tag": "v0.60.794.0",
+      "highlights": [
+        "Stable release v0.60.794.0: every change since the previous stable release, v0.60.793.0, newest first. What changed since v0.60.793.0: 1 change. Plus 0 fixes an"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.1": {
+      "tag": "v2026.12.1",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "openai/codex@rust-v0.173.0": {
+      "tag": "rust-v0.173.0",
+      "highlights": [
+        "Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)",
+        "Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request.",
+        "Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running.",
+        "Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy."
+      ]
+    },
+    "comfy-org/comfyui@v0.47.0": {
+      "tag": "v0.47.0",
+      "highlights": [
+        "Add Partner Node PR title check",
+        "Preserve frontend contract evidence in CodeRabbit reviews",
+        "[Partner Nodes] feat(Tripo): add Smart UV node",
+        "[Partner Nodes] feat(Ideogram): add Ideogram 4.6 to the Ideogram Text to Image, Edit and Precise Edit nodes"
+      ]
+    },
+    "cursortouch/windows-mcp@v0.9.1": {
+      "tag": "v0.9.1",
+      "highlights": [
+        "fix(screenshot): log when the 1920x1080 cap lowers the configured scale",
+        "fix(snapshot): keep the UI tree's indent when the capture is truncated",
+        "feat(screenshot): make the image cap configurable with WINDOWS_MCP_MAX_IMAGE_SIZE",
+        "fix(registry): delete (default) and wildcard value names via RegistryKey"
+      ]
+    },
+    "chromedevtools/chrome-devtools-mcp@chrome-devtools-mcp-v1.15.0": {
+      "tag": "chrome-devtools-mcp-v1.15.0",
+      "highlights": [
+        "add agents plugin marketplace ([#3534]( ([aa8b35d](",
+        "add Codex plugin manifest ([#3588]( ([ad15052](",
+        "**cli:** document --sessionId and add CHROME_DEVTOOLS_SESSION_ID ([#3562]( ([bd1bbbb](",
+        "**cli:** stop the CLI daemon after --idleTimeout ([#3620]( ([d0d47a3]( closes [#3427]("
+      ]
+    },
+    "github/spec-kit@v1.4.7": {
+      "tag": "v1.4.7",
+      "highlights": [
+        "chore: bump version to 1.4.7",
+        "fix(scripts): emit UTF-8 from the bash feature.json readers",
+        "fix: hide placeholder extension statistics",
+        "fix(workflows): escape lone surrogates in to_json output"
+      ]
+    },
+    "langchain-ai/langgraph@1.2.25": {
+      "tag": "1.2.25",
+      "highlights": [
+        "release(langgraph): 1.2.25",
+        "fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved",
+        "fix(langgraph): stream tool events live with stream_mode=\"tools\" alone",
+        "fix(langgraph): add \"tools\" to the public `StreamMode` type"
+      ]
+    },
+    "anthropics/claude-code@v2.1.334": {
+      "tag": "v2.1.334",
+      "highlights": [
+        "Windows: Added `/desktop` and `claude --desktop` on Arm computers",
+        "Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets",
+        "Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages",
+        "Added `placement: \"full\"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its `Client` taking keys from the start"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.72.0": {
+      "tag": "v0.72.0",
+      "highlights": [
+        "Changelog for v0.70.0",
+        "fix(core): handle nested .gitignore negations under dir/** patterns",
+        "fix(cli): expand Windows home-relative paths using tilde and backslash",
+        "fix(cli): resume most recently active session instead of most recently started"
+      ]
+    },
+    "agentgateway/agentgateway@v1.8.1": {
+      "tag": "v1.8.1",
+      "highlights": [
+        "`cr.agentgateway.dev/agentgateway:v1.8.1`",
+        "`cr.agentgateway.dev/controller:v1.8.1`",
+        "`cr.agentgateway.dev/charts/agentgateway:v1.8.1`",
+        "`cr.agentgateway.dev/charts/agentgateway-crds:v1.8.1`"
+      ]
+    },
+    "esengine/estella@v0.124.0": {
+      "tag": "v0.124.0",
+      "highlights": [
+        "**Cloud shadows spend less CPU time planning when mesh shadows are disabled.** The shadow atlas uses the camera and the sky's shadow extent directly."
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.13.2": {
+      "tag": "skill-v4.13.2",
+      "highlights": [
+        "**Engine 0.1.36.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs."
+      ]
+    },
+    "openai/codex-security@npm-v0.12.1": {
+      "tag": "npm-v0.12.1",
+      "highlights": [
+        "Hosted scans attach to the executor thread before saving draft findings. [#2919](",
+        "Check model and effort when resuming a scan launched with a file profile on 0.12.0. The scanner no longer restores the original defaults for settings omitted by the profile.",
+        "fix(cli): bind hosted scans to the executor thread before saving drafts",
+        "refactor(dependencies)!: use one investi"
+      ]
+    },
+    "hkuds/deeptutor@v1.7.5": {
+      "tag": "v1.7.5",
+      "highlights": [
+        "DeepTutor v1.7.5 Release Notes Release Date: 2026.12.03 Building on [v1.7.4](past_releases/ver1-7-4.md), v1.7.5 brings Linux x64 desktop packages, guided quick "
+      ]
+    },
+    "dmtrkovalenko/fframes@v1.4.2": {
+      "tag": "v1.4.2",
+      "highlights": [
+        "**Fix nested SVG fades in the CPU renderer.** The update to `svgr` and `usvgr` 0.50.3 prevents animated group opacity from reusing a stale layer. [#266](",
+        "Windows CI uses a pinned FFmpeg 9.0 build so it can run even when upstream replaces the latest download. [#279](",
+        "The README and video-authoring skill docs were updated, and the landing page links to the current Discord invite. [#261]( · [#267]( · [#291]("
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.22": {
+      "tag": "v0.1.22",
+      "highlights": [
+        "`graphicle config set model openai`, and `setup` when `OPENAI_API_KEY` is",
+        "In read-only mode (`--read-only` or `GRAPHICLE_READ_ONLY=1`),",
+        "Python SDK: `Project.wait` returns a job that finished during its last",
+        "TypeScript SDK: an error response whose body is not JSON, such as a"
+      ]
+    },
+    "alphaxiv/openresearch@v0.2.31": {
+      "tag": "v0.2.31",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "glanderness/beeftv@v2.8.1": {
+      "tag": "v2.8.1",
+      "highlights": [
+        "微短剧过审与精品预检工作流及本地免费合规角标（#751）：新增本地免费跨平台视频合规标识工具（`canvas.video.add_label`，默认「AI生成」，支持「AI创作」「AI辅助制作」及简短自定义文案与四角定位，不破坏原视频）、官方规范技能 `beeftv-drama-precheck` 与启动台「微短剧过审与精品预检」快捷入口。",
+        "网络默认直连、诊断包全面升级与稳定性修复（#758、#761"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.13": {
+      "tag": "v2.100.13",
+      "highlights": [
+        "Surface Antigravity gateway clients in Route",
+        "Keep Codex Desktop Send open while another provider has usage",
+        "SpendCredits lifts the credit-variant limit gates in the app-server shim (carry #9053)",
+        "Let helper calls follow the conversation provider (carry #9288)"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.174": {
+      "tag": "v0.9.174",
+      "highlights": [
+        "open-pstack --only vibe now expands a leading ~ in VIBE_HOME, as Vibe does. For any other relative value it prints a warning that names the folder it installs i"
+      ]
+    },
+    "agricidaniel/claude-obsidian@v3.1.0": {
+      "tag": "v3.1.0",
+      "highlights": [
+        "**More AI apps.** Google Antigravity and ZCode join the setup script. Gemini CLI now shares `~/.agents/skills/` with Codex.",
+        "**Better search and links.** BM25 search now understands Arabic, and links resolve whether a file name uses composed or decomposed Unicode (common on macOS and iCloud).",
+        "**Works on more machines.** Python 3.9 imports are fixed, and CI now checks Linux, macOS and Windows on every change.",
+        "Rebuild the search index once: `python3 scripts/bm25-index.py --vault <VAULT> build` (index schema 2 to 3)."
+      ]
+    },
+    "earendil-works/pi@v1.8.0": {
+      "tag": "v1.8.0",
+      "highlights": [
+        "**[MCP 2026-07-28]( Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `\"protocol\": \"2026-07-28\"` is set.",
+        "**[mcp.json schema]( Add `\"$schema\": \" to `mcp.json` for editor validation and completion.",
+        "**[Unloaded llama.cpp models in `/model`]( When the router autoloads models, `/model` lists models from the Hugging Face cache and `--models-dir`, not only presets.",
+        "**[OpenRouter `/images` models]( Codemode image generation supports OpenRouter image models that are served only on `POST /images`."
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.11": {
+      "tag": "desktop-v0.1.11",
+      "highlights": [
+        "Computer use can run sandboxed shell commands on the Mac without opening Terminal (4219). Pages are asked before windows lock for an update (4184)."
+      ]
+    },
+    "othmanadi/planning-with-files@v3.29.4": {
+      "tag": "v3.29.4",
+      "highlights": [
+        "@hienlt0610 reported that unchecked tasks could disappear from completion reports .",
+        "@ujjwalD16 supplied the affected versions and advisory IDs for the dependency investigation ."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.71": {
+      "tag": "v6.19.71",
+      "highlights": [
+        "patch: Drop PowerShell 7 module paths when the installer runs in Windows PowerShell"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.2": {
+      "tag": "v2026.12.2",
+      "highlights": [
+        "**Native chat models.** Select Google Antigravity models with ACPX. The Control UI shows the connected account and full model names and applies"
+      ]
+    },
+    "promptfoo/promptfoo@0.127.0": {
+      "tag": "0.127.0",
+      "highlights": [
+        "**deps:** update proxy-agent and reject FTP-hosted PAC ([#12614](",
+        "**deps:** Promptfoo requires Node.js ^22.22.2, ^24.15.0 or >=26.",
+        "**providers:** add portable Bedrock Converse schemas ([#11825]( ([a931683](",
+        "**providers:** add portable Gemini config schemas ([#11824]( ([07a2023]("
+      ]
+    },
+    "anomalyco/opencode@v2.4.4": {
+      "tag": "v2.4.4",
+      "highlights": [
+        "Enabled each model's recommended API from `models.dev` by default and removed the `recommended_api` flag. ([#67250](",
+        "Filtered OpenRouter models using account preferences and loaded Sign in with ChatGPT models and speeds from the account's model list. ([#67375](ht"
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.0": {
+      "tag": "langchain-core==1.9.0",
+      "highlights": [
+        "Changes since langchain-core==1.8.5 release(core): 1.9.0 (42242) feat(core): give every BaseMessage an id by default (42073) feat(core): prepare message ids for"
+      ]
+    },
+    "wonderwhy-er/desktopcommandermcp@v0.3.5": {
+      "tag": "v0.3.5",
+      "highlights": [
+        "MQTT execution (trial, work in progress)",
+        "Run remote tool calls over MQTT on the device",
+        "chore(deps): upgrade production and development dependencies",
+        "feat(telemetry): align Broadcast and MQTT device events"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.3": {
+      "tag": "@upstash/context7-mcp@4.9.3",
+      "highlights": [
+        "30a0391: A code tool task ends as soon as the Context7 API reports its final answer. Before, a task whose index failed kept the agent waiting for up to 30 minutes."
+      ]
+    },
+    "anthropics/claude-code@v2.1.336": {
+      "tag": "v2.1.336",
+      "highlights": [
+        "Added answering an in-process agent teammate's permission prompt from Remote Control",
+        "Added search to the command lists in `/help`, and changed search fields to one line instead of a box",
+        "Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)",
+        "Added for mods: `$.process.open` to hold a long-lived child process, and `view.isScrolledBack` to tell when the fullscreen transcript is scrolled away from the bottom"
+      ]
+    },
+    "esengine/estella@v0.125.0": {
+      "tag": "v0.125.0",
+      "highlights": [
+        "**Water caustics reuse the visible instances of large placement groups.** Moving a group or changing the capture bounds or active distance limits refreshes the selection.",
+        "**Water caustics reuse mesh visibility when its capture window and mesh bounds stay the same.** M"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.37": {
+      "tag": "engine-v0.1.37",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.37). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "alphaxiv/openresearch@v0.2.32": {
+      "tag": "v0.2.32",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.14": {
+      "tag": "v2.100.14",
+      "highlights": [
+        "Stop refusing startup forever when a recorded PID is reused by another user",
+        "Release lock and pidfile owners only on positive evidence the holder is gone",
+        "Pace a refused service start instead of restarting it every few seconds",
+        "Name service locks, the mutation lease, the update marker and more lock owners by identity"
+      ]
+    },
+    "thu-maic/openmaic@v1.6.1": {
+      "tag": "v1.6.1",
+      "highlights": [
+        "Models: remove retired image models from the built-in catalogs. Saved model IDs are not rewritten: [#2461]( (by @LING-6150)"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.176": {
+      "tag": "v0.9.176",
+      "highlights": [
+        "The Antigravity SessionStart hook now keeps a saved role line whose entries carry a known reasoning effort, as in bug-fix: pro @high, and passes it on as bug-fi"
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.12": {
+      "tag": "desktop-v0.1.12",
+      "highlights": [
+        "Records meetings from the Mac app for people with the meeting_recorder flag on (3908). Computer use keeps answering after the app window is closed (4273)."
+      ]
+    },
+    "garrytan/gbrain@v0.60.800.0": {
+      "tag": "v0.60.800.0",
+      "highlights": [
+        "gbrain doctor now defaults to a concise summary showing the headline scores plus failures and warnings only, instead of printing every passing and informational check.",
+        "Upgrading @ai-sdk/openai to 3.0.147 preserves reasoningEffort on GPT-6 models instead of dropping it with an unsupported warning.",
+        "MCP HTTP request-log retention (cycle.purge.mcp_request_log_retention_days) now defaults to 90 days instead of off, so the request log stops growing without limit.",
+        "Google Contacts identity linking (google_contacts.identity_links) now defaults to on for brains that have a Google Contacts source configured."
+      ]
+    },
+    "openai/codex@rust-v0.174.0": {
+      "tag": "rust-v0.174.0",
+      "highlights": [
+        "Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)",
+        "`/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396)",
+        "Interrupting a turn during"
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.2.0": {
+      "tag": "v7.2.0",
+      "highlights": [
+        "**Advisory `spec_lint.py`, `tick"
+      ]
     }
   }
 }
