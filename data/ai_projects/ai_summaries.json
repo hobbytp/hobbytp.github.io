@@ -2791,6 +2791,97 @@
       "highlights": [
         "**Advisory `spec_lint.py`, `tick"
       ]
+    },
+    "google/three-live@v1.5.1": {
+      "tag": "v1.5.1",
+      "highlights": [
+        "**Android JitPack publishing (`jitpack.yml`):** Added"
+      ]
+    },
+    "wrong-nebula/forma@v0.4.5": {
+      "tag": "v0.4.5",
+      "highlights": [
+        "perf(core): algebraic kernel optimizations across UV, remesh, subsurf, render, and CSG",
+        "feat(ergonomics): cache Scene invariants, improve error scent, and add native MCP inline PNG parity",
+        "fix(core): detect pinch vertices, harden BVH/overlap frames, and add adversarial soundness suite",
+        "feat(bench): add Wave 4 marathon long-plateau Google Colab autoresearch suite"
+      ]
+    },
+    "a2ui-project/a2ui@python/a2ui-adk/v0.4.0": {
+      "tag": "python/a2ui-adk/v0.4.0",
+      "highlights": [
+        "`A2uiEventConverter`, `A2uiSubagentMap`, `a2ui_rpc_callback` and",
+        "`A2uiSubagentMap.update_from_server_event` accepts a surface that its owner"
+      ]
+    },
+    "glanderness/beeftv@v2.8.2": {
+      "tag": "v2.8.2",
+      "highlights": [
+        "v2.8.1 产品文档与新版界面截图同步（#777）：同步更新 README、快速开始及产品功能、后端与插件文档说明，替换新版首页工作台、画布大纲与助手、时间线及统一设置中心等实机截图。"
+      ]
+    },
+    "tencent/teamai-cli@v0.31.0": {
+      "tag": "v0.31.0",
+      "highlights": [
+        "fix(push): reuse an existing --branch destination",
+        "docs(uninstall): explain cleanup of shared built-in hooks",
+        "fix(push): merge teamai.yaml edits on explicit branches",
+        "perf(pull): cut a repeat pull's file system calls by 59%, and deliver to a tool another tool's copy made installed"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.3": {
+      "tag": "v2026.12.3",
+      "highlights": [
+        "**Plugin install safety.** A plugin from an interrupted install cannot load until its capabilities have been approved.  Thanks @obviyus.",
+        "**Windows upgrade and reinstall recovery:** Doctor can restore a Gateway from an older npm installation, and reinstalling preserves a working Gateway login item. (#210283, #21"
+      ]
+    },
+    "anomalyco/opencode@v2.4.5": {
+      "tag": "v2.4.5",
+      "highlights": [
+        "Bundled ripgrep 16.0.0 with releases and put it on the shell tool's `PATH`. ([#66856](",
+        "Anthropic-compatibl"
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.1": {
+      "tag": "langchain-core==1.9.1",
+      "highlights": [
+        "Changes since langchain-core==1.9.0 release(core): 1.9.1 (42274) fix(core): compare RemoveMessage target ids (42273) refactor: cleanups after Python 3.10 remova"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.4": {
+      "tag": "@upstash/context7-mcp@4.9.4",
+      "highlights": [
+        "67cc4fd: The hosted server sends instructions A/B test exposures as one batch a minute, with each caller and client once a day, instead of one request per initialize.",
+        "7f55f9d: The code tools take a GitHub repository in a new `repo` parameter, as `owner/repo` or its URL, and read any public GitHub repository. `libraryId` still works as an alias."
+      ]
+    },
+    "github/spec-kit@v1.4.8": {
+      "tag": "v1.4.8",
+      "highlights": [
+        "chore: bump version to 1.4.8",
+        "chore(deps): bump the codeql-action group with 2 updates",
+        "fix(workflows): do not coerce numeric strings when comparing against booleans",
+        "Ignore HTML comment blocks during Markdown section replacement"
+      ]
+    },
+    "anthropics/claude-code@v2.1.337": {
+      "tag": "v2.1.337",
+      "highlights": [
+        "Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown",
+        "Added `/plugin install <git address>` in the terminal: type or paste a `git@`, ` or `owner/repo` address to install a plugin and use it right away",
+        "Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control",
+        "Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer"
+      ]
+    },
+    "tauricresearch/tradingagents@v1.0.2": {
+      "tag": "v1.0.2",
+      "highlights": [
+        "Limits: a question that reaches its time, step or token limit ends with an answer written from the research so far, saying what is missing.",
+        "Agents: a specialist's report reaches the lead agent whole; a long text cut to fit says where to read the rest.",
+        "Models: a reply cut off mid-stream by an OpenAI-compatible server is retried.",
+        "News: the news list marks a time that is an article's listing time, not its publication time."
+      ]
     }
   }
 }
