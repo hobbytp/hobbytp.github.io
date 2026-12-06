@@ -2882,6 +2882,87 @@
         "Models: a reply cut off mid-stream by an OpenAI-compatible server is retried.",
         "News: the news list marks a time that is an article's listing time, not its publication time."
       ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.3.2": {
+      "tag": "v1.3.2",
+      "highlights": [
+        "Ruff lint, clean-room compliance gate (`tests/test_oss_cross_compliance.py`), CodeQL (`python`, `javascript-typescript`, `actions`), and all 185 hermetic unit tests pass in CI."
+      ]
+    },
+    "esengine/estella@v0.126.0": {
+      "tag": "v0.126.0",
+      "highlights": [
+        "Added - Point and spot lights can light the air. The new froxelFog post effect (Volumetric Fog (Local Lights)) draws halos around lamps and visible spot beams, "
+      ]
+    },
+    "margrop/wrong-notebook@v2026.12.5": {
+      "tag": "v2026.12.5",
+      "highlights": [
+        "优化顺序复习配图展示、原图内联展开与原题返回逻辑",
+        "调整顶部导航顺序并前置识别任务入口",
+        "统一错题与练习卡片尺寸并为无配图题目提供占位",
+        "管理员可编辑题型讲解规则"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.38": {
+      "tag": "engine-v0.1.38",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.38). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612060226": {
+      "tag": "gui-v1.0.202612060226",
+      "highlights": [
+        "**Version:** `1.0.202612060226` (build `202612060226`)",
+        "**File:** `NxNative-1.0.202612060226.dmg`",
+        "**SHA-256:** `e2e3593be93a457273096875dfa526e62c6498df1b5657caa0c178852611d867`"
+      ]
+    },
+    "glanderness/beeftv@v2.8.4": {
+      "tag": "v2.8.4",
+      "highlights": [
+        "报错卡片排版、上游报错解析、合作伙伴到期下架与轮询治理（#791、#794、#797）：优化画布失败节点的紧凑卡片间距与行高，让失败原因、素材定位芯片与操作按钮在常见 1"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.15": {
+      "tag": "v2.100.15",
+      "highlights": [
+        "Allow an explicit pinned downgrade with --allow-downgrade",
+        "Name the reason on stderr when an orchestrated apply does not succeed",
+        "Find the install's own npm or Bun when PATH has none",
+        "Register the stderr reason write and the forwarded downgrade plan in the update lint"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.177": {
+      "tag": "v0.9.177",
+      "highlights": [
+        "With session hook: off in the Antigravity sheet, or PSTACK_SESSION_HOOK=off in its environment, the SessionStart hook now leaves out only the poteto-mode mandat"
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.13": {
+      "tag": "desktop-v0.1.13",
+      "highlights": [
+        "Meetings in the menu bar: today and tomorrow from Google Calendar with join links, past notes, and start/stop recording (4301). The meeting pill now sits at the"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.29.5": {
+      "tag": "v3.29.5",
+      "highlights": [
+        "@NginxL traced the implementation and contributed the documentation correction in [PR #401]("
+      ]
+    },
+    "garrytan/gbrain@v0.60.806.0": {
+      "tag": "v0.60.806.0",
+      "highlights": [
+        "gbrain publish --password now derives encryption keys with 600,000 PBKDF2-SHA256 iterations (version 2 envelope) and generates unbiased random passwords with crypto.randomInt.",
+        "Default Supabase (`*.pooler.supabase.com`, `*.pooler.supabase.co`, `db.*.su"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.5": {
+      "tag": "@upstash/context7-mcp@4.9.5",
+      "highlights": [
+        "Patch Changes - 67e9334: The hosted HTTP server counts a team skill as loaded (load) when an agent reads its SKILL.md, which is how hosts load a listed skill. R"
+      ]
     }
   }
 }
