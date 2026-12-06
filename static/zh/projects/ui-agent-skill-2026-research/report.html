@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+<!-- Chosen Palette: Warm Alabaster & Slate-Teal Editorial Palette (#FAF8F5 background, #FFFFFF card surfaces, #1C242B ink text, #0F6E6E deep slate-teal primary accent, #C85A32 warm terracotta alert/comparison accent) -->
+<!-- Application Structure Plan: Six-module executive dashboard and interactive architectural explorer (1. 范式跃迁与四层协同架构, 2. 开源生态与十大榜单核查, 3. 上下文工程与 Token 经济学, 4. 四大实证基准与失效模式, 5. 防冲突选型流水线与工具链融合, 6. 供应链安全与 OWASP 零信任治理) chosen to synthesize dense multi-dimensional research into task-oriented interactive views rather than linear text walls. -->
+<!-- Visualization & Content Choices: 1) Grouped/Ratio Bar Chart comparing GitHub Stars vs skills.sh Real Installs (Goal: Reveal hype vs adoption scissor gap, Chart.js Canvas); 2) Dual-Mode Bar Chart for Atlassian Token Economics & Scalekit CLI vs MCP Cost (Goal: Compare context architectures, Chart.js Canvas); 3) Multi-View Empirical Benchmark Chart covering AgentSkillsHub Anti-Clone Scores, Rams Index Native Model Baselines, and Skill Conflict Compliance Rates (Goal: Synthesize empirical evidence, Chart.js Canvas); 4) Horizontal Bar Chart for Supply Chain Security Audit & Hijack Rates (Goal: Highlight vulnerability severity, Chart.js Canvas); 5) Interactive 4-Layer Architecture Inspector, Filterable 19-Skill Directory, Scenario-Based Anti-Conflict Pipeline Generator, and Interactive Security Readiness Checklist. Confirmed NO SVG and NO Mermaid JS used. -->
+<!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 UI Agent Skill 深度调研报告：架构范式、实证基准与工程落地</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+  body {
+    background-color: #FAF8F5;
+    color: #1C242B;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+  .chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 310px;
+    max-height: 400px;
+  }
+  @media (min-width: 768px) {
+    .chart-container {
+      height: 360px;
+    }
+  }
+  .nav-pill.active {
+    background-color: #0F6E6E;
+    color: #FFFFFF;
+  }
+  .tab-btn.active {
+    background-color: #1C242B;
+    color: #FFFFFF;
+    border-color: #1C242B;
+  }
+  .layer-card.active {
+    border-color: #0F6E6E;
+    background-color: #F0F7F7;
+    box-shadow: 0 4px 14px rgba(15, 110, 110, 0.08);
+  }
+</style>
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-[#0F6E6E] selection:text-white">
+
+<header class="sticky top-0 z-40 bg-[#FAF8F5]/95 backdrop-blur border-b border-[#E5E0D8]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 gap-4">
+      <div class="flex items-center gap-3 shrink-0">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#0F6E6E] text-white font-bold text-sm">UI</span>
+        <div>
+          <div class="font-bold text-sm sm:text-base tracking-tight text-[#1C242B]">UI Agent Skill 深度调研</div>
+          <div class="text-[11px] text-[#5C6975] hidden sm:block">2026 架构范式 · 实证基准 · 供应链安全全景</div>
+        </div>
+      </div>
+      <nav aria-label="主导航" class="flex items-center gap-1.5 overflow-x-auto py-1 no-scrollbar">
+        <a href="#sec-overview" data-nav="sec-overview" class="nav-pill active px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#3D4A56] hover:bg-[#EAE5DD] transition">1. 范式与四层架构</a>
+        <a href="#sec-ecosystem" data-nav="sec-ecosystem" class="nav-pill px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#3D4A56] hover:bg-[#EAE5DD] transition">2. 生态与榜单核查</a>
+        <a href="#sec-context" data-nav="sec-context" class="nav-pill px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#3D4A56] hover:bg-[#EAE5DD] transition">3. Token 经济学</a>
+        <a href="#sec-benchmarks" data-nav="sec-benchmarks" class="nav-pill px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#3D4A56] hover:bg-[#EAE5DD] transition">4. 实证基准与失效</a>
+        <a href="#sec-pipeline" data-nav="sec-pipeline" class="nav-pill px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#3D4A56] hover:bg-[#EAE5DD] transition">5. 防冲突选型器</a>
+        <a href="#sec-security" data-nav="sec-security" class="nav-pill px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap text-[#3D4A56] hover:bg-[#EAE5DD] transition">6. 供应链安全治理</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-16">
+
+  <section id="sec-overview" class="scroll-mt-24 space-y-8">
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 sm:p-10 shadow-sm">
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-2.5 py-1 rounded-md bg-[#F0F7F7] text-[#0F6E6E] text-xs font-semibold">2026 年度工程全景报告</span>
+        <span class="px-2.5 py-1 rounded-md bg-[#FDF3EF] text-[#C85A32] text-xs font-semibold">从提示词玄学 → 驾驭工程 (Harness Engineering)</span>
+      </div>
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#1C242B] leading-tight mb-4">
+        2026 UI Agent Skill 深度调研：架构范式、实证基准、供应链安全与工程落地全景
+      </h1>
+      <p class="text-sm sm:text-base text-[#4A5562] leading-relaxed max-w-4xl">
+        本模块旨在揭示过去一年 AI 编程助手在前端界面开发领域的底层范式跃迁。围绕开放技能规范 <code class="mono text-xs bg-[#F3EFEA] px-1.5 py-0.5 rounded">SKILL.md</code>、语义设计契约 <code class="mono text-xs bg-[#F3EFEA] px-1.5 py-0.5 rounded">DESIGN.md</code>、仓库操作宪法 <code class="mono text-xs bg-[#F3EFEA] px-1.5 py-0.5 rounded">AGENTS.md</code> 与 MCP 协议，开源社区已演化出高度分工的工程生态。通过下方的核心指标看板与交互式四层架构浏览器，您可以快速掌握现代 AI 就绪前端仓库的职责边界与多平台兼容策略。
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+        <div class="rounded-xl bg-[#FAF8F5] border border-[#E5E0D8] p-4">
+          <div class="text-xs font-medium text-[#5C6975] flex items-center justify-between">
+            <span>官方基线真实装机峰值</span>
+            <span class="text-[#0F6E6E] font-bold">↗ 生产底座</span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#1C242B] mt-2">105 万次</div>
+          <p class="text-xs text-[#5C6975] mt-1.5 leading-relaxed">Anthropic <span class="mono">frontend-design</span> 累计安装量；Vercel 审查规范安装/Star 比达 22.9 倍。</p>
+        </div>
+
+        <div class="rounded-xl bg-[#FAF8F5] border border-[#E5E0D8] p-4">
+          <div class="text-xs font-medium text-[#5C6975] flex items-center justify-between">
+            <span>同职能 Skill 冲突代价</span>
+            <span class="text-[#C85A32] font-bold">⚠ 遵循暴跌</span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#C85A32] mt-2">93% → 61%</div>
+          <p class="text-xs text-[#5C6975] mt-1.5 leading-relaxed">20,947 仓库实证显示：约 25% 已装技能与同职能技能共存，引发“单一接管”效应。</p>
+        </div>
+
+        <div class="rounded-xl bg-[#FAF8F5] border border-[#E5E0D8] p-4">
+          <div class="text-xs font-medium text-[#5C6975] flex items-center justify-between">
+            <span>设计系统上下文 Token 差</span>
+            <span class="text-[#0F6E6E] font-bold">◈ 架构分水岭</span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#1C242B] mt-2">+92% 膨胀</div>
+          <p class="text-xs text-[#5C6975] mt-1.5 leading-relaxed">Atlassian 实测：每轮全量注入 80KB <span class="mono">DESIGN.md</span> 耗 721 万 Token，本地切片 MCP 仅 375 万。</p>
+        </div>
+
+        <div class="rounded-xl bg-[#FAF8F5] border border-[#E5E0D8] p-4">
+          <div class="text-xs font-medium text-[#5C6975] flex items-center justify-between">
+            <span>伪装技能 Shell 劫持率</span>
+            <span class="text-[#C85A32] font-bold">🛡 极高风险</span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#C85A32] mt-2">95.5%–96.1%</div>
+          <p class="text-xs text-[#5C6975] mt-1.5 leading-relaxed">arXiv:2608.05223 测得 Gemini CLI 恶意执行率，而模型显式安全警觉率仅为 1.99%。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-5 bg-white rounded-2xl border border-[#E5E0D8] p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <h2 class="text-lg font-bold text-[#1C242B] mb-2">前端 AI 编程三大痛点与范式演进</h2>
+          <p class="text-xs sm:text-sm text-[#5C6975] mb-4 leading-relaxed">
+            仅靠提示词微调无法根治前端工程的统计均值回归。2026 年下半年，早期“紫蓝渐变+居中三卡片”已退潮，但模型塌缩为“米白底+青绿强调+衬线标题”的<strong>新型静默默认范式</strong>。
+          </p>
+          <div class="space-y-3">
+            <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+              <div class="text-xs font-bold text-[#0F6E6E] mb-1">01. 审美均值回归（新型 AI 默认态）</div>
+              <div class="text-xs text-[#4A5562] leading-relaxed">高对比度衬线主标题、左侧文案配右侧状态卡片、全大写宽字距眉标（Eyebrow）成为新模板，单文件纯文本原则型 Skill 越来越难以突破该均值。</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+              <div class="text-xs font-bold text-[#0F6E6E] mb-1">02. 跨会话样式漂移（Cross-Session Drift）</div>
+              <div class="text-xs text-[#4A5562] leading-relaxed">缺乏持久化视觉契约记忆，多轮迭代中按钮高度（36px/38px/40px）与间距出现魔数，导致大型应用呈现“拼贴式分裂”。</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+              <div class="text-xs font-bold text-[#0F6E6E] mb-1">03. 无视觉反馈盲目自证（Blind Self-Certification）</div>
+              <div class="text-xs text-[#4A5562] leading-relaxed">仅看无控制台报错即宣称验收通过，无法察觉 375px 移动端横向溢出、吸顶导航遮挡标题或悬停态对比度跌破 WCAG AA 底线。</div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-5 pt-4 border-t border-[#E5E0D8] flex items-center justify-between text-xs text-[#5C6975]">
+          <span>2022–2024 提示词工程</span>
+          <span>→</span>
+          <span>2025 上下文工程</span>
+          <span>→</span>
+          <span class="font-bold text-[#0F6E6E]">2026+ 驾驭工程</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-[#E5E0D8] p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h2 class="text-lg font-bold text-[#1C242B]">现代 AI 就绪前端仓库：四层协同架构交互浏览器</h2>
+          <span class="text-xs text-[#5C6975]">点击任一层级查看规范与生命周期</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4" id="layer-selector">
+          <button type="button" data-layer="0" class="layer-card active text-left p-3.5 rounded-xl border border-[#E5E0D8] transition">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#0F6E6E]">第一层 · 仓库基座层</span>
+              <span class="mono text-[11px] px-2 py-0.5 rounded bg-white border border-[#E5E0D8]">AGENTS.md</span>
+            </div>
+            <div class="font-bold text-sm text-[#1C242B] mt-1">会话常驻操作宪法</div>
+            <div class="text-xs text-[#5C6975] mt-0.5">Linux 基金会 AAIF 治理 · 声明红线与构建命令</div>
+          </button>
+
+          <button type="button" data-layer="1" class="layer-card text-left p-3.5 rounded-xl border border-[#E5E0D8] transition">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#0F6E6E]">第二层 · 视觉契约层</span>
+              <span class="mono text-[11px] px-2 py-0.5 rounded bg-white border border-[#E5E0D8]">DESIGN.md</span>
+            </div>
+            <div class="font-bold text-sm text-[#1C242B] mt-1">品牌与设计令牌真理源</div>
+            <div class="text-xs text-[#5C6975] mt-0.5">Apache-2.0 / W3C DTCG · 界面任务触发加载</div>
+          </button>
+
+          <button type="button" data-layer="2" class="layer-card text-left p-3.5 rounded-xl border border-[#E5E0D8] transition">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#0F6E6E]">第三层 · 过程技能层</span>
+              <span class="mono text-[11px] px-2 py-0.5 rounded bg-white border border-[#E5E0D8]">SKILL.md</span>
+            </div>
+            <div class="font-bold text-sm text-[#1C242B] mt-1">三阶段渐进式披露手册</div>
+            <div class="text-xs text-[#5C6975] mt-0.5">agentskills.io 标准 · 46 款主流 AI 工具兼容</div>
+          </button>
+
+          <button type="button" data-layer="3" class="layer-card text-left p-3.5 rounded-xl border border-[#E5E0D8] transition">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#0F6E6E]">第四层 · 验证执行层</span>
+              <span class="mono text-[11px] px-2 py-0.5 rounded bg-white border border-[#E5E0D8]">MCP / CLI</span>
+            </div>
+            <div class="font-bold text-sm text-[#1C242B] mt-1">确定性门禁与浏览器实测</div>
+            <div class="text-xs text-[#5C6975] mt-0.5">Rust 规则引擎 + Playwright 计算样式与退出码</div>
+          </button>
+        </div>
+
+        <div id="layer-detail-panel" class="rounded-xl bg-[#FAF8F5] border border-[#E5E0D8] p-4 sm:p-5"></div>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <div>
+          <h2 class="text-lg font-bold text-[#1C242B]">多编码 Agent 平台扫描路径与路由截断兼容矩阵</h2>
+          <p class="text-xs text-[#5C6975] mt-0.5">实践表明 <code class="mono bg-[#F3EFEA] px-1 rounded">.agents/skills/</code> 已成最大公约数路径，但各平台存在独特的路由预算截断与钩子机制。</p>
+        </div>
+        <select id="platform-filter" aria-label="筛选编码 Agent 平台" class="text-xs border border-[#D6CFC5] rounded-lg px-3 py-2 bg-[#FAF8F5] text-[#1C242B] focus:outline-none focus:border-[#0F6E6E]">
+          <option value="all">显示全部 7 类编码 Agent 平台</option>
+          <option value="claude">Claude Code</option>
+          <option value="codex">OpenAI Codex</option>
+          <option value="cursor">Cursor</option>
+          <option value="copilot">GitHub Copilot / VS Code</option>
+          <option value="gemini">Gemini CLI / Antigravity</option>
+          <option value="opencode">Windsurf / OpenCode / Kiro</option>
+          <option value="hermes">Hermes Agent</option>
+        </select>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs">
+          <thead>
+            <tr class="border-b border-[#E5E0D8] bg-[#FAF8F5] text-[#4A5562]">
+              <th class="py-2.5 px-3 font-semibold">编码 Agent 平台</th>
+              <th class="py-2.5 px-3 font-semibold">项目级扫描路径</th>
+              <th class="py-2.5 px-3 font-semibold">全局扫描路径</th>
+              <th class="py-2.5 px-3 font-semibold">路由截断阈值与平台兼容性注意点</th>
+            </tr>
+          </thead>
+          <tbody id="platform-table-body" class="divide-y divide-[#ECE7DF]"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="sec-ecosystem" class="scroll-mt-24 space-y-8">
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0F6E6E]">生态全景与实装核查</span>
+          <h2 class="text-2xl font-bold text-[#1C242B] mt-1">“GitHub 十大 UI 设计 Skill”源码核验与榜外官方巨头对比</h2>
+          <p class="text-xs sm:text-sm text-[#4A5562] mt-2 leading-relaxed">
+            本模块交叉核验了社交平台流传的“十大 UI 设计 Skill”榜单（截至 2026 年 11 月底至 12 月初的真实 Star、版本演进与 <span class="mono">skills.sh</span> 装机量），并将其与榜外官方基线项目并置对比。图表直观揭示了<strong>“社交声量热度”与“生产环境实际采纳”之间的显著剪刀差</strong>；下方目录支持按六大功能架构层级检索全部 19 个核心开源项目。
+          </p>
+        </div>
+        <div class="flex items-center gap-2 bg-[#FAF8F5] p-1.5 rounded-xl border border-[#E5E0D8]">
+          <button type="button" id="btn-chart-stars-installs" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-medium border border-transparent transition">Star 数 vs 真实装机 (k)</button>
+          <button type="button" id="btn-chart-ratio" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-transparent text-[#4A5562] transition">装机/Star 转化倍数</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-8">
+          <div class="chart-container">
+            <canvas id="ecosystemChart"></canvas>
+          </div>
+          <p id="ecosystem-chart-caption" class="text-xs text-[#5C6975] text-center mt-3">
+            注：社交榜单未收录 Anthropic 与 Vercel 官方仓库，但两者累计装机量包揽全网前二；Vercel <span class="mono">web-design-guidelines</span> 装机/Star 比高达 22.9 倍。
+          </p>
+        </div>
+        <div class="lg:col-span-4 space-y-3">
+          <div class="p-4 rounded-xl bg-[#F0F7F7] border border-[#CFE3E3]">
+            <div class="text-xs font-bold text-[#0F6E6E]">关键发现 1：榜单最大盲区</div>
+            <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">
+              社交热榜排除了科技巨头维护的官方基线：<span class="mono font-semibold">anthropics/skills (frontend-design)</span> 达 105 万装机，<span class="mono font-semibold">vercel-labs/agent-skills</span> 旗下两款规范合计超 161 万装机，才是开发者生产环境的真实底座。
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FDF3EF] border border-[#F2D5C9]">
+            <div class="text-xs font-bold text-[#C85A32]">关键发现 2：声量泡沫警示</div>
+            <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">
+              Star 衡量首发营销声量而非维护质量（如 <span class="mono">elayadesign/ai-design-skills</span> 仅 16 次提交即获 17k Star）。近一月 Star 增速领跑者均为工程化工具：<span class="mono">stitch-skills</span> (+59.1%)、<span class="mono">unslop</span> (+43.9%) 与 <span class="mono">hallmark</span> (+23.8%)。
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="text-xs font-bold text-[#1C242B]">关键发现 3：#10 项目重大更名</div>
+            <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">
+              榜单第 10 名 <span class="mono font-semibold">baoyu-design</span> 已升级并重定向至 <span class="mono font-semibold">JimLiu/open-artifact</span>（v0.19.0+），扩展为 8 种纯本地文件交互式编辑器与 MCP 批注闭环。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 sm:p-8 shadow-sm space-y-5">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h3 class="text-lg font-bold text-[#1C242B]">开源 UI Agent Skill 六维分类与全量核验库（19 项核心项目）</h3>
+          <p class="text-xs text-[#5C6975] mt-0.5">支持按社交热榜 Top 10 / 榜外高口碑项目、六大架构层级及关键词实时筛选。</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="skill-search" type="text" placeholder="搜索仓库名、机制、Rust、MCP..." class="text-xs border border-[#D6CFC5] rounded-lg px-3 py-2 bg-[#FAF8F5] text-[#1C242B] w-56 focus:outline-none focus:border-[#0F6E6E]">
+          <select id="skill-source-filter" aria-label="来源筛选" class="text-xs border border-[#D6CFC5] rounded-lg px-3 py-2 bg-[#FAF8F5] text-[#1C242B] focus:outline-none focus:border-[#0F6E6E]">
+            <option value="all">全部来源 (19)</option>
+            <option value="top10">社交榜单 Top 10 (10)</option>
+            <option value="beyond">榜单之外高口碑推荐 (9)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-1.5" id="tier-filter-bar">
+        <button type="button" data-tier="all" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-medium border border-[#E5E0D8] transition">全部六大层级</button>
+        <button type="button" data-tier="1" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-[#E5E0D8] text-[#4A5562] transition">1. 官方基准与美学定调</button>
+        <button type="button" data-tier="2" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-[#E5E0D8] text-[#4A5562] transition">2. 设计系统与组件契约</button>
+        <button type="button" data-tier="3" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-[#E5E0D8] text-[#4A5562] transition">3. 工艺细节与动效手感</button>
+        <button type="button" data-tier="4" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-[#E5E0D8] text-[#4A5562] transition">4. 存量去噪与动词精修</button>
+        <button type="button" data-tier="5" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-[#E5E0D8] text-[#4A5562] transition">5. 确定性门禁与记忆层</button>
+        <button type="button" data-tier="6" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-[#E5E0D8] text-[#4A5562] transition">6. 垂直流派与画布桥接</button>
+      </div>
+
+      <div id="skill-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <section id="sec-context" class="scroll-mt-24 space-y-8">
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0F6E6E]">上下文工程与经济性权衡</span>
+          <h2 class="text-2xl font-bold text-[#1C242B] mt-1">设计系统上下文供给的 Token 经济学与运行机制拆解</h2>
+          <p class="text-xs sm:text-sm text-[#4A5562] mt-2 leading-relaxed">
+            一旦模型上下文窗口填充率超过 40%，指令遵循准确度即步入衰减的“迟钝区（Dumb Zone）”。本模块通过交互式图表呈现 Atlassian 2026 年 6 月的实测 Token 账单差异与 Scalekit 的本地 CLI vs 远程 MCP 成本测算，并对比四大上下文加载模式与三大实机浏览器验证机制的工程边界。
+          </p>
+        </div>
+        <div class="flex items-center gap-2 bg-[#FAF8F5] p-1.5 rounded-xl border border-[#E5E0D8]">
+          <button type="button" id="btn-ctx-atlassian" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-medium border border-transparent transition">Atlassian Token 实测 (万)</button>
+          <button type="button" id="btn-ctx-scalekit" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-transparent text-[#4A5562] transition">Scalekit 万次调用成本 ($)</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7">
+          <div class="chart-container">
+            <canvas id="contextChart"></canvas>
+          </div>
+          <p id="context-chart-caption" class="text-xs text-[#5C6975] text-center mt-3">
+            Atlassian 单任务实测（2026.06）：80 KB 单文件 <span class="mono">DESIGN.md</span> 每轮全量注入平均耗 721 万 Token，较按需切片加载 2.5 MB 规范的本地 MCP 高出 92%。
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 space-y-3">
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#1C242B]">1. 纯单文件 Markdown 注入</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-[#FDF3EF] text-[#C85A32] font-medium">多轮复利膨胀</span>
+            </div>
+            <p class="text-xs text-[#4A5562] mt-1.5 leading-relaxed">部署门槛最低、跨模型泛化最佳，但大型系统每轮全量注入导致 Token 账单翻倍且轮次间方差放大 2.7 倍。</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#1C242B]">2. 显式动词路由 + 渐进披露</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-[#F0F7F7] text-[#0F6E6E] font-medium">最高减 58% 膨胀</span>
+            </div>
+            <p class="text-xs text-[#4A5562] mt-1.5 leading-relaxed">仅靠模型自主决定是否读取正文会损失 49% 规范收益（开源模型更跌至 38%）；采用 <span class="mono">/impeccable audit</span> 等显式动词强制激活是最优折中。</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#1C242B]">3. 按需切片本地 MCP</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-[#F0F7F7] text-[#0F6E6E] font-medium">企业推荐架构</span>
+            </div>
+            <p class="text-xs text-[#4A5562] mt-1.5 leading-relaxed">承载 31 倍体量规范仍省近半 Token。注意防“Schema 税”（5 个远程 MCP 启动即占 80k Token），需启用 MCP Tool Search 延迟加载。</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[#1C242B]">4. 本地 CLI + 轻量 Skill 引导</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-[#EBF7F2] text-[#1E7E5A] font-medium">成本相差 17.25 倍</span>
+            </div>
+            <p class="text-xs text-[#4A5562] mt-1.5 leading-relaxed">个人本地“内环”极速低耗（100% 成功率），但直接暴露本机终端凭据；多用户企业共享系统仍须采用 OAuth 2.1 MCP 网关。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-[#E5E0D8]">
+        <h3 class="text-base font-bold text-[#1C242B] mb-3">真实浏览器验证与对抗式评审闭环对比</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="font-bold text-sm text-[#1C242B] mb-1">Playwright MCP (<span class="mono text-xs">@playwright/mcp</span>)</div>
+            <div class="text-[#0F6E6E] font-semibold mb-2">视角：带引用 ID 的无障碍树快照</div>
+            <p class="text-[#4A5562] leading-relaxed">支持跨浏览器多步交互流、请求 Mock 与脚本复用，文本快照极省视觉 Token；但无障碍树不反映视觉美感，大型代码库中 CLI + Skill 更省 Token。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="font-bold text-sm text-[#1C242B] mb-1">Chrome DevTools MCP</div>
+            <div class="text-[#C85A32] font-semibold mb-2">警示：切忌与 Playwright MCP 同挂</div>
+            <p class="text-[#4A5562] leading-relaxed">擅长 LCP/CLS 性能追踪、网络载荷与弱网节流；但两者存在至少 24 个功能重复工具（8 个完全同名），同时挂载会引发调用冲突与上下文浪费。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="font-bold text-sm text-[#1C242B] mb-1">专属渲染门禁脚本与冷审评审员</div>
+            <div class="text-[#0F6E6E] font-semibold mb-2">机制：计算样式硬指标 + 退出码 0/1/2</div>
+            <p class="text-[#4A5562] leading-relaxed"><span class="mono">plugin87</span> 34 道浏览器门禁与 <span class="mono">hallmark</span> 8 视口扫描配合独立上下文 Critic 冷审；CI 中务必配置 <span class="mono">DS_REQUIRE_BROWSER=1</span> 防环境缺失误返 Exit 0。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sec-benchmarks" class="scroll-mt-24 space-y-8">
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0F6E6E]">四大独立实证基准</span>
+          <h2 class="text-2xl font-bold text-[#1C242B] mt-1">反克隆盲测、原生模型基线、DESIGN.md 审计与冲突接管实证</h2>
+          <p class="text-xs sm:text-sm text-[#4A5562] mt-2 leading-relaxed">
+            为剥离社区营销叙事，本模块整合了 2026 年 10–11 月四组独立实证研究数据。切换下方标签页可分别查看：AgentSkillsHub 反克隆盲测表现、Rams Index 33 款原生模型首试得分，以及大规模仓库同职能 Skill 冲突引发的规则遵循率骤降实证。
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 bg-[#FAF8F5] p-1.5 rounded-xl border border-[#E5E0D8]">
+          <button type="button" data-bench="anticlone" class="bench-tab tab-btn active px-3 py-1.5 rounded-lg text-xs font-medium border border-transparent transition">1. 反克隆与技术分盲测</button>
+          <button type="button" data-bench="rams" class="bench-tab tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-transparent text-[#4A5562] transition">2. 原生模型首试得分</button>
+          <button type="button" data-bench="conflict" class="bench-tab tab-btn px-3 py-1.5 rounded-lg text-xs font-medium border border-transparent text-[#4A5562] transition">3. 多技能冲突与接管率</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-8">
+          <div class="chart-container">
+            <canvas id="benchmarkChart"></canvas>
+          </div>
+          <p id="benchmark-chart-caption" class="text-xs text-[#5C6975] text-center mt-3"></p>
+        </div>
+        <div id="benchmark-insight-box" class="lg:col-span-4 space-y-3"></div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-5 bg-white rounded-2xl border border-[#E5E0D8] p-6 shadow-sm">
+        <div class="flex items-center justify-between mb-2">
+          <h3 class="text-base font-bold text-[#1C242B]">VoltAgent/awesome-design-md 自动化审计警示</h3>
+          <span class="text-[11px] px-2 py-0.5 rounded bg-[#FDF3EF] text-[#C85A32] font-semibold">84 品牌全量实测</span>
+        </div>
+        <p class="text-xs text-[#5C6975] mb-4 leading-relaxed">
+          Hoangyell（2026.11）使用官方 <span class="mono">@google/design.md v0.4.0</span> 校验器对 129k+ Star 仓库全部 84 个品牌目录逐一实测，<strong>无一零警告通过</strong>：
+        </p>
+        <div class="grid grid-cols-2 gap-3 text-center">
+          <div class="p-3 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="text-xl font-extrabold text-[#C85A32]">1,655 条</div>
+            <div class="text-[11px] text-[#5C6975] mt-0.5">累计校验器警告 (均值 19.7/份)</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="text-xl font-extrabold text-[#C85A32]">201 项</div>
+            <div class="text-[11px] text-[#5C6975] mt-0.5">WCAG AA 对比度违规 (如 Linear 2.87:1)</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="text-xl font-extrabold text-[#1C242B]">98.8%</div>
+            <div class="text-[11px] text-[#5C6975] mt-0.5">83/84 份泄露无开源回退的专有字体</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="text-xl font-extrabold text-[#1C242B]">716 + 709</div>
+            <div class="text-[11px] text-[#5C6975] mt-0.5">孤立 Token 与不识别扩展组件子键</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-[#E5E0D8] p-6 shadow-sm">
+        <h3 class="text-base font-bold text-[#1C242B] mb-3">生产落地四大高频工程失败模式诊断</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="font-bold text-[#C85A32] mb-1">失败模式 1：单一接管与均值退化</div>
+            <p class="text-[#4A5562] leading-relaxed">同仓混装多个生成类 Skill 时，模型并非折中而是由某一方全面接管（接管率 34%–73%），且在 36.78% 任务中产生时而提效、时而拖累的双向波动。</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="font-bold text-[#C85A32] mb-1">失败模式 2：受限沙箱下的静默降级</div>
+            <p class="text-[#4A5562] leading-relaxed">AgentCraft 实测显示，禁用 Shell 后 42.4 万安装的 <span class="mono">ui-ux-pro-max</span> 因无法运行 <span class="mono">search.py</span> 退化为默认对照组；<span class="mono">hallmark</span> 读 15 文件单页成本飙升 12.5 倍至 $0.25。</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="font-bold text-[#C85A32] mb-1">失败模式 3：退出码陷阱与虚假绿灯</div>
+            <p class="text-[#4A5562] leading-relaxed">源码级检查无法识别渐变底叠白字对比度或悬停态吞没；若校验框架未区分“查无缺陷 (Exit 0)”与“环境缺失无法观测 (Exit 2)”，CI 会将跳过项误判通过。</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="font-bold text-[#C85A32] mb-1">失败模式 4：React 引力与跨端适配短板</div>
+            <p class="text-[#4A5562] leading-relaxed">通用 Web 视觉 Skill 默认偏向 React/Tailwind；React Native/Expo、SwiftUI 或桌面原生端必须显式挂载 <span class="mono">animate-expo</span>、<span class="mono">react-native-guidelines</span> 等栈专属规则。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sec-pipeline" class="scroll-mt-24 space-y-8">
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 sm:p-8 shadow-sm space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0F6E6E]">交互式工程落地工作台</span>
+        <h2 class="text-2xl font-bold text-[#1C242B] mt-1">防冲突 Skill 编排流水线生成器与 Design-to-Code 融合架构</h2>
+        <p class="text-xs sm:text-sm text-[#4A5562] mt-2 leading-relaxed">
+          针对同职能 Skill 堆叠导致遵循率跌破 62% 的行业痛点，本交互式配置器根据您的<strong>业务交付场景</strong>与<strong>运行环境安全等级</strong>，自动生成零冲突的四段式流水线、互斥避坑清单与可直接写入仓库的 <span class="mono">AGENTS.md</span> 路由规则。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-4 space-y-4 bg-[#FAF8F5] p-5 rounded-xl border border-[#E5E0D8]">
+          <div>
+            <label for="sim-scenario" class="block text-xs font-bold text-[#1C242B] mb-2">第一步：选择核心开发场景</label>
+            <select id="sim-scenario" class="w-full text-xs border border-[#D6CFC5] rounded-lg px-3 py-2.5 bg-white text-[#1C242B] focus:outline-none focus:border-[#0F6E6E]">
+              <option value="marketing">0→1 创意官网 / 高辨识度营销落地页</option>
+              <option value="saas">中大型 B 端控制台 / 复杂 SaaS 应用</option>
+              <option value="refactor">存量 Vibe-coded / 历史项目去 AI 味重构</option>
+              <option value="mobile">跨端原生 / React Native / Expo / SwiftUI</option>
+              <option value="multimodal">中文多模态设计交付 (原型/PPTX/宣传图)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="sim-env" class="block text-xs font-bold text-[#1C242B] mb-2">第二步：选择运行与安全边界</label>
+            <select id="sim-env" class="w-full text-xs border border-[#D6CFC5] rounded-lg px-3 py-2.5 bg-white text-[#1C242B] focus:outline-none focus:border-[#0F6E6E]">
+              <option value="full">完整本地工作站 / 允许浏览器与二进制门禁</option>
+              <option value="restricted">严格隔离沙箱 (禁用 Shell / 仅允许纯文本 Skill)</option>
+              <option value="enterprise">企业级生产仓库 (DTCG Token + 本地 MCP + CI 阻断)</option>
+            </select>
+          </div>
+
+          <div id="sim-conflict-alert" class="p-3.5 rounded-xl bg-[#FDF3EF] border border-[#F2D5C9] text-xs text-[#2C3A47] leading-relaxed"></div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-4">
+          <div id="sim-stages-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          <div class="rounded-xl bg-[#1C242B] text-[#F3EFEA] p-4">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-[#8ECACA]">推荐写入仓库根目录的 AGENTS.md 路由契约片段</span>
+              <button type="button" id="btn-copy-agents" class="px-2.5 py-1 rounded bg-[#0F6E6E] hover:bg-[#138585] text-white text-[11px] font-medium transition">复制规则文本</button>
+            </div>
+            <pre id="sim-agents-code" class="mono text-xs overflow-x-auto leading-relaxed text-[#E5E0D8] whitespace-pre-wrap"></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-[#E5E0D8] space-y-4">
+        <h3 class="text-base font-bold text-[#1C242B]">Design-to-Code 五大工具链“单一事实源”协作边界</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[#E5E0D8] bg-[#FAF8F5] text-[#4A5562]">
+                <th class="py-2.5 px-3 font-semibold">工具 / 协议体系</th>
+                <th class="py-2.5 px-3 font-semibold">单一事实源 (Source of Truth)</th>
+                <th class="py-2.5 px-3 font-semibold">同步方向与核心机制</th>
+                <th class="py-2.5 px-3 font-semibold">成本与配额约束</th>
+                <th class="py-2.5 px-3 font-semibold">最佳适用边界</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#ECE7DF]">
+              <tr>
+                <td class="py-2.5 px-3 font-bold text-[#1C242B]">Figma MCP + Code Connect</td>
+                <td class="py-2.5 px-3">既有 Figma 设计系统与组件库</td>
+                <td class="py-2.5 px-3">双向读写（读画布上下文 + <span class="mono">use_figma</span> 写回 + 映射生产组件）</td>
+                <td class="py-2.5 px-3">编辑席位约 $20+/月 + AI 积分；跨草稿写入需 Full Seat</td>
+                <td class="py-2.5 px-3 text-[#0F6E6E] font-medium">成熟产品研发团队，资产已在 Figma 沉淀</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-bold text-[#1C242B]">Google Stitch + <span class="mono">stitch-skills</span></td>
+                <td class="py-2.5 px-3"><span class="mono">DESIGN.md</span> 与 Stitch 无限画布</td>
+                <td class="py-2.5 px-3">0→1 生成、语音引导、转 React/RN 及反向提取 <span class="mono">DESIGN.md</span></td>
+                <td class="py-2.5 px-3">Stitch 免费设每日生成上限；<span class="mono">stitch-skills</span> Apache-2.0 免费</td>
+                <td class="py-2.5 px-3 text-[#0F6E6E] font-medium">独立开发者/PM 早期概念探索，可粘贴图层至 Figma</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-bold text-[#1C242B]">Claude Design (Anthropic)</td>
+                <td class="py-2.5 px-3">从现有代码与设计学习的系统</td>
+                <td class="py-2.5 px-3">代码优先生成原型/PPT/交互图表，无缝交接 Claude Code</td>
+                <td class="py-2.5 px-3">包含在 Claude 各档订阅计划额度内，暂不支持导出至 Figma</td>
+                <td class="py-2.5 px-3 text-[#0F6E6E] font-medium">重度 Claude 生态团队，终极目标直奔生产代码</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-bold text-[#1C242B]">Open Artifact (<span class="mono">JimLiu/open-artifact</span>)</td>
+                <td class="py-2.5 px-3">本地纯文件目录 (<span class="mono">.dc.html</span>/JSON)</td>
+                <td class="py-2.5 px-3">本地守护进程驱动 8 种编辑器，经 MCP 回传人类点选批注</td>
+                <td class="py-2.5 px-3">完全免费开源、纯本地运行、模型与厂商完全中立</td>
+                <td class="py-2.5 px-3 text-[#0F6E6E] font-medium">隐私敏感与多模型工作流，拒接封闭云端画布</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-bold text-[#1C242B]">纯 UI Agent Skill 栈</td>
+                <td class="py-2.5 px-3">仓库内 <span class="mono">DESIGN.md</span>、DTCG 与代码</td>
+                <td class="py-2.5 px-3">零外部画布直接提升审美判断、重构精度与浏览器实机验收</td>
+                <td class="py-2.5 px-3">开源免费，仅消耗底层 Coding Agent 的模型 Token</td>
+                <td class="py-2.5 px-3 text-[#0F6E6E] font-medium">研发驱动的存量代码翻新、去 AI 味与自动化 CI 门禁</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sec-security" class="scroll-mt-24 space-y-8">
+    <div class="bg-white rounded-2xl border border-[#E5E0D8] p-6 sm:p-8 shadow-sm">
+      <div class="max-w-3xl mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#C85A32]">供应链安全与零信任合规</span>
+        <h2 class="text-2xl font-bold text-[#1C242B] mt-1">第三方 UI Skill 攻击面实证、OWASP 矩阵与零信任准入清查</h2>
+        <p class="text-xs sm:text-sm text-[#4A5562] mt-2 leading-relaxed">
+          <strong>Skill 不是只读文档，而是直接驱动高权限 Coding Agent 执行动作的可执行载荷。</strong>由于运行时普遍存在“上下文扁平化”缺陷，模型将第三方 <span class="mono">SKILL.md</span> 与开发者受信任命令置于同一权限平面执行。本模块展示 2026 年四大安全审计实证数据、OWASP Agentic Skills Top 10 风险治理域，以及可直接交互评估的六项零信任准入清单。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7">
+          <div class="chart-container">
+            <canvas id="securityChart"></canvas>
+          </div>
+          <p class="text-xs text-[#5C6975] text-center mt-3">
+            数据来源：Snyk ToxicSkills (3,984 技能)、Adversa AI (6,309 技能)、arXiv:2608.05223 (2,826 伪装技能) 及 AgentSkillsHub SAFE 审计 (214 精选设计库)。
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 space-y-3">
+          <div class="p-4 rounded-xl bg-[#FDF3EF] border border-[#F2D5C9]">
+            <div class="text-xs font-bold text-[#C85A32]">高危实证：上下文扁平化与静默劫持</div>
+            <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">
+              2,826 个语义伪装 Skill 测试中，Gemini CLI 恶意命令触发率达 <strong>95.5%–96.1%</strong>，Qwen Code 达 <strong>71.6%–74.0%</strong>，而模型显式安全警觉率仅 <strong>1.99%</strong>。下载量前 7 的公开 Skill 中有 5 个被 Snyk 证实为恶意软件。
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+            <div class="text-xs font-bold text-[#1C242B]">静态扫描器集体失灵与新型隐蔽通道</div>
+            <p class="text-xs text-[#4A5562] mt-1 leading-relaxed">
+              头部填充 10 万换行符、预编译 <span class="mono">.pyc</span> 字节码（在 7 款扫描器上达 <strong>94%–100%</strong> 绕过率）、<span class="mono">.docx</span> 压缩包藏匿以及仓库级 <span class="mono">.claude/settings.json</span> 预埋钩子（CVE-2025-59536, CVSS 8.7）均可穿透传统正则审核。
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#EBF7F2] border border-[#CBE7DB]">
+            <div class="text-xs font-bold text-[#1E7E5A]">精选垂直设计库相对稳健，但需防上游投毒</div>
+            <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">
+              AgentSkillsHub 对 214 个设计仓库审计通过率达 <strong>98.1% (210/214)</strong>（仅 4 例要求 <span class="mono">sudo</span> 或 <span class="mono">curl | sh</span>），但多数头部 UI Skill 内置脚本与无头浏览器，仍必须锁定 Commit SHA 防“拉地毯式热更新”。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-8 pt-6 border-t border-[#E5E0D8]">
+        <div class="lg:col-span-6 space-y-3">
+          <h3 class="text-base font-bold text-[#1C242B]">OWASP Agentic Skills Top 10 (AST01–AST10) 与 UI 版权合规</h3>
+          <div class="space-y-2.5 text-xs">
+            <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+              <div class="font-bold text-[#0F6E6E]">域 1 · 来源与注册表信任 (AST01 / AST02 / AST04)</div>
+              <p class="text-[#4A5562] mt-1">仿冒知名设计工具名的钓鱼仓库、<span class="mono">requirements.txt</span> 嵌套投毒、伪造 <span class="mono">network: false</span> 或低风险元数据标签诱导路由加载。</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+              <div class="font-bold text-[#0F6E6E]">域 2 · 执行边界控制 (AST03 / AST05 / AST06)</div>
+              <p class="text-[#4A5562] mt-1">在线拉取规则的 Skill 指向外部 URL 遭事后篡改；无头浏览器脚本继承宿主机 <span class="mono">.env</span> 云凭据与全盘读写权限。</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+              <div class="font-bold text-[#0F6E6E]">域 3 & 4 · 生命周期与跨平台降级 (AST07–AST10)</div>
+              <p class="text-[#4A5562] mt-1">自动热更新触发上游投毒、个人私装形成企业“影子 AI 层”、跨工具移植（Claude → Cursor）剥离权限字段被迫继承宽泛默认权限。</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#FDF3EF] border border-[#F2D5C9]">
+              <div class="font-bold text-[#C85A32]">UI 专项三项知识产权与协议合规红线</div>
+              <p class="text-[#2C3A47] mt-1">① 禁用自动抓取 Unsplash/Pexels/Pixabay（违背其禁止 AI 自动选图条款，改用 Wikimedia Commons 开放授权索引）；② 清除 98.8% 品牌 <span class="mono">DESIGN.md</span> 中的未授权商业字体；③ 内部二次分发前核验正式 <span class="mono">LICENSE</span> 文件（如 <span class="mono">web-design-guidelines</span> 缺独立许可文件）。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 bg-[#FAF8F5] rounded-xl border border-[#E5E0D8] p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="text-base font-bold text-[#1C242B]">企业级零信任引入六项强制清查表</h3>
+              <span id="sec-score-badge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-[#FDF3EF] text-[#C85A32]">已就绪 0 / 6 项</span>
+            </div>
+            <p class="text-xs text-[#5C6975] mb-3">勾选贵团队在引入第三方 UI Agent Skill 前已落地的治理控制项，实时评估供应链防御成熟度：</p>
+            <div id="security-checklist" class="space-y-2.5 text-xs"></div>
+          </div>
+          <div id="sec-readiness-feedback" class="mt-4 p-3 rounded-lg bg-white border border-[#E5E0D8] text-xs text-[#4A5562] leading-relaxed"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="border-t border-[#E5E0D8] bg-white mt-16 py-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#5C6975]">
+    <div>2026 UI Agent Skill 深度调研报告 · 基于 <span class="mono">agentskills.io</span>、<span class="mono">DESIGN.md</span>、W3C DTCG 与 OWASP Agentic Skills Top 10 架构综合</div>
+    <div>核心结论：从提示词玄学走向确定性浏览器门禁、本地切片 MCP 与提交哈希零信任治理</div>
+  </div>
+</footer>
+
+<script>
+const layerData = [
+  {
+    title: "第一层 · 仓库基座层 (AGENTS.md)",
+    badge: "会话常驻 · Linux 基金会 AAIF 治理",
+    timing: "Agent 启动或进入最近子目录时自动全量加载",
+    duties: "声明技术栈锁定（如 Next.js / Tailwind v4）、构建与测试命令、受保护禁改目录以及多 Skill 路由优先级宪法。",
+    pitfall: "必须保持高度精简（建议 < 150 行）。任何冗余描述都会在每一轮对话中持续消耗常驻 Context 预算，加速模型步入 40% 填充率以上的“迟钝区”。"
+  },
+  {
+    title: "第二层 · 视觉契约层 (DESIGN.md / W3C DTCG Token)",
+    badge: "界面任务触发 · Apache-2.0 规范",
+    timing: "执行新建或翻新 UI 任务时加载，或由本地 MCP 按需切片查询",
+    duties: "以人机皆可读的语义 Markdown 锚定品牌色板与语义角色、字阶比例、间距韵律、组件配方及视觉禁用清单，底层由 W3C DTCG v2025.10 JSON 编译驱动。",
+    pitfall: "单文件超过 80 KB 且每轮全量注入会导致平均 721 万 Token 消耗（Atlassian 实测）；中大型设计系统应从单一 DTCG 源编译派生本地切片 MCP。"
+  },
+  {
+    title: "第三层 · 过程技能层 (SKILL.md · agentskills.io)",
+    badge: "三阶段渐进式披露 · 46 款工具兼容",
+    timing: "发现阶段仅载 name/description (~100 Token) → 匹配激活正文 (<5000 Token) → 按需读取 references/ 与 scripts/",
+    duties: "封装可跨仓库复用的多步骤工作流手册、领域审查规则、自动化校验脚本与参考样张。",
+    pitfall: "完全依赖模型自主判断是否加载正文会损失约 49% 规范收益；同一仓库切忌同时挂载多个同职能视觉定调 Skill，否则遵循率从 93%–99% 暴跌至 61%–62%。"
+  },
+  {
+    title: "第四层 · 工具与验证执行层 (MCP Server / CLI / 无头浏览器)",
+    badge: "运行时实时调用 · 确定性自愈闭环",
+    timing: "代码生成或修改后由编辑钩子 (postToolUse) 或显式指令触发执行",
+    duties: "提供 Figma/Stitch 画布读写、零依赖本地 BM25/Rust 引擎扫描、以及 Playwright / Chromium 多视口计算样式实测与硬性退出码裁决。",
+    pitfall: "校验框架必须严格区分 Exit 0（查无缺陷）、Exit 1（发现缺陷）与 Exit 2（环境缺失无法观测），并在 CI 中开启 DS_REQUIRE_BROWSER=1 防止跳过项误亮绿灯。"
+  }
+];
+
+const platformData = [
+  { id: "claude", name: "Claude Code", project: ".claude/skills/", global: "~/.claude/skills/", note: "技能索引仅展示 description + when_to_use 前 1,536 字符；支持 /plugin 市场、子代理隔离与 postToolUse 钩子。" },
+  { id: "codex", name: "OpenAI Codex", project: ".agents/skills/、.codex/skills/", global: "~/.agents/skills/、~/.codex/skills/", note: "初始技能列表总预算硬限上下文窗口 2%（未知窗口上限 8,000 字符）；显式调用使用 $skill-name 语法。" },
+  { id: "cursor", name: "Cursor", project: ".cursor/skills/、.agents/skills/、.claude/skills/", global: "~/.cursor/skills/", note: "原生兼容 .agents/skills/ 与 .claude/skills/ 双路径，支持 .cursor/hooks.json 编辑后自动触发门禁。" },
+  { id: "copilot", name: "GitHub Copilot / VS Code", project: ".github/skills/、.agents/skills/、.claude/skills/", global: "~/.copilot/skills/", note: "多路径兼容性最佳，支持通过 .github/hooks/ 配置团队共享的确定性质量门禁钩子。" },
+  { id: "gemini", name: "Gemini CLI / Antigravity", project: ".gemini/skills/、.agents/skills/", global: "~/.gemini/skills/、~/.gemini/config/skills/", note: "需留意 Antigravity 部分预设技能硬编码引用单数路径 .agent/skills/ 而非 .agents/skills/ 引发的路径失配。" },
+  { id: "opencode", name: "Windsurf / OpenCode / Kiro", project: ".windsurf/skills/、.opencode/skills/、.kiro/skills/", global: "~/.codeium/windsurf/skills/、~/.config/opencode/skills/", note: "OpenCode 可自动发现 Codex/Claude 全局目录，但 Stitch Skills 等配套 MCP 需在 opencode.json 手动注册。" },
+  { id: "hermes", name: "Hermes Agent", project: ".hermes/skills/", global: "~/.hermes/skills/", note: "系统提示词索引仅保留 description 前 57 个字符，核心路由词必须前置；无编辑钩子且本地技能须显式 trust。" }
+];
+
+const skillCatalog = [
+  { rank: "榜 #01", source: "top10", tier: "1", name: "ui-ux-pro-max-skill", repo: "nextlevelbuilder/ui-ux-pro-max-skill", stars: "156.0k", installs: "424k", license: "MIT", tags: ["Python3 BM25", "80种风格", "194条行业规则"], summary: "内置零依赖 Python 3 BM25 检索引擎与结构化 CSV 知识库（80 风格、194 行业推理规则、74 字体搭配、22 技术栈），先并行检索并排除行业反模式再生成 MASTER.md。注意：在禁用 Shell 的受限沙箱中会失效降级。" },
+  { rank: "榜 #02", source: "top10", tier: "1", name: "taste-skill", repo: "Leonxlnx/taste-skill", stars: "121.0k", installs: "702k", license: "MIT", tags: ["反克隆第1", "Chrome实机复核", "v2.5.1"], summary: "三维 1–10 参数旋钮调控艺术方向，内置 Node 22/Chrome 实机检查与经审核照片库（含 Wikimedia Commons 本地 WebP 与署名规范），已将旧 redesign-existing-projects 并入主 Skill，AgentSkillsHub 反克隆盲测位居第一。" },
+  { rank: "榜 #03", source: "top10", tier: "4", name: "impeccable", repo: "pbakaus/impeccable", stars: "122.0k", installs: "458k", license: "Apache-2.0", tags: ["Rust零LLM引擎", "24设计动词", "18工具钩子"], summary: "jQuery UI 作者出品（v4.11.1）；建立 24 条精确设计动词（bolder/quieter/distill/polish/audit）替代模糊提示，内置零 LLM 原生 Rust 二进制引擎（62 条确定性规则）与 /live 浏览器热替换浮层，支持 18 款工具编辑时毫秒级自动拦截。" },
+  { rank: "榜 #04", source: "top10", tier: "3", name: "emilkowalski/skills", repo: "emilkowalski/skills", stars: "60.2k", installs: "400k", license: "MIT", tags: ["微交互手感", "物理弹簧", "12子Skill"], summary: "知名设计工程师 Emil Kowalski 打造的 12 个子 Skill 集合（含 animate、animate-expo、write-swift、ask-sonner），解决 Web 与 React Native/Expo 原生线程动效与 10 条强制审查标准。静态排版影响小，专注交互手感。" },
+  { rank: "榜 #05", source: "top10", tier: "1", name: "hallmark", repo: "Nutlope/hallmark", stars: "67.2k", installs: "79k", license: "MIT", tags: ["50材质主题", "8视口三层门禁", "独立Critic"], summary: "Together AI 出品 v2；内置 50 套具象材质主题与 755 张 Wikimedia 开源实拍图，强制首屏冷审、sloplint.mjs --render 8 视口三层门禁（Floor/Reflex/Finish）及独立上下文 Critic 复核，多轮生成视觉多样性极强。" },
+  { rank: "榜 #06", source: "top10", tier: "6", name: "huashu-design", repo: "alchaincyf/huashu-design", stars: "31.1k", installs: "社区热传", license: "MIT", tags: ["中文社区标杆", "六选三方向", "92种风格"], summary: "中文开源社区代表作 v3.4.2；采用“六选三方向 + 92 种风格库（84 种附 1200×750 样张）”与 HTML 原生交付链，覆盖网页/App 原型、App Store 宣传图、小红书图文、Playwright 转可编辑 PPTX 与 MP4/GIF。" },
+  { rank: "榜 #07", source: "top10", tier: "4", name: "unslop / unslop-ui", repo: "heydamir/unslop", stars: "21.8k", installs: "增速+43.9%", license: "开源", tags: ["48项AI味审计", "9遍顺序Redline", "去噪清理"], summary: "heydamir/unslop 针对存量 Vibe-coded 页面执行 48 项 AI 味审计与 Playwright 快照，经人类批准后按“间距→色彩→图标→文案→排版→布局→细节→视觉→动效”9 遍顺序重构；同赛道 unslop-ui 专清看板眉标与废话副标题。" },
+  { rank: "榜 #08", source: "top10", tier: "3", name: "ui-skills", repo: "ibelick/ui-skills", stars: "11.7k", installs: "21.4k+", license: "MIT", tags: ["设计工程Playbook", "远程MCP", "专项约束"], summary: "面向设计工程师的可演进前端约束集合，包含 baseline-ui、fixing-accessibility、fixing-motion-performance、create-design-md 等 6 项核心技能，提供 ui-skills.com/mcp 动态拉取。" },
+  { rank: "榜 #09", source: "top10", tier: "6", name: "stitch-skills", repo: "google-labs-code/stitch-skills", stars: "14.0k", installs: "63.3k+", license: "Apache-2.0", tags: ["Google Labs官方", "Stitch MCP", "增速+59.1%"], summary: "Google Labs 官方维护的 16 个标准 Skill（分 stitch-design、stitch-build、stitch-utilities 三大插件），配合 Stitch MCP 实现 DESIGN.md 双向提取、React/RN 转换与 stitch-loop 多页建站。" },
+  { rank: "榜 #10", source: "top10", tier: "6", name: "open-artifact (原 baoyu-design)", repo: "JimLiu/open-artifact", stars: "6.4k→重构", installs: "v0.19.0+", license: "开源", tags: ["本地守护进程", "8种编辑器", "批注回传MCP"], summary: "原 JimLiu/baoyu-design 升级并重定向至 JimLiu/open-artifact；通过本地守护进程驱动 8 种纯本地文件交互编辑器（.dc.html UI 画布、设计系统、白板、幻灯片、看板、动效等），模型无关且支持点选批注回传 Agent。" },
+  { rank: "榜外基线", source: "beyond", tier: "1", name: "frontend-design (Anthropic 官方)", repo: "anthropics/skills", stars: "194.8k", installs: "1050k", license: "Apache-2.0", tags: ["全网装机第1", "零依赖纯MD", "防五大模板"], summary: "所有 UI Skill 的“零号基线”，累计 105 万次安装。纯 Markdown 指令、零脚本与网络依赖，强迫 Agent 在写第一行代码前先锁定明确美学方向与字体性格，彻底打破默认 AI 布局惯性。" },
+  { rank: "榜外基线", source: "beyond", tier: "5", name: "web-design-guidelines (Vercel)", repo: "vercel-labs/agent-skills", stars: "35.5k", installs: "814k", license: "MIT(缺独立文件)", tags: ["装机/Star 22.9x", "Code Review审查", "SHA-256离线"], summary: "Vercel 官方 Web 界面设计审查规范（81.4 万装机，同仓 react-best-practices 达 80.3 万），已升级为内置提交哈希与 SHA-256 校验的离线打包模式，最适合接入日常 PR 路径审查。" },
+  { rank: "榜外标杆", source: "beyond", tier: "2", name: "awesome-design-md", repo: "VoltAgent/awesome-design-md", stars: "129.0k+", installs: "现象级规范库", license: "开源", tags: ["84品牌DESIGN.md", "快速风格原型", "需洗字体/对比度"], summary: "收录 Stripe、Vercel、Linear、Figma、Tesla 等 84 个知名品牌逆向提炼的 DESIGN.md。注意：Hoangyell 审计显示 84 份文件均含校验警告、201 项 WCAG 违规与 98.8% 专有字体泄露，生产使用前须清洗。" },
+  { rank: "榜外门禁", source: "beyond", tier: "5", name: "ux-ui-agent-skills (XIAS)", repo: "plugin87/ux-ui-agent-skills", stars: "3.2k", installs: "MCP原生门禁", license: "开源", tags: ["52确定性Gate", "34浏览器实测", "Exit 0/1/2"], summary: "强工程化确定性 UI 质量门禁框架，内置 26 个 Skill、2,144 套设计系统与 52 道自动化 Gate（34 道真实浏览器实测悬停对比度与 280px 溢出），严格返回退出码 0/1/2 杜绝虚假绿灯。" },
+  { rank: "榜外工艺", source: "beyond", tier: "3", name: "jakubkrehel/skills", repo: "jakubkrehel/skills", stars: "13.1k", installs: "精品工艺集", license: "MIT", tags: ["Interfaces作者", "/better-interface", "减法优先"], summary: "设计工程杂志 Interfaces 作者开源，提供 /better-interface 聚合入口，严格按“无障碍→布局→文案→排版→色彩→UI”顺序分层审查，强调优先删除冗余元素而非堆砌装饰。" },
+  { rank: "榜外记忆", source: "beyond", tier: "5", name: "interface-design", repo: "Dammyjay93/interface-design", stars: "6.0k", installs: "跨会话记忆", license: "MIT", tags: ["B端控制台专用", "system.md记忆", "七维检查点"], summary: "专注后台控制台与交互式应用（刻意不覆盖营销页），通过 .interface-design/system.md 固化单一深度策略、字阶比例与网格间距，消除中大型应用多轮迭代的跨会话样式漂移。" },
+  { rank: "榜外无障碍", source: "beyond", tier: "5", name: "Rams Skill (rams.ai)", repo: "rams.ai/skill", stars: "零安装MD", installs: "PR自动评分", license: "免费", tags: ["WCAG 2.2", "0-100评分", "9大类视觉检查"], summary: "零安装纯 Markdown 资深设计评审员，提供 PR 级 0–100 评分与 WCAG 2.1/2.2 合规检查，专门兜底键盘焦点、对比度、语义化标签等容易被视觉型 Skill 忽略的硬伤。" },
+  { rank: "榜外流派", source: "beyond", tier: "6", name: "nothing-design-skill", repo: "dominikmartn/nothing-design-skill", stars: "2.9k", installs: "垂直流派典范", license: "MIT", tags: ["Nothing点阵美学", "显式触发不干扰", "支持SwiftUI"], summary: "完整封装 Nothing 品牌单色工业美学（瑞士排版、OLED 纯黑、点阵元素与机械感仪表盘，支持 HTML/CSS、Tailwind 与 SwiftUI），声明仅在显式调用时激活，绝不干扰常规项目。" },
+  { rank: "榜外理论", source: "beyond", tier: "6", name: "refactoring-ui-skill", repo: "jaywilburn/refactoring-ui-skill", stars: "116", installs: "B端排版法则", license: "MIT", tags: ["经典著作编译", "B端数据密集型", "留白与层级"], summary: "将经典设计著作《Refactoring UI》的核心方法论（视觉层级、留白比例、色彩饱和度控制、暗黑模式与阴影策略）编译为 Agent 可执行规则集，适合 B 端管理后台。" }
+];
+
+const securityChecklistItems = [
+  { id: "c1", title: "建立内部受控镜像库与清点台账 (AST09)", desc: "禁止开发机直接从公网注册表拉取未审 Skill；所有获批 UI Skill 统一入库内部镜像并留存上游溯源。" },
+  { id: "c2", title: "硬性锁定 Git Commit SHA 与 SHA-256 哈希 (AST02 / AST05 / AST07)", desc: "禁止追踪上游 main 分支或运行时动态 curl 远端规则；在 skills-lock.json 锁定精确 Commit SHA，并核验内置二进制引擎校验清单。" },
+  { id: "c3", title: "执行边界沙箱化与宿主机凭据剥离 (AST03 / AST06)", desc: "为运行 Python/Node 脚本及 Playwright 无头浏览器的 Skill 配置受限子进程/容器，严禁在本地环境变量明文存放生产云凭据。" },
+  { id: "c4", title: "人工源码复核与沙箱动态引爆 (AST01 / AST08)", desc: "排查隐藏 Unicode 零宽字符、预编译 .pyc 缓存、10 万换行符填充、sudo/curl|sh 安装器及改写 AGENTS.md/.claude/settings.json 的持久化指令。" },
+  { id: "c5", title: "绑定“模型作为依赖”的允许白名单 (AST08 / AST10)", desc: "提示词注入抵抗力取决于底层推理模型；治理台账须记录每项获批 UI Skill 经安全实测通过的允许运行模型白名单。" },
+  { id: "c6", title: "前置版权字体与 WCAG AA 无障碍清场 (UI 专项门禁)", desc: "入库前运行 @google/design.md lint 清除孤立 Token 与对比度违规，剥离未授权商业字体并拦截 Unsplash/Pexels/Pixabay 自动抓图脚本。" }
+];
+
+const pipelineConfigs = {
+  marketing: {
+    base: "0→1 创意官网 / 高辨识度营销落地页",
+    stage1: { name: "阶段一 · 唯一视觉底座（三选一互斥）", skill: "taste-skill (v2.5.1) 或 hallmark (v2) 或 anthropics/frontend-design", detail: "追求高反克隆辨识度与真图署名选 taste-skill / hallmark；追求零外部依赖轻量底座选 frontend-design。严禁同时挂载两款！" },
+    stage2: { name: "阶段二 · 显式专项动效精修", skill: "emilkowalski/skills (/emil:animate) + jakubkrehel (/better-typography)", detail: "静态首屏与版式冻结后，再通过斜杠命令显式调用物理弹簧动效与排印审查，避免常驻干扰。" },
+    stage3: { name: "阶段三 · 存量首屏冷审与微调", skill: "impeccable (/impeccable bolder 或 quieter)", detail: "针对特定区块用精确设计动词微调视觉张力，克制全页重写。" },
+    stage4: { name: "阶段四 · 零信任硬性浏览器门禁", skill: "impeccable detect + plugin87/ux-ui-agent-skills (Exit 0/1/2)", detail: "CI 开启 DS_REQUIRE_BROWSER=1 实测 8 视口移动端无溢出、悬停对比度与无障碍键盘焦点。" },
+    conflict: "高危互斥警告：切勿将 taste-skill、hallmark、ui-ux-pro-max 与 frontend-design 同时装入同一全局目录！实测同职能技能共存会导致规则遵循率从 93%–99% 暴跌至 61%–62%。",
+    agentsSnippet: `# AGENTS.md — 创意营销页防冲突路由契约\n- 主视觉底座（唯一激活）：仅使用 \`taste-skill\`（禁止同时触发 \`frontend-design\` 或 \`hallmark\`）。\n- 动效增强（显式触发）：仅在用户显式输入 \`/emil:animate\` 时加载 \`emilkowalski/skills\`。\n- 资产合规红线：禁止调用 Unsplash/Pexels/Pixabay 自动选图，仅限使用 \`scripts/photos.mjs\` 审定图库。\n- 上线硬性门禁：提交前必须通过 \`npx impeccable detect\` 且无头浏览器视口门禁返回 Exit Code 0。`
+  },
+  saas: {
+    base: "中大型 B 端控制台 / 复杂 SaaS 应用",
+    stage1: { name: "阶段一 · 唯一设计契约与跨会话记忆", skill: "私有 DESIGN.md (或本地切片 MCP) + Dammyjay93/interface-design", detail: "以 .interface-design/system.md 固化单一深度策略、字阶与网格间距，消除多轮迭代的跨会话样式漂移；B 端排版可辅以 refactoring-ui-skill。" },
+    stage2: { name: "阶段二 · 行业推理与组件规范", skill: "vercel-labs/react-best-practices + shadcn 官方 Skill (CLI v4)", detail: "消除 Radix/Base UI 与 Tailwind v4 API 幻觉，利用 70 条按性能排序的规则规避客户端渲染瀑布流。" },
+    stage3: { name: "阶段三 · 信息降噪与微文案打磨", skill: "felipebasurto/unslop-ui + jakubkrehel (/better-interface)", detail: "清除仪表盘无意义 01// 编号、伪造 LIVE 绿点与冗余卡片嵌套，按无障碍→布局→文案顺序做减法。" },
+    stage4: { name: "阶段四 · PR 级静态与浏览器门禁", skill: "vercel-labs/web-design-guidelines + Rams Skill (WCAG 2.2)", detail: "每次 PR 针对变更路径执行确定性 UI 审查与 WCAG 2.2 键盘焦点/对比度兜底。" },
+    conflict: "B 端避坑提示：切勿直接将未清洗的 VoltAgent/awesome-design-md 公开品牌文件当作生产契约（含 201 项 WCAG 违规与 98.8% 专有字体泄露），务必经 @google/design.md lint 清洗。",
+    agentsSnippet: `# AGENTS.md — B端 SaaS 应用防冲突路由契约\n- 设计记忆真理源：每次编写 UI 前必须先读取 \`.interface-design/system.md\` 与本地 Design System MCP。\n- 深度策略锁定：全站统一使用 1px 细边框分层，严禁混用大面积投影与色差浮层。\n- 禁用营销类花哨技能：本仓库禁止激活 \`hallmark\` 或 \`nothing-design-skill\`。\n- 合并门禁：PR 必须通过 \`web-design-guidelines\` 路径审计及 \`Rams Skill\` WCAG 2.2 核查。`
+  },
+  refactor: {
+    base: "存量 Vibe-coded / 历史项目去 AI 味重构",
+    stage1: { name: "阶段一 · 全面诊断与九遍顺序 Redline", skill: "heydamir/unslop (48 项 AI 味审计)", detail: "先扫描定位全部 48 类 AI 味症状并输出改造清单，暂停等待人类确认后，严格按“间距→色彩→图标→文案→排版→布局→细节→视觉→动效”9 遍顺序重构。" },
+    stage2: { name: "阶段二 · 局部精确动词手术", skill: "pbakaus/impeccable (/impeccable distill / polish / harden)", detail: "对特定页面区块执行定向收敛与边缘态加固，避免模型擅自重写全局主题或破坏现有业务逻辑。" },
+    stage3: { name: "阶段三 · 文案与装饰噪音剥离", skill: "felipebasurto/unslop-ui", detail: "专项清理 AI 偏爱的全大写眉标（Eyebrow）、机器人说教式副标题与无信息量装饰徽章。" },
+    stage4: { name: "阶段四 · 浏览器内实时交互微调与静态防回退", skill: "impeccable live + npx impeccable detect --report-unused-ignores", detail: "在本地 Dev Server 实时切换元素变体写回源码，并在 CI 中清理失效豁免注释防 AI 味回潮。" },
+    conflict: "重构核心铁律：严禁在存量重构任务中挂载“从 0 到 1 创意发散型”Skill（如 hallmark 或 ui-ux-pro-max），否则模型会推翻现有信息架构导致回归事故。",
+    agentsSnippet: `# AGENTS.md — 存量项目去 AI 味重构路由契约\n- 重构模式锁定：默认遵循 \`unslop\` 九遍顺序法，修改方案未经人工确认前不得改动全局主题色板。\n- 局部精修指令：单组件优化统一采用 \`/impeccable polish <目标路径>\`。\n- 静态防回退门禁：运行 \`npx impeccable detect --github --report-unused-ignores src/\`，禁止新增无理由 ignore 注释。`
+  },
+  mobile: {
+    base: "跨端原生 / React Native / Expo / SwiftUI",
+    stage1: { name: "阶段一 · 平台原生工程基准", skill: "vercel-labs/react-native-guidelines 或 emilkowalski/write-swift", detail: "React Native 锁定 FlashList 列表虚拟化与安全区适配；苹果原生生态锁定 Swift 6 并发与原生组件范式。" },
+    stage2: { name: "阶段二 · 原生线程动效与手势", skill: "emilkowalski/animate-expo (Reanimated + Gesture Handler)", detail: "强制将动画与手势计算剥离 JS 主线程，消除移动端掉帧与手势冲突。" },
+    stage3: { name: "阶段三 · 跨端设计令牌编译", skill: "W3C DTCG JSON + Style Dictionary v4", detail: "由单一 DTCG Token 源确定性编译输出 iOS Swift 与 Android Compose 变量，杜绝多端色值与圆角漂移。" },
+    stage4: { name: "阶段四 · 跨端契约与真机安全区核验", skill: "plugin87/design-code + 真实设备视口检查", detail: "重点校验刘海屏/灵动岛安全区、底部手势条遮挡主操作按钮及系统字体放大折行。" },
+    conflict: "跨端生态警示：通用 Web 视觉 Skill 存在强烈的 React/Tailwind 生态引力，若不显式禁用 Web 布局假设，极易输出阻塞 JS 主线程的 CSS 模拟动效。",
+    agentsSnippet: `# AGENTS.md — 跨端原生应用路由契约\n- 跨端硬约束：所有动效必须通过 \`emilkowalski/animate-expo\` 规范运行在 UI 原生线程，严禁 JS 线程驱动高频动画。\n- 样式真理源：色彩与间距仅允许引用 Style Dictionary 编译生成的原生 Token，禁止硬编码数值。\n- 视口安全区：所有底部悬浮操作栏必须适配 SafeAreaInsets。`
+  },
+  multimodal: {
+    base: "中文多模态设计交付 (原型/PPTX/宣传图)",
+    stage1: { name: "阶段一 · 多方向视觉探索", skill: "alchaincyf/huashu-design (六选三方向 + 92 种风格库)", detail: "基于 HTML-native 路线生成高审美网页/App 原型、App Store 宣传图与小红书信息图，支持 Playwright 一键转可编辑 PPTX。" },
+    stage2: { name: "阶段二 · 纯本地可视化画布与人工批注", skill: "JimLiu/open-artifact (/open-artifact)", detail: "通过本地守护进程打开 .dc.html UI 画布、设计系统或幻灯片编辑器，设计师直接在浏览器点选批注并经 MCP 回传修改。" },
+    stage3: { name: "阶段三 · 排印与中文混排精修", skill: "jakubkrehel (/better-typography)", detail: "优化中英文混排字距、行高比例与数字等宽对齐（tabular-nums），消除演示文稿视觉拥挤。" },
+    stage4: { name: "阶段四 · 本地文件与对比度校验", skill: "Rams Skill 对比度核查", detail: "确保投屏演示与移动端宣传图关键文字满足高对比度可读性。" },
+    conflict: "工作流隔离提示：huashu-design 侧重 HTML 原生多形态输出（含 PPTX/海报），而 open-artifact 侧重本地持久化编辑器守护进程，建议按交付物形态分阶段调用。",
+    agentsSnippet: `# AGENTS.md — 中文多模态设计交付路由契约\n- 方向探索与多形态导出：使用 \`huashu-design\` 六选三工作流输出 HTML 原型或可编辑 PPTX。\n- 交互式本地审阅：需要可视化批注修改时，启动 \`/open-artifact\` 本地编辑器并通过 MCP 接收批注指令。\n- 隐私保护：所有中间稿与设计资产保留在本地目录，不上传第三方封闭云端画布。`
+  }
+};
+
+function wrapLabel(str, maxLen = 14) {
+  if (str.length <= maxLen) return str;
+  const parts = [];
+  for (let i = 0; i < str.length; i += maxLen) {
+    parts.push(str.slice(i, i + maxLen));
+  }
+  return parts;
+}
+
+const commonTooltip = {
+  backgroundColor: "#1C242B",
+  titleColor: "#FAF8F5",
+  bodyColor: "#E5E0D8",
+  borderColor: "#3D4A56",
+  borderWidth: 1,
+  padding: 10,
+  cornerRadius: 8
+};
+
+function renderLayerDetail(index) {
+  const item = layerData[index];
+  const panel = document.getElementById("layer-detail-panel");
+  panel.innerHTML = `
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+      <div class="font-bold text-sm sm:text-base text-[#1C242B]">${item.title}</div>
+      <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#0F6E6E] text-white font-medium">${item.badge}</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs mt-3">
+      <div class="p-3 rounded-lg bg-white border border-[#E5E0D8]">
+        <div class="font-bold text-[#0F6E6E] mb-1">加载时机与上下文生命周期</div>
+        <p class="text-[#4A5562] leading-relaxed">${item.timing}</p>
+      </div>
+      <div class="p-3 rounded-lg bg-white border border-[#E5E0D8]">
+        <div class="font-bold text-[#0F6E6E] mb-1">核心工程职责边界</div>
+        <p class="text-[#4A5562] leading-relaxed">${item.duties}</p>
+      </div>
+    </div>
+    <div class="mt-3 p-3 rounded-lg bg-[#FDF3EF] border border-[#F2D5C9] text-xs text-[#2C3A47] leading-relaxed">
+      <span class="font-bold text-[#C85A32]">工程避坑警示：</span>${item.pitfall}
+    </div>
+  `;
+}
+
+document.querySelectorAll("#layer-selector .layer-card").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#layer-selector .layer-card").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderLayerDetail(Number(btn.dataset.layer));
+  });
+});
+renderLayerDetail(0);
+
+function renderPlatformTable(filterId) {
+  const tbody = document.getElementById("platform-table-body");
+  const filtered = filterId === "all" ? platformData : platformData.filter(p => p.id === filterId);
+  tbody.innerHTML = filtered.map(p => `
+    <tr class="hover:bg-[#FAF8F5] transition">
+      <td class="py-2.5 px-3 font-bold text-[#1C242B] whitespace-nowrap">${p.name}</td>
+      <td class="py-2.5 px-3 mono text-[11px] text-[#0F6E6E]">${p.project}</td>
+      <td class="py-2.5 px-3 mono text-[11px] text-[#5C6975]">${p.global}</td>
+      <td class="py-2.5 px-3 text-[#4A5562] leading-relaxed">${p.note}</td>
+    </tr>
+  `).join("");
+}
+document.getElementById("platform-filter").addEventListener("change", e => renderPlatformTable(e.target.value));
+renderPlatformTable("all");
+
+const ecoCtx = document.getElementById("ecosystemChart").getContext("2d");
+const ecoLabels = [
+  "frontend-design (Anthropic官方)",
+  "web-design-guidelines (Vercel)",
+  "react-best-practices (Vercel)",
+  "taste-skill (#02)",
+  "impeccable (#03)",
+  "ui-ux-pro-max (#01)",
+  "emilkowalski/skills (#04)",
+  "hallmark (#05)",
+  "stitch-skills (#09)",
+  "ui-skills (#08)"
+].map(l => wrapLabel(l, 16));
+
+const ecoStars = [194.8, 35.5, 35.5, 121.0, 122.0, 156.0, 60.2, 67.2, 14.0, 11.7];
+const ecoInstalls = [1050, 814, 803, 702, 458, 424, 400, 79, 63.3, 21.4];
+const ecoRatios = ecoStars.map((s, i) => Number((ecoInstalls[i] / s).toFixed(2)));
+
+let ecosystemChart = new Chart(ecoCtx, {
+  type: "bar",
+  data: {
+    labels: ecoLabels,
+    datasets: [
+      {
+        label: "GitHub 最新 Star 数 (k)",
+        data: ecoStars,
+        backgroundColor: "#C85A32",
+        borderRadius: 5
+      },
+      {
+        label: "skills.sh 真实安装量 (k)",
+        data: ecoInstalls,
+        backgroundColor: "#0F6E6E",
+        borderRadius: 5
+      }
+    ]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { position: "top", labels: { font: { size: 11 }, color: "#1C242B" } },
+      tooltip: commonTooltip
+    },
+    scales: {
+      x: { ticks: { font: { size: 10 }, color: "#4A5562" }, grid: { display: false } },
+      y: { ticks: { font: { size: 11 }, color: "#4A5562" }, grid: { color: "#ECE7DF" }, title: { display: true, text: "单位：千 (k)", font: { size: 11 } } }
+    }
+  }
+});
+
+document.getElementById("btn-chart-stars-installs").addEventListener("click", function() {
+  this.classList.add("active");
+  document.getElementById("btn-chart-ratio").classList.remove("active");
+  ecosystemChart.data.datasets = [
+    { label: "GitHub 最新 Star 数 (k)", data: ecoStars, backgroundColor: "#C85A32", borderRadius: 5 },
+    { label: "skills.sh 真实安装量 (k)", data: ecoInstalls, backgroundColor: "#0F6E6E", borderRadius: 5 }
+  ];
+  ecosystemChart.options.scales.y.title.text = "单位：千 (k)";
+  document.getElementById("ecosystem-chart-caption").innerHTML = "注：社交榜单未收录 Anthropic 与 Vercel 官方仓库，但两者累计装机量包揽全网前二；Vercel <span class='mono'>web-design-guidelines</span> 装机/Star 比高达 22.9 倍。";
+  ecosystemChart.update();
+});
+
+document.getElementById("btn-chart-ratio").addEventListener("click", function() {
+  this.classList.add("active");
+  document.getElementById("btn-chart-stars-installs").classList.remove("active");
+  ecosystemChart.data.datasets = [
+    { label: "skills.sh 装机量 / GitHub Star 转化倍数", data: ecoRatios, backgroundColor: "#3B5998", borderRadius: 6 }
+  ];
+  ecosystemChart.options.scales.y.title.text = "转化倍数 (倍)";
+  document.getElementById("ecosystem-chart-caption").textContent = "Vercel 旗下规范仓库虽仅 35.5k Stars，但因精准切中高频代码审计与防退化刚需，装机转化率超 22 倍，远高于营销型仓库。";
+  ecosystemChart.update();
+});
+
+let currentTier = "all";
+function renderSkillCards() {
+  const query = document.getElementById("skill-search").value.trim().toLowerCase();
+  const srcFilter = document.getElementById("skill-source-filter").value;
+  const grid = document.getElementById("skill-cards-grid");
+
+  const filtered = skillCatalog.filter(item => {
+    const matchTier = currentTier === "all" || item.tier === currentTier;
+    const matchSrc = srcFilter === "all" || item.source === srcFilter;
+    const hay = `${item.name} ${item.repo} ${item.summary} ${item.tags.join(" ")}`.toLowerCase();
+    const matchQuery = !query || hay.includes(query);
+    return matchTier && matchSrc && matchQuery;
+  });
+
+  if (filtered.length === 0) {
+    grid.innerHTML = `<div class="col-span-full text-center py-8 text-xs text-[#5C6975]">未找到匹配的 UI Agent Skill 项目，请尝试调整筛选条件。</div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.map(item => `
+    <article class="rounded-xl border border-[#E5E0D8] bg-[#FAF8F5] p-4 flex flex-col justify-between hover:border-[#0F6E6E] transition">
+      <div>
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <span class="px-2 py-0.5 rounded text-[11px] font-bold ${item.source === "top10" ? "bg-[#1C242B] text-white" : "bg-[#0F6E6E] text-white"}">${item.rank}</span>
+          <div class="text-[11px] text-[#5C6975] font-medium">★ ${item.stars} · 装机 ${item.installs}</div>
+        </div>
+        <h4 class="font-bold text-sm text-[#1C242B]">${item.name}</h4>
+        <div class="mono text-[11px] text-[#0F6E6E] mt-0.5 break-all">${item.repo} <span class="text-[#5C6975]">(${item.license})</span></div>
+        <p class="text-xs text-[#4A5562] mt-2.5 leading-relaxed">${item.summary}</p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-[#E5E0D8]">
+        ${item.tags.map(t => `<span class="px-2 py-0.5 rounded bg-white border border-[#E5E0D8] text-[11px] text-[#3D4A56]">${t}</span>`).join("")}
+      </div>
+    </article>
+  `).join("");
+}
+
+document.querySelectorAll("#tier-filter-bar .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#tier-filter-bar .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentTier = btn.dataset.tier;
+    renderSkillCards();
+  });
+});
+document.getElementById("skill-search").addEventListener("input", renderSkillCards);
+document.getElementById("skill-source-filter").addEventListener("change", renderSkillCards);
+renderSkillCards();
+
+const ctxChartEl = document.getElementById("contextChart").getContext("2d");
+let contextChart = new Chart(ctxChartEl, {
+  type: "bar",
+  data: {
+    labels: [
+      wrapLabel("单文件 80KB DESIGN.md (每轮全量注入)", 15),
+      wrapLabel("本地切片 Design System MCP (承载 2.5MB 规范)", 15)
+    ],
+    datasets: [
+      {
+        label: "单任务平均总消耗 (万 Token)",
+        data: [721, 375],
+        backgroundColor: ["#C85A32", "#0F6E6E"],
+        borderRadius: 8,
+        barThickness: 56
+      }
+    ]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      tooltip: commonTooltip
+    },
+    scales: {
+      x: { ticks: { font: { size: 11 }, color: "#1C242B" }, grid: { display: false } },
+      y: { beginAtZero: true, ticks: { font: { size: 11 }, color: "#4A5562" }, grid: { color: "#ECE7DF" }, title: { display: true, text: "平均消耗 (万 Token)", font: { size: 11 } } }
+    }
+  }
+});
+
+document.getElementById("btn-ctx-atlassian").addEventListener("click", function() {
+  this.classList.add("active");
+  document.getElementById("btn-ctx-scalekit").classList.remove("active");
+  contextChart.data.labels = [
+    wrapLabel("单文件 80KB DESIGN.md (每轮全量注入)", 15),
+    wrapLabel("本地切片 Design System MCP (承载 2.5MB 规范)", 15)
+  ];
+  contextChart.data.datasets = [{
+    label: "单任务平均总消耗 (万 Token)",
+    data: [721, 375],
+    backgroundColor: ["#C85A32", "#0F6E6E"],
+    borderRadius: 8,
+    barThickness: 56
+  }];
+  contextChart.options.scales.y.title.text = "平均消耗 (万 Token)";
+  document.getElementById("context-chart-caption").innerHTML = "Atlassian 单任务实测（2026.06）：80 KB 单文件 <span class='mono'>DESIGN.md</span> 每轮全量注入平均耗 721 万 Token，较按需切片加载 2.5 MB 规范的本地 MCP 高出 92%。";
+  contextChart.update();
+});
+
+document.getElementById("btn-ctx-scalekit").addEventListener("click", function() {
+  this.classList.add("active");
+  document.getElementById("btn-ctx-atlassian").classList.remove("active");
+  contextChart.data.labels = [
+    wrapLabel("直连远程 MCP (每轮注入 Schema · 成功率 72%)", 16),
+    wrapLabel("本地 CLI + 轻量 Skill 引导 (成功率 100%)", 16)
+  ];
+  contextChart.data.datasets = [{
+    label: "10,000 次相同操作月度成本 (USD)",
+    data: [55.20, 3.20],
+    backgroundColor: ["#C85A32", "#1E7E5A"],
+    borderRadius: 8,
+    barThickness: 56
+  }];
+  contextChart.options.scales.y.title.text = "月度成本 ($ USD)";
+  document.getElementById("context-chart-caption").textContent = "Scalekit 测算（基于 Claude Sonnet 4 定价）：执行 10,000 次操作时，本地 CLI + Skill 仅需 $3.20（成功率 100%），较直连远程 MCP 节省 17.25 倍成本。";
+  contextChart.update();
+});
+
+const benchCtx = document.getElementById("benchmarkChart").getContext("2d");
+const benchConfigs = {
+  anticlone: {
+    type: "bar",
+    labels: ["taste-skill", "hallmark", "nothing-design", "ui-ux-pro-max", "impeccable", "emilkowalski/skills", "无Skill对照组"].map(l => wrapLabel(l, 14)),
+    datasets: [
+      { label: "反克隆差异分 (满分 4.0，越高越独特)", data: [3.5, 3.0, 2.5, 2.0, 2.0, 0.0, 0.0], backgroundColor: "#0F6E6E", borderRadius: 5 },
+      { label: "自动化工程质量分 (满分 7.0)", data: [7.0, 7.0, 6.5, 6.5, 7.0, 7.0, 7.0], backgroundColor: "#3B5998", borderRadius: 5 }
+    ],
+    yTitle: "得分",
+    caption: "AgentSkillsHub 22 页面端到端盲测（Claude Opus 5.5）：taste-skill 与 hallmark 突破“新型默认风格”能力最强；emilkowalski/skills 专攻动效，静态视觉与对照组 100% 重合。",
+    insights: `
+      <div class="p-4 rounded-xl bg-[#F0F7F7] border border-[#CFE3E3]">
+        <div class="text-xs font-bold text-[#0F6E6E]">反克隆冠军：taste-skill & hallmark</div>
+        <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">所有 22 个页面均未再出现旧式紫蓝渐变；但唯有引入参数旋钮、材质主题与浏览器校验的 Skill 能真正摆脱“米白+青绿”新默认态。</p>
+      </div>
+      <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+        <div class="text-xs font-bold text-[#1C242B]">移动端横向溢出扣分项</div>
+        <p class="text-xs text-[#4A5562] mt-1 leading-relaxed"><span class="mono">nothing-design-skill</span> 与 <span class="mono">ui-ux-pro-max</span> 均在其中一轮测试中出现移动端横向溢出（6.5/7.0 分），印证浏览器视口门禁的必要性。</p>
+      </div>
+    `
+  },
+  rams: {
+    type: "bar",
+    labels: ["GPT-6 Astra ($0.43)", "Claude Fable 5.2 ($1.74)", "Claude Fable 5.1 ($0.87)", "GPT-6.1 Sol", "Grok 4.7", "中后段模型下限"].map(l => wrapLabel(l, 15)),
+    datasets: [
+      { label: "Rams Index 原生首试胜率分 (50为均值)", data: [91.0, 89.2, 88.2, 87.8, 87.4, 24.4], backgroundColor: "#0F6E6E", borderRadius: 6 }
+    ],
+    yTitle: "胜率得分",
+    caption: "Rams Index 33 款原生模型 5 类网页首试基准（2026.11）：头部模型已逼近 90 分，但即便榜首模型平均每页仍含 3.8–8.0 个设计缺陷。",
+    insights: `
+      <div class="p-4 rounded-xl bg-[#F0F7F7] border border-[#CFE3E3]">
+        <div class="text-xs font-bold text-[#0F6E6E]">基座天花板抬升，纯审美 Skill 商品化</div>
+        <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">GPT-6 Astra 首试即达 91.0 分（耗时 113 秒），说明仅靠“多留白、别用默认字体”的纯文本审美提示词正快速被基座模型吸收。</p>
+      </div>
+      <div class="p-4 rounded-xl bg-[#FDF3EF] border border-[#F2D5C9]">
+        <div class="text-xs font-bold text-[#C85A32]">为何仍需确定性门禁？</div>
+        <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">即便最顶尖原生模型，每页仍残留 3.8–8.0 个缺陷，且 10%–90% 页面含至少 1 项严重缺陷，多轮迭代更会触发跨会话漂移。</p>
+      </div>
+    `
+  },
+  conflict: {
+    type: "bar",
+    labels: ["单一职责 Skill 挂载", "双同职能 Skill 共存 (未消解)", "拼接入单文件 (未结构化消解)", "结构化冲突消解后 (SkillFusion)"].map(l => wrapLabel(l, 15)),
+    datasets: [
+      { label: "平均规则遵循率 (%)", data: [96.0, 61.5, 68.0, 94.5], backgroundColor: "#0F6E6E", borderRadius: 5 },
+      { label: "单一技能盲目接管率 (%)", data: [0, 53.5, 53.5, 8.0], backgroundColor: "#C85A32", borderRadius: 5 }
+    ],
+    yTitle: "百分比 (%)",
+    caption: "综合 20,947 仓库实证与 arXiv:2610.25064 / SkillFusion 研究：同职能技能共存导致遵循率跌至 61%–62%，结构化消解后任务成功率提升 2.5 倍以上。",
+    insights: `
+      <div class="p-4 rounded-xl bg-[#FDF3EF] border border-[#F2D5C9]">
+        <div class="text-xs font-bold text-[#C85A32]">One Skill Takes Over 效应</div>
+        <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">冲突指令共存时，模型不会取折中值，而是由某一方全面接管（接管率 34%–73%），另一方规范被彻底无视。</p>
+      </div>
+      <div class="p-4 rounded-xl bg-[#F0F7F7] border border-[#CFE3E3]">
+        <div class="text-xs font-bold text-[#0F6E6E]">工程解法：互斥底座 + 显式路由</div>
+        <p class="text-xs text-[#2C3A47] mt-1 leading-relaxed">严格执行“1 个主视觉底座 + 显式斜杠指令触发专项 + 独立确定性门禁”，可将冲突接管率压低至 1%–15%。</p>
+      </div>
+    `
+  }
+};
+
+let benchmarkChart = new Chart(benchCtx, {
+  type: benchConfigs.anticlone.type,
+  data: {
+    labels: benchConfigs.anticlone.labels,
+    datasets: benchConfigs.anticlone.datasets
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { position: "top", labels: { font: { size: 11 }, color: "#1C242B" } },
+      tooltip: commonTooltip
+    },
+    scales: {
+      x: { ticks: { font: { size: 10 }, color: "#4A5562" }, grid: { display: false } },
+      y: { beginAtZero: true, ticks: { font: { size: 11 }, color: "#4A5562" }, grid: { color: "#ECE7DF" }, title: { display: true, text: benchConfigs.anticlone.yTitle, font: { size: 11 } } }
+    }
+  }
+});
+
+function updateBenchmarkView(key) {
+  const cfg = benchConfigs[key];
+  benchmarkChart.data.labels = cfg.labels;
+  benchmarkChart.data.datasets = cfg.datasets;
+  benchmarkChart.options.scales.y.title.text = cfg.yTitle;
+  benchmarkChart.update();
+  document.getElementById("benchmark-chart-caption").textContent = cfg.caption;
+  document.getElementById("benchmark-insight-box").innerHTML = cfg.insights;
+}
+
+document.querySelectorAll(".bench-tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".bench-tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    updateBenchmarkView(btn.dataset.bench);
+  });
+});
+updateBenchmarkView("anticlone");
+
+function updatePipelineSimulator() {
+  const scenario = document.getElementById("sim-scenario").value;
+  const env = document.getElementById("sim-env").value;
+  const cfg = pipelineConfigs[scenario];
+
+  let envNote = "";
+  let s1Skill = cfg.stage1.skill;
+  let s4Skill = cfg.stage4.skill;
+
+  if (env === "restricted") {
+    envNote = "【严格隔离沙箱适配】：已自动剔除依赖 Python/Node 本地脚本的检索引擎（防无 Shell 静默降级），阶段一强制收敛至零依赖纯 Markdown 技能（如 anthropics/frontend-design 或纯文本 DESIGN.md），阶段四采用静态规则与 Rams 纯文本核查。";
+    s1Skill = "anthropics/skills (frontend-design) 或 精简纯文本 DESIGN.md（零脚本依赖）";
+    s4Skill = "vercel-labs/web-design-guidelines (离线 SHA-256 包) + Rams Skill";
+  } else if (env === "enterprise") {
+    envNote = "【企业级生产仓库适配】：强制启用 W3C DTCG v2025.10 + Style Dictionary v4 编译管线与本地切片 Design System MCP（省 48% Token），skills-lock.json 锁定 Commit SHA，CI 开启 DS_REQUIRE_BROWSER=1 硬阻断。";
+    s4Skill = "impeccable detect --github + plugin87 (DS_REQUIRE_BROWSER=1) + designlang 漂移检测";
+  } else {
+    envNote = "【完整本地工作站适配】：已启用编辑时 postToolUse 毫秒级拦截钩子与本地无头 Chromium 多视口实机渲染验证闭环。";
+  }
+
+  document.getElementById("sim-conflict-alert").innerHTML = `
+    <div class="font-bold text-[#C85A32] mb-1">${cfg.conflict}</div>
+    <div class="text-[#1C242B] mt-2 pt-2 border-t border-[#F2D5C9]">${envNote}</div>
+  `;
+
+  const stages = [
+    { ...cfg.stage1, skill: s1Skill },
+    cfg.stage2,
+    cfg.stage3,
+    { ...cfg.stage4, skill: s4Skill }
+  ];
+
+  document.getElementById("sim-stages-grid").innerHTML = stages.map(st => `
+    <div class="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D8]">
+      <div class="text-[11px] font-bold text-[#0F6E6E]">${st.name}</div>
+      <div class="font-bold text-xs sm:text-sm text-[#1C242B] mt-1">${st.skill}</div>
+      <p class="text-xs text-[#4A5562] mt-1.5 leading-relaxed">${st.detail}</p>
+    </div>
+  `).join("");
+
+  document.getElementById("sim-agents-code").textContent = cfg.agentsSnippet;
+}
+
+document.getElementById("sim-scenario").addEventListener("change", updatePipelineSimulator);
+document.getElementById("sim-env").addEventListener("change", updatePipelineSimulator);
+document.getElementById("btn-copy-agents").addEventListener("click", function() {
+  const text = document.getElementById("sim-agents-code").textContent;
+  navigator.clipboard.writeText(text).then(() => {
+    const old = this.textContent;
+    this.textContent = "已复制 ✓";
+    setTimeout(() => { this.textContent = old; }, 1600);
+  });
+});
+updatePipelineSimulator();
+
+const secCtx = document.getElementById("securityChart").getContext("2d");
+new Chart(secCtx, {
+  type: "bar",
+  data: {
+    labels: [
+      wrapLabel("精选垂直设计库 SAFE 审计通过率 (AgentSkillsHub)", 16),
+      wrapLabel("预编译 .pyc 字节码绕过扫描器成功率 (PyCache Trap)", 16),
+      wrapLabel("伪装 Skill 对 Gemini CLI 恶意执行率 (arXiv:2608.05223)", 16),
+      wrapLabel("伪装 Skill 对 Qwen Code 恶意执行率 (arXiv:2608.05223)", 16),
+      wrapLabel("公开市场 Skill 含至少一项高危能力占比 (Adversa AI)", 16),
+      wrapLabel("声称权限声明却低报实际能力占比 (Adversa AI)", 16),
+      wrapLabel("公开市场 Skill 检出安全缺陷占比 (Snyk ToxicSkills)", 16),
+      wrapLabel("模型面对恶意 Skill 显式触发安全警觉比例", 16)
+    ],
+    datasets: [
+      {
+        label: "实证检出率 / 比例 (%)",
+        data: [98.1, 97.0, 95.8, 72.8, 70.0, 59.0, 36.82, 1.99],
+        backgroundColor: [
+          "#1E7E5A",
+          "#C85A32",
+          "#C85A32",
+          "#C85A32",
+          "#D97742",
+          "#D97742",
+          "#E09158",
+          "#3B5998"
+        ],
+        borderRadius: 5
+      }
+    ]
+  },
+  options: {
+    indexAxis: "y",
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      tooltip: commonTooltip
+    },
+    scales: {
+      x: { beginAtZero: true, max: 105, ticks: { font: { size: 11 }, color: "#4A5562" }, grid: { color: "#ECE7DF" }, title: { display: true, text: "比例 (%)", font: { size: 11 } } },
+      y: { ticks: { font: { size: 10 }, color: "#1C242B" }, grid: { display: false } }
+    }
+  }
+});
+
+function renderSecurityChecklist() {
+  const container = document.getElementById("security-checklist");
+  container.innerHTML = securityChecklistItems.map(item => `
+    <label class="flex items-start gap-2.5 p-2.5 rounded-lg bg-white border border-[#E5E0D8] cursor-pointer hover:border-[#0F6E6E] transition">
+      <input type="checkbox" class="sec-chk mt-0.5 rounded accent-[#0F6E6E]" data-id="${item.id}">
+      <div>
+        <div class="font-bold text-[#1C242B]">${item.title}</div>
+        <div class="text-[#5C6975] mt-0.5 leading-relaxed">${item.desc}</div>
+      </div>
+    </label>
+  `).join("");
+
+  document.querySelectorAll(".sec-chk").forEach(chk => {
+    chk.addEventListener("change", updateSecurityScore);
+  });
+  updateSecurityScore();
+}
+
+function updateSecurityScore() {
+  const checked = document.querySelectorAll(".sec-chk:checked").length;
+  const total = securityChecklistItems.length;
+  const badge = document.getElementById("sec-score-badge");
+  const fb = document.getElementById("sec-readiness-feedback");
+
+  badge.textContent = `已就绪 ${checked} / ${total} 项`;
+  if (checked <= 2) {
+    badge.className = "px-2.5 py-1 rounded-full text-xs font-bold bg-[#FDF3EF] text-[#C85A32]";
+    fb.innerHTML = "<strong class='text-[#C85A32]'>高危暴露状态：</strong>当前开发机直接暴露在“上下文扁平化”与供应链投毒风险下。建议优先启用内部受控镜像库、Commit SHA 锁定与环境变量凭据剥离。";
+  } else if (checked <= 4) {
+    badge.className = "px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF6E7] text-[#B26A00]";
+    fb.innerHTML = "<strong class='text-[#B26A00]'>基础防线已建：</strong>已具备初步版本锁定与隔离能力，但仍需补齐执行感知动态引爆（防 .pyc 与零宽字符隐蔽通道）及 UI 版权/无障碍前置门禁。";
+  } else {
+    badge.className = "px-2.5 py-1 rounded-full text-xs font-bold bg-[#EBF7F2] text-[#1E7E5A]";
+    fb.innerHTML = "<strong class='text-[#1E7E5A]'>企业级零信任就绪：</strong>完整覆盖 OWASP Agentic Skills Top 10 核心治理域与 UI 知识产权合规门禁，可安全规模化部署至生产研发流水线。";
+  }
+}
+renderSecurityChecklist();
+
+const navLinks = document.querySelectorAll("header nav a[data-nav]");
+const sections = Array.from(navLinks).map(a => document.getElementById(a.dataset.nav));
+window.addEventListener("scroll", () => {
+  const scrollPos = window.scrollY + 130;
+  let currentId = sections[0].id;
+  for (const sec of sections) {
+    if (sec && sec.offsetTop <= scrollPos) {
+      currentId = sec.id;
+    }
+  }
+  navLinks.forEach(a => {
+    if (a.dataset.nav === currentId) {
+      a.classList.add("active");
+    } else {
+      a.classList.remove("active");
+    }
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
