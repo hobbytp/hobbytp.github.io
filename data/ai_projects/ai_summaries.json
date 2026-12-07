@@ -2963,6 +2963,88 @@
       "highlights": [
         "Patch Changes - 67e9334: The hosted HTTP server counts a team skill as loaded (load) when an agent reads its SKILL.md, which is how hosts load a listed skill. R"
       ]
+    },
+    "seedds/nxnative@gui-v1.0.202612070326": {
+      "tag": "gui-v1.0.202612070326",
+      "highlights": [
+        "**Version:** `1.0.202612070326` (build `202612070326`)",
+        "**File:** `NxNative-1.0.202612070326.dmg`",
+        "**SHA-256:** `ce78ab419688ee536f5dbb10e4408755eae85c4bac4b9a6c628724e000c230e3`"
+      ]
+    },
+    "dmtrkovalenko/fframes@v1.4.4": {
+      "tag": "v1.4.4",
+      "highlights": [
+        "This release also contains everything from 1.4.3, which was published to crates.io without a GitHub release. Logging - One logger with levels. fframes and libav"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.23": {
+      "tag": "v0.1.23",
+      "highlights": [
+        "Spreadsheets are read with calamine 0.39.0 (RUSTSEC-2026-0628, high). In",
+        "`--read-only` now reaches the processes Graphicle starts itself on the",
+        "In read-only mode, Muse Code's session map is no longer built: the",
+        "`setup`, `connect` and `disconnect` are refused in read-only mode before"
+      ]
+    },
+    "glanderness/beeftv@v2.8.5": {
+      "tag": "v2.8.5",
+      "highlights": [
+        "内置助手体验、端到端管线断点修复与账号凭据自愈（#806、#808、#815、#"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.178": {
+      "tag": "v0.9.178",
+      "highlights": [
+        "Vibe and Antigravity now use the same open-pstack install recipe from npm and a local checkout. Vibe expands VIBE_HOME=~/example and reads the model sheet from "
+      ]
+    },
+    "tt-a1i/archify@v3.3.5": {
+      "tag": "v3.3.5",
+      "highlights": [
+        "release: publish v3.3.4 stable update manifest",
+        "chore: sync dev with main and start v3.3.5-dev.1 cycle",
+        "feat(seo): add source-verified open-source agent-skill chooser to compare pages",
+        "feat(seo): add source-verified open-source agent-skill chooser to compare pages"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.30.0": {
+      "tag": "v3.30.0",
+      "highlights": [
+        "Added an experimental, opt-in Linux planning profile with isolated command execution, signed approvals, an independent witness, and audit export ([#402](",
+        "Restricted the Tessl apply command to users with repository write access and open feature branches in the same repository.",
+        "@m3asmi contributed the filesystem hardening, the experimental Linux profile, and its tests ([PR #402]("
+      ]
+    },
+    "garrytan/gbrain@v0.60.809.0": {
+      "tag": "v0.60.809.0",
+      "highlights": [
+        "OpenClaw's gbrain-context-engine plugin now owns compaction by default using context folding with unfold(id) instead of immediately delegating to OpenClaw's summary compaction."
+      ]
+    },
+    "openclaw/openclaw@v2026.12.4": {
+      "tag": "v2026.12.4",
+      "highlights": [
+        "**Linux reinstalls preserve Gateway settings.** Rerunning the installer keeps the installed port and leaves a deliberately stopped Gateway offline, including in unattended in"
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.2": {
+      "tag": "langchain-core==1.9.2",
+      "highlights": [
+        "Changes since langchain-core==1.9.1 release(core): 1.9.2 (42297) test(core): wait for every batch run to end in the abatch cancellation test (42298) fix(core): "
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.6": {
+      "tag": "@upstash/context7-mcp@4.9.6",
+      "highlights": [
+        "25091db: The instructions A/B test's treatment arm now starts with a first line that says when to call Context7 and when to skip it, which Codex shows for deferred tools."
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.2.1": {
+      "tag": "v7.2.1",
+      "highlights": [
+        "**Marketplace plugin offers from the module catalog.** When a module's catalog `source` uses `"
+      ]
     }
   }
 }
