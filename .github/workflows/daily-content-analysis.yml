@@ -16,6 +16,9 @@ on:
           - 'true'
           - 'false'
 
+permissions:
+  contents: write
+
 jobs:
   analyze:
     runs-on: ubuntu-latest
@@ -26,11 +29,12 @@ jobs:
       with:
         # 获取完整历史记录，用于分析趋势
         fetch-depth: 0
+        token: ${{ secrets.MY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5
       with:
-        python-version: '3.9'
+        python-version: '3.11'
 
     - name: Install dependencies
       run: |
@@ -45,13 +49,25 @@ jobs:
 
     - name: Run content analysis
       run: |
-        if [ "${{ github.event.inputs.ai_enhance }}" = "true" ] || [ "${{ github.event.schedule }}" ]; then
+        if [ "${{ github.event.inputs.ai_enhance }}" = "true" ] || [ -n "${{ github.event.schedule }}" ]; then
           echo "🤖 Running AI-enhanced content analysis..."
-          python tools/content-analysis/content_analyzer.py --input-dir ./content --json-data --ai-enhance
+          python tools/content-analysis/content_analyzer.py \
+            --input-dir ./content \
+            --json-data \
+            --report \
+            --json-output tools/content-analysis/content-analysis-data.json \
+            --output-file tools/content-analysis/content-analysis-report.md \
+            --ai-enhance
         else
           echo "📊 Running basic content analysis..."
-          python tools/content-analysis/content_analyzer.py --input-dir ./content --json-data
+          python tools/content-analysis/content_analyzer.py \
+            --input-dir ./content \
+            --json-data \
+            --report \
+            --json-output tools/content-analysis/content-analysis-data.json \
+            --output-file tools/content-analysis/content-analysis-report.md
         fi
+        cp tools/content-analysis/content-analysis-data.json static/content-analysis-data.json
 
     - name: Upload analysis results
       uses: actions/upload-artifact@v4
@@ -61,26 +77,26 @@ jobs:
           tools/content-analysis/content-analysis-data.json
           tools/content-analysis/content-analysis-report.md
 
-    - name: Commit analysis results
+    - name: Commit and push analysis results
       run: |
-        git config --local user.email "action@github.com"
-        git config --local user.name "GitHub Action"
-        git add tools/content-analysis/content-analysis-data.json
-        git add tools/content-analysis/content-analysis-report.md
-        git commit -m "📊 Daily content analysis update [$(date +'%Y-%m-%d')]" || echo "No changes to commit"
-
-    - name: Push changes
-      uses: ad-m/github-push-action@master
-      with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        branch: ${{ github.ref }}
+        git config --local user.email "github-actions[bot]@users.noreply.github.com"
+        git config --local user.name "github-actions[bot]"
+        git add tools/content-analysis/content-analysis-data.json \
+          tools/content-analysis/content-analysis-report.md \
+          static/content-analysis-data.json
+        if git diff --staged --quiet; then
+          echo "ℹ️ No changes to commit"
+        else
+          git commit -m "📊 Daily content analysis update [$(date +'%Y-%m-%d')]"
+          git push
+        fi
 
     - name: Create analysis summary
       run: |
         echo "## 📊 Content Analysis Summary" >> $GITHUB_STEP_SUMMARY
         echo "" >> $GITHUB_STEP_SUMMARY
         echo "- **Analysis Date**: $(date +'%Y-%m-%d %H:%M:%S UTC')" >> $GITHUB_STEP_SUMMARY
-        echo "- **AI Enhanced**: ${{ github.event.inputs.ai_enhance == 'true' && 'Yes' || 'No' }}" >> $GITHUB_STEP_SUMMARY
+        echo "- **AI Enhanced**: ${{ (github.event.inputs.ai_enhance == 'true' || github.event.schedule != '') && 'Yes' || 'No' }}" >> $GITHUB_STEP_SUMMARY
 
         if [ -f "tools/content-analysis/content-analysis-data.json" ]; then
           TOTAL_FILES=$(jq '.summary.total_files' tools/content-analysis/content-analysis-data.json)

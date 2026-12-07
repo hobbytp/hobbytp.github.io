@@ -1216,6 +1216,12 @@ def main():
     )
 
     parser.add_argument(
+        '--report',
+        action='store_true',
+        help='生成Markdown分析报告（可与 --json-data 联合使用）'
+    )
+
+    parser.add_argument(
         '--json-output',
         default='content-analysis-data.json',
         help='JSON数据输出文件 (默认: content-analysis-data.json)'
@@ -1292,7 +1298,7 @@ def main():
             # 根据参数生成相应格式
             if args.json_data:
                 analyzer.generate_json_data(args.json_output, args.ai_enhance)
-            else:
+            if args.report or not args.json_data:
                 analyzer.generate_report(args.output_file, args.ai_enhance)
 
     except Exception as e:
