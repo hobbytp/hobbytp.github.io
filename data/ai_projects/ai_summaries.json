@@ -3045,6 +3045,117 @@
       "highlights": [
         "**Marketplace plugin offers from the module catalog.** When a module's catalog `source` uses `"
       ]
+    },
+    "wrong-nebula/sculta@v0.4.6": {
+      "tag": "v0.4.6",
+      "highlights": [
+        "feat(core,mcp,docs): add CAD feature compiler with wall p01, agent setup runbook, and print/craftsmanship blueprint upgrades",
+        "feat(mcp,core,lang,wasm): MCP AX ergonomics, actionable boolean diagnostics, and AX eval harness",
+        "chore(lints,wasm,core): add workspace Clippy lints, harden WASM FFI, and fix all warnings",
+        "fix(docs): SKILL.md CLI example splits --render and --draw into Bash commands"
+      ]
+    },
+    "esengine/estella@v0.128.0": {
+      "tag": "v0.128.0",
+      "highlights": [
+        "Added - Breaking waves can throw spray. A Water Zone's new Spray field sheds a curtain of drops from each breaker's lip, throws water up where the lip comes dow"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.39": {
+      "tag": "engine-v0.1.39",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.39). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "googlechrome/modern-web-guidance@v1.0.4": {
+      "tag": "v1.0.4",
+      "highlights": [
+        "Updated the **[custom-select-picker-layouts]( guide to correct alignment on circular grid-picker options by applying bottom padding instead of right padding.",
+        "Updated the **[sanitize-untrust"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612080702": {
+      "tag": "gui-v1.0.202612080702",
+      "highlights": [
+        "**Version:** `1.0.202612080702` (build `202612080702`)",
+        "**File:** `NxNative-1.0.202612080702.dmg`",
+        "**SHA-256:** `a8ab97471d3b52c4f66c58c94003431080996fd50f0a1f32f18ba5977eef59a7`"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.16": {
+      "tag": "v2.100.16",
+      "highlights": [
+        "Carry O6 Claude 1P / Remote Control / display names / dotenv wave",
+        "Carry agy-acp stack (#9349-#9354, #9391, #9392) + quota & lifecycle hardening",
+        "Carry O5 GUI / models / test-perf wave",
+        "Claude Desktop 1P/SSH/Classifier, #9369 recovery, WS model-switch fix, and tray chart X-axis"
+      ]
+    },
+    "volcengine/openviking@v0.5.8": {
+      "tag": "v0.5.8",
+      "highlights": [
+        "中文 主要更新 - Gateway 上游管理：顺序、故障转移与成本估算：Studio 按 Gateway 实际选择顺序列出上游，可拖拽或用键盘调整顺序，并能用已保存的凭证发现模型 ID（[8680](https://github.com/volcengine/OpenViking/pull/8680)）。上游可选开启 "
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.179": {
+      "tag": "v0.9.179",
+      "highlights": [
+        "Freehand can use pstack's skills. Run open-pstack --only freehand to link them into Freehand's user skill directory and invoke /poteto-mode in a fresh session. "
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.72": {
+      "tag": "v6.19.72",
+      "highlights": [
+        "patch: Key provider settings by provider"
+      ]
+    },
+    "garrytan/gbrain@v0.60.816.0": {
+      "tag": "v0.60.816.0",
+      "highlights": [
+        "Stable release v0.60.816.0: every change since the previous stable release, v0.60.809.0, newest first. What changed since v0.60.809.0: 11 changes. Needs you (1)"
+      ]
+    },
+    "hkuds/nanobot@v0.5.0": {
+      "tag": "v0.5.0",
+      "highlights": [
+        "Meanwhile, in your workspace… Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open Chats: the"
+      ]
+    },
+    "anomalyco/opencode@v2.4.6": {
+      "tag": "v2.4.6",
+      "highlights": [
+        "Add `experimental.server.pair` managed policy action to turn off server pairing, paired sessions, non-loopback HTTP requests, and remote tunnel startup. ([#68919]("
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.7": {
+      "tag": "@upstash/context7-mcp@4.9.7",
+      "highlights": [
+        "Patch Changes - 605fce7: Make the directive first line and the \"when to call\" tool descriptions the default for every server, including stdio and self-hosted in"
+      ]
+    },
+    "langchain-ai/langgraph@cli==0.5.0": {
+      "tag": "cli==0.5.0",
+      "highlights": [
+        "release(cli): 0.5.0",
+        "chore(deps): bump the minor-and-patch group across 1 directory with 9 updates",
+        "chore(deps): bump filelock from 4.3.0 to 4.3.3 in /libs/cli",
+        "chore(deps): bump minimatch from 11.0.8 to 11.0.10 in /libs/cli/js-monorepo-example"
+      ]
+    },
+    "anthropics/claude-code@v2.1.339": {
+      "tag": "v2.1.339",
+      "highlights": [
+        "Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry",
+        "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
+        "Added Remote Control, `/background` and `/fork` to Code Mode",
+        "Added View live output to running commands in Remote Control sessions"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.72.1": {
+      "tag": "v0.72.1",
+      "highlights": [
+        "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1"
+      ]
     }
   }
 }
