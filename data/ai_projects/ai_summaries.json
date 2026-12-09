@@ -3156,6 +3156,139 @@
       "highlights": [
         "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1"
       ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.4.1": {
+      "tag": "v1.4.1",
+      "highlights": [
+        "What's New in v1.4.1 Hardening and Day-0 polish for the opt-in, tenant-isolated Cloud Run MCP Server (deploy/cloudrun-mcp/), verified end-to-end on a fresh Goog"
+      ]
+    },
+    "esengine/estella@v0.129.0": {
+      "tag": "v0.129.0",
+      "highlights": [
+        "Added - A packed atlas leaves out the empty border of each image. Frames of a character drawn on a canvas larger than the character used to be packed whole, so "
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.40": {
+      "tag": "engine-v0.1.40",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.40). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612090631": {
+      "tag": "gui-v1.0.202612090631",
+      "highlights": [
+        "**Version:** `1.0.202612090631` (build `202612090631`)",
+        "**File:** `NxNative-1.0.202612090631.dmg`",
+        "**SHA-256:** `b398ea402e55f2bdd9b3432cdac501e7daa9f25d2d92acaba843c4fbd36a5f8b`"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.24": {
+      "tag": "v0.1.24",
+      "highlights": [
+        "Private memory per key. The owner can give a key a `memory_namespace`"
+      ]
+    },
+    "glanderness/beeftv@v2.9.1": {
+      "tag": "v2.9.1",
+      "highlights": [
+        "- 本地免费自动拆镜、视频二创一键入口与全能参考比例修复（842、849、852）：新增基于本机原生 FFmpeg 的免费程序化自动拆镜能力（canvas.video.split_shots），支持自动场景切点检测与去抖合并闪白/碎段（也支持显式切点），并在画布视频节点「视频处理」菜单与右键菜单提供一键「自动拆镜」入口"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.17": {
+      "tag": "v2.100.17",
+      "highlights": [
+        "Recover zero-filled Codex journals and stale connect markers on Windows",
+        "Wait for Bun to reap a timed-out quota probe before asserting it is gone",
+        "Keep periodic route sync and the Claude intercept out of Link runtime fixtures",
+        "#9429 fix(link,codex): recover zero-filled Codex journals and stale connect markers on Windows  @lidge-jun"
+      ]
+    },
+    "debpalash/voicestudio@v0.6.0": {
+      "tag": "v0.6.0",
+      "highlights": [
+        "Updates, downloads, install scripts, bug reports and Docker images come from debpalash/VoiceStudio again",
+        "Stories can find the characters in ordinary prose and give each their own v"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.181": {
+      "tag": "v0.9.181",
+      "highlights": [
+        "Recall and the session pickup transcript fallback use OpenCode's native session history. They check the worktree before reading a transcript, and pickup still r"
+      ]
+    },
+    "garrytan/gbrain@v0.60.823.0": {
+      "tag": "v0.60.823.0",
+      "highlights": [
+        "Aligned `pending_import` remember refusal prose with authoritative replay eligibility, fixed `terminal"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.6": {
+      "tag": "v2026.12.6",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anomalyco/opencode@v2.5.0": {
+      "tag": "v2.5.0",
+      "highlights": [
+        "**Copilot Auto tiers**: Copilot Auto adds Efficiency, Balance and Intelligence variants, and models load for `COPILOT_GITHUB_TOKEN` connections. ([#63093]( [#69152](",
+        "**Home search across the server**: Desktop Home search finds sessions by title across the whole server, not only the recent ones. ([#68892]( [#69099](",
+        "Add Copilot Auto tier variants and stop advertising PDF input for Gemini on Copilot chat completions. ([#63093]( [#69148](",
+        "Pool remote MCP servers that use the 2026-07-28 protocol across directories with the same config. Set `pool: false` on a server to keep one connection per directory. ([#68977]("
+      ]
+    },
+    "openai/codex@rust-v0.175.0": {
+      "tag": "rust-v0.175.0",
+      "highlights": [
+        "Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON.",
+        "`/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. (#65094, #65211)",
+        "Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals.",
+        "Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. (#65112, #65176)"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.8": {
+      "tag": "@upstash/context7-mcp@4.9.8",
+      "highlights": [
+        "f190b6a: Set `antigravity/alwaysLoad` on the tools that already set `anthropic/alwaysLoad`, so Antigravity loads them up front instead of showing the model only their names."
+      ]
+    },
+    "github/spec-kit@v1.4.9": {
+      "tag": "v1.4.9",
+      "highlights": [
+        "chore: bump version to 1.4.9",
+        "docs: list the saved workflow definition",
+        "fix(workflows): keep and/or boolean, point default values at the default filter",
+        "Add 简体中文 preset to community catalog"
+      ]
+    },
+    "langchain-ai/langgraph@1.3.0": {
+      "tag": "1.3.0",
+      "highlights": [
+        "release(langgraph): 1.3.0",
+        "perf(langgraph): optimize StreamMessagesHandler output, subgraph, and v2 streaming paths",
+        "perf(langgraph): scan only new input messages in stream_mode=messages",
+        "chore(deps-dev): bump syrupy from 6.1.1 to 7.0.3 in /libs/langgraph in the major group"
+      ]
+    },
+    "anthropics/claude-code@v2.1.340": {
+      "tag": "v2.1.340",
+      "highlights": [
+        "Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization",
+        "Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
+        "Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript",
+        "Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.73.0": {
+      "tag": "v0.73.0",
+      "highlights": [
+        "Changelog for v0.71.0",
+        "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5",
+        "fix(core): quote IDE CLI command path on Windows for cmd.exe",
+        "fix(core): normalize hook command names with leading environment variable assignments"
+      ]
     }
   }
 }
