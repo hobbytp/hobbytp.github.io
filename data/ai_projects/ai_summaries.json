@@ -3289,6 +3289,182 @@
         "fix(core): quote IDE CLI command path on Windows for cmd.exe",
         "fix(core): normalize hook command names with leading environment variable assignments"
       ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.4.2": {
+      "tag": "v1.4.2",
+      "highlights": [
+        "**Two-Way Interactive MCP Apps Bridge & Host Light/Dark Theming (`scripts/vault_graph.py`, `deploy/cloudrun-mcp/mcp_server.py`)**:",
+        "**Hardened Write/Capture Workflow, Chat-Safe Link Rendering & Prompt-Injection Fencing (`deploy/cloudrun-mcp/storage_backend.py`, `deploy/cloudrun-mcp/mcp_server.py`)**:",
+        "Wraps untrusted `raw/` excerpts and bodies returned by `kc_read_note` and `kc_query_vault` inside `<untrusted-source path=\"raw/...\">` boundaries (`untrusted_source: true`).",
+        "Adds create-only `kc_capture_raw` (`if_generation_match=0`, ` `source_uri`, `source_system`, SHA-256) for cross-connector chat capture into `raw/`."
+      ]
+    },
+    "a2ui-project/a2ui@python/a2ui-agent-experimental/v0.1.0": {
+      "tag": "python/a2ui-agent-experimental/v0.1.0",
+      "highlights": [
+        "- Add five decision-model synthesis tracks under a2ui.experimental.decision (cascade, binder, rpc, gated, and prose), plus root exports ActionSpec, ExpressSurfa"
+      ]
+    },
+    "esengine/estella@v0.130.0": {
+      "tag": "v0.130.0",
+      "highlights": [
+        "Added - Auto Exposure can give a bright sky less weight. Use Sky Meter Weight to meter for backlit terrain or subjects while keeping them and the sky in the sam"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.41": {
+      "tag": "engine-v0.1.41",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.41). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "hkuds/deeptutor@v1.7.6": {
+      "tag": "v1.7.6",
+      "highlights": [
+        "DeepTutor v1.7.6 Release Notes Release Date: 2026.12.10 Since [v1.7.5](past_releases/ver1-7-5.md), chat can show figures from your knowledge base, Mastery Path "
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612101017": {
+      "tag": "gui-v1.0.202612101017",
+      "highlights": [
+        "**Version:** `1.0.202612101017` (build `202612101017`)",
+        "**File:** `NxNative-1.0.202612101017.dmg`",
+        "**SHA-256:** `a43e36d3489d4e7344e2983bccde2971913d5d55897d43f9fd48c8d6f1a4ed46`"
+      ]
+    },
+    "glanderness/beeftv@v2.9.3": {
+      "tag": "v2.9.3",
+      "highlights": [
+        "可调「同时生成任务数」与高并发平滑排队（#868）：「设置 → 通用设置」新增「同时生成任务数」滑块与数字输入框，修改后即时生效；当官方算力或上游渠道返回并发限流（429）时自动平滑排队退避重试，减少批量生图、批量生视频中断报错。",
+        "高并发批量生成本地流畅度优化（#867）：将本地 SQLite 只读查询与健康检查切至独立 WAL 只读连接池、合并画布多任务状态轮询并优化助手多步任务批量续跑，显著缓解同时运行数十个生成任务时的界面卡顿与锁争用。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.19": {
+      "tag": "v2.100.19",
+      "highlights": [
+        "Update macOS Desktop-owned Children from the Home",
+        "Hold a Grok run across a client tool round trip (off by default)",
+        "Run the Windows scheduler service on the OpenCodex Desktop runtime",
+        "Seal a dispatched turn once and refuse every second send"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.185": {
+      "tag": "v0.9.185",
+      "highlights": [
+        "On Codex, the Wake-up verdicts in [codex-tools.md](plugins/pstack/skills/poteto-mode/references/codex-tools.md) now count an active goal (create_goal) in an int"
+      ]
+    },
+    "earendil-works/pi@v1.9.0": {
+      "tag": "v1.9.0",
+      "highlights": [
+        "`pi.getAllTools()` reports each tool's `outputSchema`"
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.14": {
+      "tag": "desktop-v0.1.14",
+      "highlights": [
+        "Dictation and Talk to QM come to the desktop app, behind the web_voice flag (4503). You can approve shell commands that run outside the sandbox in the desktop t"
+      ]
+    },
+    "deusdata/codebase-memory-mcp@v0.13.0": {
+      "tag": "v0.13.0",
+      "highlights": [
+        "**Precision 84.4% → 87.7%**, and wrong call edges fell from about 233,000 to 174,000 (−25%).",
+        "**Recall 66.5% → 68.4%**, and correct call pairs found rose from about 1.38 million to 1.43 million.",
+        "C# (72.9% → 67.2%) and Rust (73.2% → 72.6%) traded some recall for precision: the resolver now refuses name-only guesses that used to be wrong more often than right.",
+        "**A more trustworthy graph.**"
+      ]
+    },
+    "codewhale-hq/codewhale@v0.10.5": {
+      "tag": "v0.10.5",
+      "highlights": [
+        "What's in v0.10.5 Codewhale v0.10.5 introduces the unified Agent Board (/dashboard), saved Plan Mode artifacts (/view-plan), .codewhale/worktrees.toml and /work"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.31.0": {
+      "tag": "v3.31.0",
+      "highlights": [
+        "@agerescue reported the transcript lookup issue and contributed the fix and regression tests in #406.",
+        "@mouhmmad measured the OpenCode cache misses in real sessions, tested a fixed-reminder approach locally and described the plan-switching workflow in #392, #393 and #395."
+      ]
+    },
+    "garrytan/gbrain@v0.60.830.0": {
+      "tag": "v0.60.830.0",
+      "highlights": [
+        "Stable release v0.60.830.0: every change since the previous stable release, v0.60.826.0, newest first. What changed since v0.60.826.0: 1 change. Behavior change"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.7": {
+      "tag": "v2026.12.7",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anomalyco/opencode@v2.5.1": {
+      "tag": "v2.5.1",
+      "highlights": [
+        "**Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ([#69411](",
+        "**Model picker follows other clients**: The composer's model and agent pickers update when another client changes the session's model or agent. ([#69482](",
+        "Report Claude Agent plan limits as quota errors with their reset time instead of retrying them. ([#69369](",
+        "Keep MCP Apps `ui://` resources out of the model's resource list. ([#69443]("
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.3": {
+      "tag": "langchain-core==1.9.3",
+      "highlights": [
+        "Changes since langchain-core==1.9.2 release(core): 1.9.3 (42369) docs(core): mark finish-signal APIs as added in langchain-core 1.9.3 (42364) feat(core): raise "
+      ]
+    },
+    "comfy-org/comfyui@v0.48.0": {
+      "tag": "v0.48.0",
+      "highlights": [
+        "Ideogram 4.6",
+        "Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node.",
+        "Fast PAN2",
+        "[38 layers yue 2 finetune]("
+      ]
+    },
+    "upstash/context7@ctx7@0.13.3": {
+      "tag": "ctx7@0.13.3",
+      "highlights": [
+        "Patch Changes - fb60a54: Send CLI requests through the proxy in HTTPS_PROXY or HTTP_PROXY, and honor NO_PROXY. Login, setup and documentation commands now work "
+      ]
+    },
+    "chromedevtools/chrome-devtools-mcp@chrome-devtools-mcp-v1.16.0": {
+      "tag": "chrome-devtools-mcp-v1.16.0",
+      "highlights": [
+        "enable DevTools comments tools by default ([cf888b9](",
+        "support element-scoped accessibility snapshots  ([cc6d8eb](",
+        "**cli:** add --rpc-timeout; tool --timeout no longer extends the CLI wait  ([5ccf28e](",
+        "**extensions:** clear the deadline timer and report timeouts honestly  ([d7ab5ab]("
+      ]
+    },
+    "github/spec-kit@v1.5.0": {
+      "tag": "v1.5.0",
+      "highlights": [
+        "chore: bump version to 1.5.0",
+        "Clarify PowerShell support in installation guides",
+        "feat: deprecate Windows PowerShell 5.1 support",
+        "docs: clarify workflow resume coordination"
+      ]
+    },
+    "langchain-ai/langgraph@1.3.1": {
+      "tag": "1.3.1",
+      "highlights": [
+        "release(langgraph): 1.3.1",
+        "perf(langgraph): avoid copying already-stamped message writes",
+        "perf(langgraph): maintain message ID index across supersteps",
+        "test(langgraph): pin message id behavior on langchain-core 1.9"
+      ]
+    },
+    "anthropics/claude-code@v2.1.341": {
+      "tag": "v2.1.341",
+      "highlights": [
+        "Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+        "Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode",
+        "Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code",
+        "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost"
+      ]
     }
   }
 }
