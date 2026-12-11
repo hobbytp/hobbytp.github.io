@@ -3465,6 +3465,121 @@
         "Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code",
         "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost"
       ]
+    },
+    "esengine/estella@v0.131.0": {
+      "tag": "v0.131.0",
+      "highlights": [
+        "**Changing planet terrain quality keeps page work that is still useful.** Pages already being sampled or encoded can finish into the new atlas when its current view needs them.",
+        "**Planet graphics uploads from terrain workers now"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.43": {
+      "tag": "engine-v0.1.43",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.43). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "openai/codex-security@action-v0.13.0": {
+      "tag": "action-v0.13.0",
+      "highlights": [
+        "GitHub Action for [Codex Security 0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0). Installs @openai/codex-security@0.13.0. yaml uses:"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612111044": {
+      "tag": "gui-v1.0.202612111044",
+      "highlights": [
+        "**Version:** `1.0.202612111044` (build `202612111044`)",
+        "**File:** `NxNative-1.0.202612111044.dmg`",
+        "**SHA-256:** `e714bbd5275fc7b92c1ff088725ee12a7f7d4a74e7a8cecf077788c73b331447`"
+      ]
+    },
+    "glanderness/beeftv@v2.9.4": {
+      "tag": "v2.9.4",
+      "highlights": [
+        "画布云同步能力上线内测（#872）：支持按单个画布开启云同步，自动去重直传/拉取原始图片、视频、音频等素材并校验完整性；多端同时修改同一节点时自动三路合并，保留最新主版本并将本地差异节点收进默认折叠的原生画框（标题标注修改设备名），不打乱主画布也不丢失任何修改；同步提供云端改动历史查看与一键回滚至历史版本。",
+        "渐进开放与本地零打扰：画布云同步入口按服务端开放状态自动展示，当前阶段先向内测账号逐步开放；未开放或未登录账号不展示入口、不产生额外后台请求，本地离线创作体验保持不变。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.21": {
+      "tag": "v2.100.21",
+      "highlights": [
+        "Expose live replay refusal retry setting",
+        "Prefer included usage before spending pool credits",
+        "Configure Advisor fallback and compaction recovery models",
+        "Per-window main-account lock banner, unlock and thresholds"
+      ]
+    },
+    "earendil-works/pi@v1.9.1": {
+      "tag": "v1.9.1",
+      "highlights": [
+        "Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](",
+        "Radius now defaults to `deepseek-v4.1-flash`; the `balanced` virtual model was retired.",
+        "Fixed `pi update` on Bun global installs resetting a launcher edited to run pi on Bun (`#!/usr/bin/env bun`) back to Node; the update now keeps the Bun shebang"
+      ]
+    },
+    "garrytan/gbrain@v0.60.833.0": {
+      "tag": "v0.60.833.0",
+      "highlights": [
+        "Stable release v0.60.833.0: every change since the previous stable release, v0.60.831.0, newest first. What changed since v0.60.831.0: 2 changes. Behavior chang"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.8": {
+      "tag": "v2026.12.8",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.4": {
+      "tag": "langchain-core==1.9.4",
+      "highlights": [
+        "Changes since langchain-core==1.9.3 release(core): 1.9.4 (42386) chore(core): bump LangSmith and LangGraph SDK minimums (42383)"
+      ]
+    },
+    "openai/codex@rust-v0.177.1": {
+      "tag": "rust-v0.177.1",
+      "highlights": [
+        "Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1"
+      ]
+    },
+    "wonderwhy-er/desktopcommandermcp@v0.3.6": {
+      "tag": "v0.3.6",
+      "highlights": [
+        "feat(onboarding): welcome login A/B test",
+        "docs(plugin): call the Cursor plugin a Grok Build plugin",
+        "Run a blocked command once after the user's review",
+        "Track command validation outcomes and blocked-command diagnostics"
+      ]
+    },
+    "microsoft/playwright-mcp@v0.0.87": {
+      "tag": "v0.0.87",
+      "highlights": [
+        "**🔗 Choose whether to share the browser** — MCP browsers are no longer automatically exposed to the Playwright dashboard or other Playwr"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.9": {
+      "tag": "@upstash/context7-mcp@4.9.9",
+      "highlights": [
+        "ab2af75: Send the client's conversation ID (from a tool call's `_meta`) to the Context7 API, so calls from one agent conversation can be grouped in usage analytics."
+      ]
+    },
+    "langchain-ai/langgraph@cli==0.5.1": {
+      "tag": "cli==0.5.1",
+      "highlights": [
+        "release(cli): 0.5.1",
+        "fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra",
+        "fix(cli): honor --agent-server-type for --image-uri and --push-to on data planes",
+        "chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-example with 3 updates"
+      ]
+    },
+    "anthropics/claude-code@v2.1.345": {
+      "tag": "v2.1.345",
+      "highlights": [
+        "Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again",
+        "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
+        "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`",
+        "Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5"
+      ]
     }
   }
 }
