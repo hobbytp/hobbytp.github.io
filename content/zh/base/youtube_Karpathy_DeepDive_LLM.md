@@ -1,8 +1,4 @@
 ---
-wordCount: 4578
-readingTime: 12
-
----
 title: "Karpathy DeepDive LLM"
 date: 2024-01-01T00:00:00+08:00
 draft: false
@@ -11,11 +7,11 @@ categories: ["资源收集"]
 author: "Peng Tan"
 description: "Karpathy DeepDive LLM视频课程"
 wordCount: 4566
-readingTime: 19
+readingTime: 12
 
-ai_cover: "static/images/generated-covers/cc489bbf0224ec838923162c0aecd6f2.webp"
+ai_cover: "/images/generated-covers/cc489bbf0224ec838923162c0aecd6f2.webp"
 cover:
-  image: "static/images/generated-covers/cc489bbf0224ec838923162c0aecd6f2.webp"
+  image: "/images/generated-covers/cc489bbf0224ec838923162c0aecd6f2.webp"
   alt: "Karpathy DeepDive LLM"
   ai_generated: true
 ---

@@ -1,0 +1,5 @@
+{{- $title := .Title -}}
+{{- if and (not $title) .File -}}
+  {{- $title = humanize .File.ContentBaseName -}}
+{{- end -}}
+{{- return $title -}}

@@ -22,6 +22,11 @@ from PIL import Image
 from PIL import ImageOps
 from io import BytesIO
 
+if __package__:
+    from .update_word_count import extract_frontmatter, parse_frontmatter
+else:
+    from update_word_count import extract_frontmatter, parse_frontmatter
+
 # 加载.env文件中的环境变量
 try:
     from dotenv import load_dotenv
@@ -1439,15 +1444,9 @@ CORE RULES:
             with open(article_path, 'r', encoding='utf-8') as f:
                 content = f.read()
 
-            if not content.startswith('---'):
+            front_matter, article_content = extract_frontmatter(content)
+            if front_matter is None or parse_frontmatter(front_matter) is None:
                 return False
-
-            parts = content.split('---', 2)
-            if len(parts) < 3:
-                return False
-
-            front_matter = parts[1]
-            article_content = parts[2]
 
             # 解析title和description获取hash
             title = description = ''
@@ -1560,37 +1559,17 @@ class HugoArticleUpdater:
             with open(article_path, 'r', encoding='utf-8') as f:
                 content = f.read()
 
-            if not content.startswith('---'):
+            front_matter, article_content = extract_frontmatter(content)
+            if front_matter is None:
                 logger.warning(f"No front matter found in {article_path}")
                 return False
 
-            # Split content by the front matter delimiters
-            parts = content.split('---', 2)
-            if len(parts) < 3:
+            metadata = parse_frontmatter(front_matter)
+            if metadata is None:
                 logger.warning(f"Invalid front matter format in {article_path}")
                 return False
-
-            # parts[0] is empty (before first ---)
-            # parts[1] is the front matter content
-            # parts[2] is the article content
-            front_matter = parts[1]
-            article_content = parts[2]
-
-            # 解析必要信息
-            title = ""
-            description = ""
-            category = ""
-
-            for line in front_matter.split('\n'):
-                stripped = line.strip()
-                if stripped.startswith('title:'):
-                    title = stripped.split(':', 1)[1].strip().strip('"\'')
-                elif stripped.startswith('description:'):
-                    description = stripped.split(':', 1)[1].strip().strip('"\'')
-                elif stripped.startswith('categories:'):
-                    # 简单处理，取第一个分类
-                    if '[' in stripped:
-                        category = stripped.split('[', 1)[1].split(']', 1)[0].split(',')[0].strip().strip('"\'')
+            title = metadata.get('title')
+            description = metadata.get('description')
 
             # AI 生成模式保持原有严格要求（需要 title + description）
             if ai_generated:
@@ -1603,7 +1582,7 @@ class HugoArticleUpdater:
                     title = article_path.stem
 
             # 转换Windows路径为Web路径
-            web_image_path = image_path.replace('\\', '/')
+            web_image_path = re.sub(r'^/?static/', '/', image_path.replace('\\', '/'))
 
             # 移除旧的封面配置（如果存在）
             lines = front_matter.split('\n')
@@ -1638,7 +1617,7 @@ class HugoArticleUpdater:
                 cover_image_block_lines.append(f'ai_cover: "{web_image_path}"')
             cover_image_block_lines.append("cover:")
             cover_image_block_lines.append(f'  image: "{web_image_path}"')
-            cover_image_block_lines.append(f'  alt: "{title}"')
+            cover_image_block_lines.append(f'  alt: {json.dumps(str(title), ensure_ascii=False)}')
             if ai_generated:
                 # 保持原有行为：在 cover 下标记 AI 生成
                 cover_image_block_lines.append("  ai_generated: true")

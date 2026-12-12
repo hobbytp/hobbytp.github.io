@@ -145,17 +145,15 @@
 <script>
   function getMermaidTheme(explicitTheme) {
     if (explicitTheme) return explicitTheme;
-    const isDark = document.documentElement.dataset.theme === 'dark' ||
+    const theme = document.documentElement.dataset.theme;
+    const isDark = theme === 'dark' ||
                    document.body.classList.contains('dark') ||
-                   (!localStorage.getItem("pref-theme") && window.matchMedia('(prefers-color-scheme: dark)').matches);
+                   (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
     return isDark ? 'dark' : 'neutral';
   }
 
   function initOrUpdateMermaid(explicitTheme) {
-    if (typeof mermaid === 'undefined') {
-      setTimeout(function() { initOrUpdateMermaid(explicitTheme); }, 100);
-      return;
-    }
+    if (typeof mermaid === 'undefined') return;
 
     const theme = getMermaidTheme(explicitTheme);
     const isDark = (theme === 'dark');

@@ -1,0 +1,55 @@
+<article class="article-card" onclick="window.location.href='{{ .RelPermalink }}'">
+  {{- /* Article image */ -}}
+  <div class="article-card-image">
+    {{- partial "cover-image.html" . -}}
+  </div>
+
+  <div class="article-card-content">
+    {{- /* Category */ -}}
+    {{- with .Params.categories }}
+    {{- $category := index . 0 }}
+    <a href="{{ "/categories/" | absLangURL }}{{ $category | urlize }}" class="article-card-category" onclick="event.stopPropagation()">
+      {{ i18n $category | default $category }}
+    </a>
+    {{- end }}
+
+    {{- /* Title */ -}}
+    <h2 class="article-card-title">
+      <a href="{{ .RelPermalink }}">{{ partial "page-title.html" . }}</a>
+    </h2>
+
+    {{- /* Description/Summary */ -}}
+    <div class="article-card-description">
+      {{ or .Description (partial "page-summary.html" . | plainify | truncate 150) (.Plain | truncate 150) }}
+    </div>
+
+    {{- /* Meta information */ -}}
+    <div class="article-card-meta">
+      {{- if not .Date.IsZero }}
+      <span class="article-card-meta-item article-card-date">{{ .Date.Format "2006.01.02" }}</span>
+      {{- end }}
+      {{- if (or .Params.readingTime .ReadingTime .Params.wordCount .WordCount) }}
+      <span class="article-card-meta-item article-card-stats">
+        {{- if (or .Params.readingTime .ReadingTime) -}}
+          {{ or .Params.readingTime .ReadingTime }} MIN
+        {{- end -}}
+        {{- if and (or .Params.readingTime .ReadingTime) (or .Params.wordCount .WordCount) }} · {{ end -}}
+        {{- if (or .Params.wordCount .WordCount) -}}
+          {{ or .Params.wordCount .WordCount }} {{ if eq site.Language.Lang "en" }}words{{ else }}字{{ end }}
+        {{- end -}}
+      </span>
+      {{- end }}
+    </div>
+
+    {{- /* Tags */ -}}
+    {{- with .Params.tags }}
+    <div class="article-card-tags">
+      {{- range first 3 . }}
+      <a href="{{ "/tags/" | absLangURL }}{{ . | urlize }}" class="article-card-tag" onclick="event.stopPropagation()">
+        #{{ . }}
+      </a>
+      {{- end }}
+    </div>
+    {{- end }}
+  </div>
+</article>

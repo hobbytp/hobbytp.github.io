@@ -122,4 +122,4 @@ uvx --from [package-name] [command]
 
 *   [GitHub Repository](https://github.com/...)
 *   [Official Documentation](https://...)
-*   [Other Related Posts](...)
+*   [Other Related Posts](/zh/tags/mcp/)

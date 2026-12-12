@@ -36,6 +36,9 @@
             </li>
             {{- end }}
             {{- end }}
+            {{- if not site.Params.disableLangToggle }}
+            {{- partial "language-links.html" . }}
+            {{- end }}
         </ul>
     </div>
 

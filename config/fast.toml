@@ -1,0 +1,13 @@
+# 仅用于 dev-fast 和 dev-turbo。普通开发预览使用 Hugo 默认的完整静态目录。
+[[module.mounts]]
+source = "static"
+target = "static"
+includeFiles = [
+  "images/profile.jpg",
+  "images/about-author.jpg",
+  "images/generated-covers/**",
+  "images/optimized/png/**",
+  "images/optimized/generated-covers/**",
+  "css/**",
+  "flashcards/**",
+]

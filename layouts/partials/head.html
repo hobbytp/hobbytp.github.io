@@ -35,7 +35,8 @@
 {{- end }}
 
 {{- /* Title */}}
-<title>{{ if .IsHome }}{{ else }}{{ if .Title }}{{ .Title }} | {{ end }}{{ end }}{{ site.Title }}</title>
+{{- $title := partial "page-title.html" . -}}
+<title>{{ if and (not .IsHome) $title }}{{ $title }} | {{ end }}{{ site.Title }}</title>
 
 {{- /* Meta */}}
 {{- if .IsHome }}
@@ -45,25 +46,27 @@
     {{- range $i, $e := .Params.keywords }}{{ if $i }}, {{ end }}{{ $e }}{{ end }} {{- else }}
     {{- range $i, $e := .Params.tags }}{{ if $i }}, {{ end }}{{ $e }}{{ end }} {{- end -}}">
 {{- end }}
+{{- $description := or .Description (partial "page-summary.html" .) -}}
 <meta name="description" content="{{- with .Description }}{{ . }}{{- else }}{{- if or .IsPage .IsSection}}
-    {{- .Summary | default (printf "%s - %s" .Title  site.Title) }}{{- else }}
+    {{- $description | default (printf "%s - %s" $title site.Title) }}{{- else }}
     {{- with site.Params.description }}{{ . }}{{- end }}{{- end }}{{- end -}}">
 <meta name="author" content="{{ (partial "author.html" . ) }}">
 <link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else -}} {{ .Permalink }} {{- end }}">
 
 {{- /* Open Graph / Facebook */}}
+{{- $cover := or (partial "page-cover.html" .) site.Params.favicon site.Params.logo }}
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:title" content="{{ .Title }}">
-<meta property="og:description" content="{{ .Description | default .Summary }}">
-<meta property="og:image" content="{{ .Params.cover.image | default site.Params.favicon | default site.Params.logo }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+{{- with $cover }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
 
 {{- /* Twitter */}}
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:url" content="{{ .Permalink }}">
-<meta property="twitter:title" content="{{ .Title }}">
-<meta property="twitter:description" content="{{ .Description | default .Summary }}">
-<meta property="twitter:image" content="{{ .Params.cover.image | default site.Params.favicon | default site.Params.logo }}">
+<meta property="twitter:title" content="{{ $title }}">
+<meta property="twitter:description" content="{{ $description }}">
+{{- with $cover }}<meta property="twitter:image" content="{{ . | absURL }}">{{ end }}
 
 {{- /* Favicon */}}
 {{- with site.Params.favicon }}

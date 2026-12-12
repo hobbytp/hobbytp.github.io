@@ -34,9 +34,9 @@ def extract_frontmatter(content: str) -> Tuple[Optional[str], str]:
     if not content.startswith('---'):
         return None, content
     
-    # 查找第二个 ---
-    parts = content.split('---', 2)
-    if len(parts) < 3:
+    # 标题或多行字段中的 --- 不是分隔符。
+    parts = re.split(r'(?m)^---[ \t]*(?=\r?$)', content, maxsplit=2)
+    if len(parts) < 3 or parts[0]:
         return None, content
     
     frontmatter = parts[1].strip()
@@ -44,14 +44,17 @@ def extract_frontmatter(content: str) -> Tuple[Optional[str], str]:
     
     return frontmatter, body
 
-def parse_frontmatter(frontmatter: str) -> dict:
+def parse_frontmatter(frontmatter: str) -> Optional[dict]:
     """解析YAML front matter"""
     import yaml
     try:
-        return yaml.safe_load(frontmatter) or {}
-    except Exception as e:
+        data = yaml.safe_load(frontmatter)
+    except yaml.YAMLError as e:
         print(f"警告: 解析front matter失败: {e}")
+        return None
+    if data is None:
         return {}
+    return data if isinstance(data, dict) else None
 
 def update_frontmatter(frontmatter_str: str, word_count: int, reading_time: int) -> str:
     """更新front matter字符串，只添加或更新wordCount和readingTime字段，保留其他格式"""
@@ -134,6 +137,9 @@ def process_markdown_file(file_path: Path, update: bool = False) -> Tuple[int, i
     
     # 解析front matter
     fm_data = parse_frontmatter(frontmatter_str)
+    if fm_data is None:
+        print(f"[WARN] 跳过无效的 front matter: {file_path}")
+        return word_count, reading_time, False
     
     # 检查是否需要更新
     current_word_count = fm_data.get('wordCount', 0)

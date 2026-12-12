@@ -8,17 +8,16 @@ import os
 # 将 scripts 目录添加到 sys.path 以便导入脚本
 SCRIPTS_DIR = Path(__file__).resolve().parent.parent / "scripts"
 sys.path.append(str(SCRIPTS_DIR))
+import generate_paper_blog_from_three_files as script
 
 class TestGeneratePaperBlog(unittest.TestCase):
 
     @patch("shutil.move")
-    @patch("generate_paper_blog.Image")
+    @patch.object(script, "Image")
     @patch("pathlib.Path.exists", autospec=True)
     @patch("pathlib.Path.write_text")
     @patch("builtins.open", new_callable=mock_open, read_data="Question 1,Answer 1\nQuestion 2,Answer 2")
     def test_generate_blog_workflow(self, mock_file, mock_write, mock_exists, mock_image, mock_move):
-        import generate_paper_blog as script
-
         # Mock 路径存在检查
         def side_effect(*args, **kwargs):
             # 模拟文件系统状态

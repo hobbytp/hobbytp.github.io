@@ -24,10 +24,15 @@ cat > "$HOOK_FILE" << 'HOOK_EOF'
 # 仅在提交包含 .md 文件时运行
 #
 
-# 获取暂存区中修改的 .md 文件
-STAGED_MD_FILES=$(git diff --cached --name-only --diff-filter=ACM | grep '\.md$' | grep '^content/')
+# 只更新完整暂存的文章，避免把未暂存的正文带入本次提交。
+STAGED_MD_FILES=()
+while IFS= read -r -d '' file; do
+    if [[ -f "$file" && ! -L "$file" ]] && git --literal-pathspecs diff --quiet -- "$file"; then
+        STAGED_MD_FILES+=("$file")
+    fi
+done < <(git diff --cached --name-only --diff-filter=ACMR -z -- 'content/*.md')
 
-if [ -z "$STAGED_MD_FILES" ]; then
+if [ "${#STAGED_MD_FILES[@]}" -eq 0 ]; then
     # 没有需要处理的 .md 文件，直接退出
     exit 0
 fi
@@ -46,16 +51,8 @@ PYTHON_CMD=$(command -v python3 || command -v python)
 
 # 运行更新脚本
 if [ -f "scripts/update_word_count.py" ]; then
-    $PYTHON_CMD scripts/update_word_count.py --update $STAGED_MD_FILES
-    
-    if [ $? -eq 0 ]; then
-        # 如果有文件被更新，将它们添加到暂存区
-        UPDATED_FILES=$(git diff --name-only | grep '\.md$')
-        if [ -n "$UPDATED_FILES" ]; then
-            echo ""
-            echo "📝 已将更新的文件添加到暂存区"
-            echo "$UPDATED_FILES" | xargs git add
-        fi
+    if "$PYTHON_CMD" scripts/update_word_count.py --update "${STAGED_MD_FILES[@]}"; then
+        git --literal-pathspecs add -- "${STAGED_MD_FILES[@]}" || exit 1
     fi
 else
     echo "⚠️  警告: 未找到 scripts/update_word_count.py"
@@ -115,7 +112,7 @@ echo ""
 
 # 运行架构验证脚本
 if [ -f "scripts/validate-architecture.sh" ]; then
-    ./scripts/validate-architecture.sh
+    bash scripts/validate-architecture.sh
     VALIDATION_RESULT=$?
     
     if [ $VALIDATION_RESULT -ne 0 ]; then

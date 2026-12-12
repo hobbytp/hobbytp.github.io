@@ -2,7 +2,7 @@
 AI Cover Image Generator - Hugo原生实现
 基于文章title和description自动生成CSS艺术封面
 */ -}}
-{{- $title := .Title -}}
+{{- $title := partial "page-title.html" . -}}
 {{- $description := .Description | default .Summary -}}
 {{- $category := "" -}}
 {{- with .Params.categories -}}
@@ -15,7 +15,7 @@ AI Cover Image Generator - Hugo原生实现
 {{- /* 如果已有封面图片，直接使用 */ -}}
 {{- $coverImage := "" }}
 {{- if .Params.cover.image }}
-  {{- $coverImage = .Params.cover.image }}
+  {{- $coverImage = partial "page-cover.html" . }}
 {{- else if .Params.image }}
   {{- $coverImage = .Params.image }}
 {{- else if .Params.ai_cover }}

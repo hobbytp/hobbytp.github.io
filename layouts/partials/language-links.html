@@ -1,0 +1,5 @@
+{{- range or .Translations site.Home.Translations }}
+<li>
+    <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Language.LanguageName }}</a>
+</li>
+{{- end }}

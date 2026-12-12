@@ -21,7 +21,7 @@ ignoreFiles = ["\\.git$", "\\.vscode$", "\\.idea$", "node_modules", "\\.DS_Store
 ignoreVendorPaths = "github.com"
 
 [pagination]
-pageSize = 5
+pagerSize = 5
 
 # 图片优化配置
 [imaging]
