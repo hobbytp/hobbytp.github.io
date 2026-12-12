@@ -3580,6 +3580,156 @@
         "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`",
         "Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5"
       ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.4.3": {
+      "tag": "v1.4.3",
+      "highlights": [
+        "**Opt-In 1-Hop Typed Epistemic Graph Expansion (`scripts/vault_query.py`, `scripts/mcp_stdio.py`, `deploy/cloudrun-mcp/mcp_server.py`)**:",
+        "**Reproducible Two-Layer Graph Benchmark Harness (`scripts/vault_eval.py`, `benchmarks/starter_vault_eval.json`, `docs/benchmarks.md`, `Makefile`)**:",
+        "Publishes reproducible results in `docs/benchmarks.md` and the live GitHub Pages `#benchmarks` section (`",
+        "**Hermetic Verification**:"
+      ]
+    },
+    "a2ui-project/a2ui@python/a2ui-agent-experimental/v0.2.0": {
+      "tag": "python/a2ui-agent-experimental/v0.2.0",
+      "highlights": [
+        "Add `cascade.build_cascade_batch` and `cascade.prune_catalogs_from_answers` to `a2ui.experimental.decision.cascade` ([#4603]("
+      ]
+    },
+    "google/agentmesh@v0.4.0": {
+      "tag": "v0.4.0",
+      "highlights": [
+        "Desktop menu-bar/system-tray app (`agentmesh-tray`) for macOS, Linux, and Windows to switch trust zones.",
+        "Outbound RFC 9421 HTTP message signing (`EgressDestination.signing`), declarative request transforms (`EgressDestination.transforms`), and signed DHT ingress documents.",
+        "Static Control Plane Portal (`site/`) and native packaging for Homebrew, Scoop, Winget, signed APT/RPM repositories on GitHub Pages, and `install.ps1`.",
+        "Upgrade nodes, routers, and SDKs before configuring `gateway_policy`, and upgrade egress nodes before enabling RFC 9421 signing, transforms, or ingress documents."
+      ]
+    },
+    "esengine/estella@v0.132.0": {
+      "tag": "v0.132.0",
+      "highlights": [
+        "**Flat worlds with height fog load faster on the first render.** They compile smaller fog shaders and switch to the planetary shaders if the fog is changed to follow a sphere."
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.46": {
+      "tag": "engine-v0.1.46",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.46). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "panniantong/agent-reach@v1.6.2": {
+      "tag": "v1.6.2",
+      "highlights": [
+        "修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。",
+        "11 月以来新装时专用浏览器装不上、只能退回用电脑上的 Chrome，这个问题修好了；之前没装上的，让 AI 重新装一次专用浏览器就行。",
+        "B站扫码后其实没存下登录、领英中文页面查不到职位、雪球查不到北交所股票、YouTube 字幕内容缺失、V2EX 偶尔超时，这些都修好了。",
+        "Windows 上不再弹出黑色窗口；中文 Windows 上输出不再乱码。"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612121116": {
+      "tag": "gui-v1.0.202612121116",
+      "highlights": [
+        "**Version:** `1.0.202612121116` (build `202612121116`)",
+        "**File:** `NxNative-1.0.202612121116.dmg`",
+        "**SHA-256:** `f12b759c77bbda47f5cd0d5c3359144d4b6bf40e1cf7957baaae59e6a79a5afd`"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.25": {
+      "tag": "v0.1.25",
+      "highlights": [
+        "Lookup commands, from Graphify: `def`, `callers`, `callees`, `chain`,",
+        "Shopify themes, from Graphify: `.liquid` files, theme JSON templates"
+      ]
+    },
+    "glanderness/beeftv@v2.9.5": {
+      "tag": "v2.9.5",
+      "highlights": [
+        "轻量多轨时间线交互升级与本地素材/无音轨转写修复（#874）：支持片段对称向左拖曳插位（带插入指示线与兄弟片段平滑让位，统一兜底合法转场边界）；支持本地上传或拖入的音视频在自动字幕与单节点转写时按需自动提升为可转写资源；批量自动字幕遇无音轨视频自动逐段跳过并给出准确汇总提示，不再中断其他有声片段或误报模型参数错误。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.22": {
+      "tag": "v2.100.22",
+      "highlights": [
+        "Add GPT-6.3 Astra across catalog, providers, caching and subagent defaults",
+        "#9561 feat(models): add GPT-6.3 Astra across catalog, providers, caching and subagent defaults @lidge-jun"
+      ]
+    },
+    "dietrichgebert/ponytail@v5.4.0": {
+      "tag": "v5.4.0",
+      "highlights": [
+        "docs: add PhotoReunion to Already built with Ponytail",
+        "docs: add Braids to Already built with Ponytail",
+        "fix(band): keep readable subagent usage during partial imports",
+        "fix(hooks): decode stdin across UTF-8 chunk boundaries"
+      ]
+    },
+    "earendil-works/pi@v1.10.0": {
+      "tag": "v1.10.0",
+      "highlights": [
+        "**GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](",
+        "Added GPT-6.3 Astra (`gpt-6.3-astra`) to the `openai` and `openai-codex` providers. It rejects reasoning effort `none` and `minimal`, so thinking level `off` is unavailable"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.32.1": {
+      "tag": "v3.32.1",
+      "highlights": [
+        "The npm README generator keeps links inside fenced examples untouched when a fence marker has trailing text. Links after the closing fence point to the release tag.",
+        "@agerescue extended custom profile lookup and tested the fallback in #408.",
+        "@martinj2001 identified the Windows lookup problem in #409.",
+        "@lumpen-mya fixed all six plugin commands and tested paths with spaces in #410."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.73": {
+      "tag": "v6.19.73",
+      "highlights": [
+        "patch: Preserve provider settings across validated replacements"
+      ]
+    },
+    "garrytan/gbrain@v0.60.837.0": {
+      "tag": "v0.60.837.0",
+      "highlights": [
+        "Stable release v0.60.837.0: every change since the previous stable release, v0.60.833.0, newest first. What changed since v0.60.833.0: 4 changes. Behavior chang"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.10": {
+      "tag": "v2026.12.10",
+      "highlights": [
+        "**OpenAI models:** Apply OpenAI's parallel tool call and low-verbosity defaults to GPT-6 and later on the direct OpenAI route  Thanks @obviyus."
+      ]
+    },
+    "openai/codex@rust-v0.177.3": {
+      "tag": "rust-v0.177.3",
+      "highlights": [
+        "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.",
+        "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI."
+      ]
+    },
+    "obra/superpowers@v7.1.0": {
+      "tag": "v7.1.0",
+      "highlights": [
+        "**Small fixes can skip the design doc and plan.** If the whole fix fits in one message, your agent shows you the proposed edits and waits for your approval.",
+        "**Your agent can build a standalone, one-file tool right away.** If the missing details have obvious defaults, it tells you which ones it chose.",
+        "**Spec commits leave your other staged changes alone.** Your agent now tells Git exactly which file to commit. Thanks @edcjoel-maker for the report. (#2473, #2738)",
+        "**The visual brainstorming server should now stay running more reliably on Cursor.** Thanks @peterjoles for the fix. (#2085, #2738)"
+      ]
+    },
+    "langchain-ai/langgraph@1.3.3": {
+      "tag": "1.3.3",
+      "highlights": [
+        "release(langgraph): 1.3.3",
+        "feat(langgraph): deprecate v3 event streaming",
+        "fix(langgraph): let two runs on one TranscriptChannel thread both finish",
+        "fix(langgraph): stop an async run once one of its saves has failed"
+      ]
+    },
+    "anthropics/claude-code@v2.1.346": {
+      "tag": "v2.1.346",
+      "highlights": [
+        "Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+        "Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next",
+        "Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default",
+        "Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it"
+      ]
     }
   }
 }
