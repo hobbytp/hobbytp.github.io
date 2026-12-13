@@ -3730,6 +3730,68 @@
         "Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default",
         "Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it"
       ]
+    },
+    "margrop/wrong-notebook@v2026.12.13-2": {
+      "tag": "v2026.12.13-2",
+      "highlights": [
+        "redirect Prisma cache to dataDir and bundle full @img runtime"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.47": {
+      "tag": "engine-v0.1.47",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.47). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "hkuds/deeptutor@v1.7.7": {
+      "tag": "v1.7.7",
+      "highlights": [
+        "DeepTutor v1.7.7 Release Notes Release Date: 2026.12.12 Since [v1.7.6](ver1-7-6.md), you can queue a follow-up while the tutor replies, preview cited PDFs in ch"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612130914": {
+      "tag": "gui-v1.0.202612130914",
+      "highlights": [
+        "**Version:** `1.0.202612130914` (build `202612130914`)",
+        "**File:** `NxNative-1.0.202612130914.dmg`",
+        "**SHA-256:** `0a2dbb74d7316a32d198409bc5b2a7c891e7982085ce3c4e11c12dcc8fa6867b`"
+      ]
+    },
+    "debpalash/voicestudio@v0.6.1": {
+      "tag": "v0.6.1",
+      "highlights": [
+        "Switch between 50 interface languages from the globe menu on desktop, web and mobile",
+        "Generation no longer stalls behind a timed-out job, and 8 GB Macs get the time long Stories renders need",
+        "TTS after a low-VRAM offload, Windows ROCm 7 transcription and audio.cpp engines in Docker no longer crash or hang",
+        "Pronunciation en"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.79": {
+      "tag": "v6.19.79",
+      "highlights": [
+        "patch: Run the uv installer with an execution-policy bypass"
+      ]
+    },
+    "garrytan/gbrain@v0.60.841.0": {
+      "tag": "v0.60.841.0",
+      "highlights": [
+        "A dry run leaves pending migrations and retired workspace markers alone. On an empty database, it no longer creates the brain schema."
+      ]
+    },
+    "promptfoo/promptfoo@0.128.0": {
+      "tag": "0.128.0",
+      "highlights": [
+        "**deps:** make OpenCode and Docker npm opt-in and harden builds ([#13102](",
+        "**cli:** support ModelAudit 0.3.0 and SARIF baselines ([#13194]( ([545ef0e](",
+        "**examples:** add FLUX 3.1 image and video evals ([#13134]( ([efe1ca7](",
+        "**examples:** evaluate Qwen Audio 3.1 speech models ([#13138]( ([2c90c72]("
+      ]
+    },
+    "openai/codex@rust-v0.177.4": {
+      "tag": "rust-v0.177.4",
+      "highlights": [
+        "Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
+      ]
     }
   }
 }
