@@ -3792,6 +3792,109 @@
       "highlights": [
         "Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
       ]
+    },
+    "stablyai/orca@v1.4.310": {
+      "tag": "v1.4.310",
+      "highlights": [
+        "Telegram is here, plus multiple windows 🪟 Telegram is now on for everyone: connect a bot to Telegram right from Connectors, no setup flags needed. Antigravity s"
+      ]
+    },
+    "wrong-nebula/sculta@v0.4.7": {
+      "tag": "v0.4.7",
+      "highlights": [
+        "Sculta-Pipe supports list iteration, tuple unpacking and floor division.",
+        "MCP supports restricting file access with `--root` and checks conflicting arguments before making edits.",
+        "GLB imports preserve more scene structure and texture information. The CLI gives more specific guidance when a file needs conversion.",
+        "Publishing now tests the packed npm archive against the examples in `SKILL.md` and checks the engine version embedded in GLB exports."
+      ]
+    },
+    "esengine/estella@v0.133.0": {
+      "tag": "v0.133.0",
+      "highlights": [
+        "Added - Building clears and levels its ground. A Build Piece has two new fields. clearance keeps the plants, grass and stones of a generated world off the piece"
+      ]
+    },
+    "margrop/wrong-notebook@v2026.12.14": {
+      "tag": "v2026.12.14",
+      "highlights": [
+        "管理员精简首页增加快速创建孩子账号引导与快捷切换入口",
+        "分题增加疑错题与听力题标记及草稿快捷筛选按钮",
+        "账号扩展覆盖配置支持 Anthropic 与 Responses API 协议及自定义 fetch",
+        "精简错题本手机端顶部空间与同行图标筛选"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.50": {
+      "tag": "engine-v0.1.50",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.50). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612140953": {
+      "tag": "gui-v1.0.202612140953",
+      "highlights": [
+        "**Version:** `1.0.202612140953` (build `202612140953`)",
+        "**File:** `NxNative-1.0.202612140953.dmg`",
+        "**SHA-256:** `0ce6ed2919bc9cacd68f503cb568d9f45d1db5275fd8817f174ffcb206e3f09e`"
+      ]
+    },
+    "wuyoscar/gpt-image2-skill@v0.4.0": {
+      "tag": "v0.4.0",
+      "highlights": [
+        "Generate [editable SVGs]( with GPT Image 2.6 and set complexity. Thanks to @myWsq for [#36]( Use `--svg-model auto` if your project cannot select an SVG author."
+      ]
+    },
+    "glanderness/beeftv@v2.10.0": {
+      "tag": "v2.10.0",
+      "highlights": [
+        "云同步全面升级：个人 / 团队云空间、应用内会员开通、偏好与助手会话同步及可靠性补齐（#889、#890、#893、#895、#896、#897、#899）：",
+        "**多画布项目云同步与旧画布整理**：支持同步项目文件夹、封面图与分集归属，云同步弹窗按项目自然集数分组并提供一键「上传项目 / 拉取项目」；冲突折叠框锚定至主节点下方防止遮挡并自动清理空包装框；侧栏常驻项目树支持拖拽与批量整理旧画布。",
+        "**个人 / 团队空间与桌面端应用内会员**：支持加入 Studio 团队的用户在「个人空间 / 团队空间」间无干扰切换（SQLite v39 独立空间水位隔离、月下载流量展示与到期只读提示，未加入团队的用户保持极简界面）；云同步弹窗内置微信 / 支付宝扫码开通、续费与 Studio 增购席位，与算力钱包余额完全隔离。",
+        "**个人安全偏好与内置助手会话跨设备同步**：按显式安全白名单跨设备同步外观/交互偏好、`AGENTS.md` 与 `/指令` 模板（绝不读取或上传任何密钥、代理或本地路径）；随画布同步轻量私人助手会话（自动脱敏参数并剥离大体积内联图，跨设备旧提议由 Go 后端权威标为失效防误操作），并补齐打包清单与 Go 历史回执权威校验。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.25": {
+      "tag": "v2.100.25",
+      "highlights": [
+        "Revalidate settings before reusing held runs",
+        "Preserve idle-only behavior during child updates and recovery",
+        "Fill Team balance on Reserve reads and name auto-redeemed reset credits",
+        "Preserve quota policy without reset times, recheck Ultra Fast dispatch, and keep discovered access programs"
+      ]
+    },
+    "volcengine/openviking@v0.5.9": {
+      "tag": "v0.5.9",
+      "highlights": [
+        "**离线模型队列与 AIMD 限流恢复**：离线 VLM / Embedding 调用按模型资源共享队列，引入基于 AIMD 的自适应并发与限流恢复、凭证切换重入队及语义进度断点续传，并新增按模型类型区分的 AIMD 窗口与 Token 审计指标（[#9098]("
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.186": {
+      "tag": "v0.9.186",
+      "highlights": [
+        "OMP refuses a poteto-agent task call without a model when the model sheet specifies concrete role selectors and omp would accept a per-call model for that agent"
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.80": {
+      "tag": "v6.19.80",
+      "highlights": [
+        "patch: Ignore every Telegram user until one is allowed",
+        "@fabriziosalmi made their first contribution in"
+      ]
+    },
+    "garrytan/gbrain@v0.60.844.0": {
+      "tag": "v0.60.844.0",
+      "highlights": [
+        "Added the concise ownership passage after the first product definition in README.md, linked to the new docs/ethos/WHY_OPEN_MEMORY.md essay, and refreshed llms-full.txt.",
+        "A versioned format and synthetic examples distinguish an editor’s suggestion from a verified record and a reader’s view. Nothing runs automatically or changes existing atoms."
+      ]
+    },
+    "tauricresearch/tradingagents@v1.0.3": {
+      "tag": "v1.0.3",
+      "highlights": [
+        "**Tauric API 2.x support.** Users of TradingAgents 1.0.2 or earlier should upgrade to restore compatibility with Tauric.",
+        "**Price history.** Retrieves all pages within the requested time range.",
+        "Handles unrecognized values in extensible Tauric API fields.",
+        "Distinguishes data that has not yet been published from missing data."
+      ]
     }
   }
 }
