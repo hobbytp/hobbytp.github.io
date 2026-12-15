@@ -1,855 +1,5 @@
 [
   {
-    "url": "https://github.com/tksuns12/maac",
-    "title": "maac text music language and ai native rust daw with vst3 clap",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.05429",
-    "title": "vidu s3 real time interaction editing and code driven gaming",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.11222",
-    "title": "seoul drive model turning real world streets into programmable driving worlds",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.05701",
-    "title": "levels of embodied intelligence a vision and roadmap toward self evolving robots",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.10935",
-    "title": "manyup multi view any feature upsampling",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.11007",
-    "title": "reembody cross embodiment robot learning via zero shot data transfer",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.07585",
-    "title": "unigaussiangpt unified autoregressive understanding and generation of composable 3d gaussian scenes",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.02290",
-    "title": "gigaevo robotics from failed rollouts to reusable skills for long horizon tasks in simulation and on real robots",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.08340",
-    "title": "verticalexploit will agents exploit to finish the job",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.06732",
-    "title": "unified continuous diffusion for multimodal modeling",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.10531",
-    "title": "decide motion before pixels planning object motion for image to video generation",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50796504",
-    "title": "ask hn is ai skill irrelevant",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-    "title": "what ai math is like a look into the sub n log n multiplication algorithm",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-    "title": "nyc schools shut off ai features in google search we are taking a stand",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://vectoral.com/blog/llm-honeypot-network",
-    "title": "learnings from running an llm honeypot network",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-    "title": "openai s cfo reveals 3b ad run rate was annualized off one day",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://twitter.com/game00dev/status/2129709935953076495",
-    "title": "claude now burns your own tokens preparing bug reports for anthropic",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-    "title": "maxwell made deepseek v4 1 flash on b200s faster than comparable gb300s",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "title": "patchmind free api for blender",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://github.com/liebridunin1973/meshmuse",
-    "title": "meshmuse",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://github.com/aporiafox/AI-Xue",
-    "title": "ai xue",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://github.com/Luban-Agents/Luban",
-    "title": "luban",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://github.com/NVlabs/nanolize",
-    "title": "nanolize",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-    "title": "baidu unlimited svg",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "title": "coherelabs cohere transcribe 2 0",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-    "title": "join google and kaggle s new ai evaluation intensive",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
-    "title": "post quantum ssh on the hub",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/blog/harness-adapters-for-all",
-    "title": "harness adapters for all now",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
-    "title": "instinct and doordash team up for agent led deliveries",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-    "title": "nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
-    "title": "suno wants to redefine what counts as ai generated music with new label",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-    "title": "openai seeks to dismiss school shooting lawsuits as judge rejects bid to seal chatgpt conversations",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
-    "title": "tesla spacex call off merger over disagreements on valuation",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-    "title": "cohere updates its open source transcription model launches a nano version",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
-    "title": "qiz security raises 19m series a promising better encryption in a time of cyber anxiety",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "title": "nvidia microsoft and openai team up to connect ai agents",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-    "title": "welcome to the age of ai paranoia",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515980.html",
-    "title": "芯片级抗量子安全底座来了 科技巨头呼吁的密码升级 国内已有公司跑通底层固件",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515954.html",
-    "title": "gpt 6 3和sonnet 5 6双双偷跑 基模狂卷停不下来了",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515936.html",
-    "title": "当算力狂奔 谁来调度数据中心的 算电热冷",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515917.html",
-    "title": "阿里视频合体首作给我看爽了 happywan实测准sota libtv联合首发",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515914.html",
-    "title": "omai正式发布面向物理ai的vlx decide决策模型 构建完整端侧通用大脑底座",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515904.html",
-    "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔 彼得会面 深耕欧洲新能源产业布局",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515899.html",
-    "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515891.html",
-    "title": "1万例未公开病例盲测第一 讯飞医疗影像大模型登顶哈佛rexrank",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515883.html",
-    "title": "kv cache成本狂降99 4 minimax源神启动",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515849.html",
-    "title": "高考志愿填报进入ai助理时代 一个ai如何串起升学规划全流程",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fQi1uRTJUMDZMZjhUdnUweUtOU0JWaDlHbW9XbDdWM0x1QUVfVTQwMWlkR2plMW9uZ2p5bllaTGxReUZnbWxFX1VyRjVBcGZXTzFaaU1aV3U4UkRvLTVzTVBCbTZBVFJNa2tOME83bjB2YkRObUE?oc=5",
-    "title": "anthropic pulls sonnet 4 6 from claude s model picker pushing users to sonnet 5 5",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2ltR25BeHkyOVNlMlR6ZV9GSlZ5dkFNS2dkU0NrMmlMbUstbkphX2Z6MUhYWURNX2RFTTBfdEdwMW8xSGthemlFRmM5anAyMEJ6X3hnMkw3bE9na3MxVXNTMGxhSlFVTmZVT3ZwMUpqTlBveFdkSXN6RWdSZng0X3BqSmR6QWNNMXRMSXdJMDN1dmM?oc=5",
-    "title": "anthropic launches claude sheets to challenge excel",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNak9TOVhQU2hyUFNvZGw3WnZKckg0ZXd6SGZtaU5wXzJOMjU3TnQ3NUVoSXBkZklELWU4Um5sTUF4Z1lVRmFQXzhRZWdOajlINGhRZ2FfZE9BdU1aMVVGTVUwUUQ0NWUxYzJPNUZOZWpaZElOY3V2MjlzVVhYVVp6Q3djeUdmTFhDbXQ3aldGemJFMkt4ZXI2MXg1RVplSk9xUER4NkFn?oc=5",
-    "title": "ex anthropic researcher launches white circle to fix ai safety testing",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
-    "title": "anthropic announces price of 83 per share for ipo",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGJJM21YQXNDNjRDZDJ1U2twZDVkcXE0MjZUWDg0RHhVQUlTUUdhbW1CSmxaQmxJNkUzZ3dZTXVKYlExYWFoN2M4QnBVTHh1SUZWTFVxemllMDdCLTB6enFSLVhxMmdTaHVRdHhuSkRMSUgzeHhmSnd1TEFyaU1aNnB4T0tuQi15eG4zRVJCLW5yQU5iYlZoNzBJbldKMzN6UXFsS3pwTUdsVGxnTDg1d0xmNUFDLUHSAbcBQVVfeXFMTThiSTNtWEFzQzY0Q2QydVNrcGQ1ZHFxNDI2VFg4NER4VUFJU1FHYW1tQkpsWkJsSTZFM2d3WU11SmJRMWFhaDdjOEJwVUx4dUlGVkxVcXppZTA3Qi0wenpxUi1YcTJnU2h1UXR4bkpETElIM3h4Zkp3dUxBcmlNWjZweE9LbkIteXhuM0VSQi1uckFOYmJWaDcwSW5XSjMzelFxbEt6cE1HbFRsZ0w4NXdMZjVBQy1B?oc=5",
-    "title": "openai claims ai model has disproved 120 year old mathematics conjecture",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZV9aN2oxUWVlb0V5cFhnX1FDMDF3eU9lcDU5LVAweXNnOG5tMjRQOXdDQjBXLURfam9hNlR0V0RQaXBoMjRjT3pQT19JRWtJbVZrZXRBWUNUcV9SNXNINnJHal9sLU1pU3ZmLUlXTHUzYTlTa0U5U1NONnJheEtUZS1iSzZrSnNEYzJZS0ItUEVkeGk2VzhvYjN4SHZrNmZM?oc=5",
-    "title": "microsoft s ai ambitions have it lagging openai and anthropic deliberately mustafa suleyman says",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnFLeXdDSG1INmc2VkFwcTdKWUdpLXdoRVNDcUd3cTBlT1BFOFlEay15a190cjV0dEJ3aGZkSURBc3g1bk9rVjB1Uld3VWhEa2dJNF9hbUdPYnIxdFhSaWJ6THl2emxhbS1RVnoweGptX0lBaDRFTkg2UlpGdTJndHNxZlVwNGdmc2FoS3B3S0dZQTVPcHl3TlpScm9JY25mN3pTamFuZ0RGYUk?oc=5",
-    "title": "anthropic reveals a closely guarded metric in the push to slow down ai",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TS1d3dDFZVTJ4c2xtX2FWWWdrU0tnMVczS2JZTXZFRGhsUExTN0ZKUUtBcXRZU3FfYjBKd0dQcHZOR0FVT2o5bXF0cE1Dajk2SFdrUXRUTWNYZlhWdHdhYWZtT1VJSEIyQm5QVmNfa3ljSmxoV1hv?oc=5",
-    "title": "tcs selected as systems integrator to bring mistral s crash dynamics model to global auto makers",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVhxd040cVFFeFBQUFQ5bExMbkR0U1QzT2c0Q19wbGNsNThnN2lfUTgyb1hCVWxRVElNbFRjOGRJSTdDRVVpMzlmSk8ycVEtMll4a1NUbnZ3aWFGZ3dHNlZjNWpORTlEM1NyRFcyOU9YUzdzRzM1VXRzVE9ZcjdtcFlYMzhYa2YwY2JVcEZzUTNwNHdPV3pMN0dLbTAyVURCSFE1NXZDQllRUFF0dkRKVDBR?oc=5",
-    "title": "agentaus 1 deepseek model what s actually confirmed",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "title": "state of ai 2026",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "title": "i am curious about the anti ai motivations",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
-    "title": "ai made me quit my developer career",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-    "title": "local llm development is here",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "title": "un cri de cœur chiffré restricting llm usage for cryptography research is bad",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50808749",
-    "title": "ask hn i m burned out",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-    "title": "copilot fusion",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "title": "on donald knuth s lecture claude and the art of computer programming",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.09708",
-    "title": "zgcm 1 5 27b a fully open study of the gains and limits of benchmaxxing in post training",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.12517",
-    "title": "speak early commit late an anchor producer architecture for thinking while speaking in a full duplex voice model",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.12838",
-    "title": "rsi exam 1 0 benchmarking recursive self improvement through executable research",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.11712",
-    "title": "code any shape feedforward 3d program generation from a single image",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.13005",
-    "title": "metromesh city mesh generation from sparse aerial views via geometry anchored masked voxel completion",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.09310",
-    "title": "ecos exploration calibrated on policy self distillation",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.11880",
-    "title": "edenlive real time generative rendering from any visual reference",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.11567",
-    "title": "armil verifiable recursive self improvement of ai infrastructure",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.00568",
-    "title": "quantization everywhere with rotated fourier surrogate",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.13700",
-    "title": "wearact streaming high quality and interactive video virtual try on",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13701v1",
-    "title": "twin in the loop digital twins as persistent shared state for multi agent video world models",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13699v1",
-    "title": "twmi bench benchmarking active visual agents across multiple images",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13697v1",
-    "title": "geocompass a camera aware geometric vlm for spatial perception and reasoning",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13684v1",
-    "title": "amphionlive an open source full duplex voice interaction agent",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13678v1",
-    "title": "program2video visual programs as a unified vocabulary for controllable video generation",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13675v1",
-    "title": "oscp ordered state change prediction for reinforcement learning of agents",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13673v1",
-    "title": "measuring how ai agents persuade and negotiate outcome grounded process evaluation of strategic dialogue",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13667v1",
-    "title": "are correct causal answers decodable even when model behavior is weak",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13660v1",
-    "title": "why does deep learning generalize coherent fitting",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13658v1",
-    "title": "a standardized schema for automated meta analysis of white matter tracts literature",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13657v1",
-    "title": "multitask every region all at once region conditioned simulation based inference with signal detection and region evaluation at colliders",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13650v1",
-    "title": "when early offline evaluation rejects better conversion models",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13645v1",
-    "title": "controlling robot behavior at inference time weights based sae steering in vision language action models",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13644v1",
-    "title": "the g equivariant gromov wasserstein distance",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13637v1",
-    "title": "forge bench factory oriented reasoning and generation evaluation for industrial video generation",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13634v1",
-    "title": "noise schedule tuning for flow matching",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13633v1",
-    "title": "safe deployment time learning from untrusted users",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13629v1",
-    "title": "engineering markov blankets for clinical triage triadic active inference analysis of interactive scheduling artifacts",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13627v1",
-    "title": "blaze portable ml compilation from plain loops for humans and agents",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13625v1",
-    "title": "fovis foveated vision for ultra high resolution remote sensing reasoning",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13623v1",
-    "title": "the mismeasure of toxicity most published scores cannot be identified reproduced or validated",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13621v1",
-    "title": "simnet from real captures to physically interactive worlds",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13614v1",
-    "title": "heimdal a pii masking model that outperforms openai s privacy filter and gliner2",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13611v1",
-    "title": "vaga towards scalable subtask supervision for robot foundation models",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13610v1",
-    "title": "ts icl v2 a continuous time series foundation model for forecasting imputation and classification",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13604v1",
-    "title": "high resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13599v1",
-    "title": "eventpilot event cameras for dynamic driving reasoning and planning",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13598v1",
-    "title": "a temporal geometric information coordination framework for smile authenticity recognition toward socially aware robotics",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13597v1",
-    "title": "timeh2o a foundation model for time series forecasting",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13589v1",
-    "title": "not all errors are final hallucination mitigation as trajectory search in diffusion language models",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13587v1",
-    "title": "reference free skill based self evolution for professional work",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13583v1",
-    "title": "tight round trip loss bounds for metric and asymmetric tsp with heatmap predictions",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13582v1",
-    "title": "moca multi object clustering and assembly with rectified point flow",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13581v1",
-    "title": "label noise improves implicit regularization in linear networks for matrix sensing",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13575v1",
-    "title": "many sites rich gates scaling llms with per layer n gram embeddings",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13565v1",
-    "title": "wünlp at coild indic mt 2026 lora tuned llms for direct indic indic translation and the cost of romanization",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13564v1",
-    "title": "finding changes on earth open vocabulary change localization in earth observation",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13552v1",
-    "title": "training language models to orchestrate their own exploration",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13547v1",
-    "title": "neuralskeleton generative skeleton prediction for heuristic rectilinear steiner minimum arborescence construction",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13544v1",
-    "title": "recovery transfer and forgetting with on policy distillation",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13543v1",
-    "title": "not all audio counts diagnosing and mitigating the speech nonspeech gap in large audio language models",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13533v1",
-    "title": "aeris slam active emitter robust infrared structural slam for extreme low light scenes",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13532v1",
-    "title": "touch in the loop hierarchical visuo tactile world action models for contact rich manipulation",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13531v1",
-    "title": "the block boundary curse how block diffusion language models bring back the reversal curse",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13523v1",
-    "title": "hidden evaluation choices in high resolution anomaly localization",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13521v1",
-    "title": "loopwriter closed loop requirement learning for generative writing via keypoint mining and ontology evolution",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13520v1",
-    "title": "toward self evolving ai agents wireless digital twins as training grounds",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13518v1",
-    "title": "overdrive fast and fresh serving of vision language driving programs on camera streams",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arxiv.org/pdf/2612.13513v1",
-    "title": "adaptive behavioral foundation models continual training from reward free experience",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "title": "sleepytoken",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://github.com/keirioriawy1989/freelane",
-    "title": "freelane",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "title": "scaling a coordinated response to critical vulnerabilities",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "title": "perplexity builds and secures ai search with codex and daybreak",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "title": "millennium expands access to openai models and expertise",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-    "title": "nano banana 3 brings precise creative control to your images",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-    "title": "create and edit images in search with nano banana 3 our best image model yet",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-    "title": "see what worked in 2026 before you plan 2027 with ask advisor in google analytics",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "title": "specter3 embeddings for scientific search and patent retrieval",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-    "title": "elon musk s tesla spacex mega merger was never going to add up",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
-    "title": "microsoft calls for ai laws warning that agents are slipping out of human control",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
-    "title": "concept raises 18m to teach ai agents how to be good coworkers",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500",
-    "title": "interesting fact nvidia took enron s place on the s p 500",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
-    "title": "anthropic bans use of claude to research vulnerabilities in widely used encryption",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
-    "title": "quiver debuts a newsreader that uses ai to organize articles by topic",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
-    "title": "canva launches cora a new ai assistant after layoffs and slowing growth",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
-    "title": "us charges 3 men with diverting nvidia gpus to sell to megaspeed",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
-    "title": "google s nano banana 3 adds layers to take on pro image editing",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
-    "title": "nothing s 199 notetaking earbuds are the company s first bet at ai productivity",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "title": "anthropic blocks claude from cybersecurity research that could crack encryption",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "title": "doj links megaspeed to alleged nvidia chip smuggling",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "title": "microsoft says humanity has lost control of ai and it s time to do something about it",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "title": "canva s new ai agent can design across its entire platform",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-    "title": "google s nano banana 3 ai image generator can match your custom style",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-    "title": "nothing s ear note is a meeting recorder in a nice pair of headphones",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-    "title": "the verge s 2026 in review",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "title": "new york times sues spacex over grok copyright infringement",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516163.html",
-    "title": "浙大校友三年2夺neurips最佳论文 英伟达开源模型加冕",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516148.html",
-    "title": "信通院公布全球大模型评测结果 前十席位中仅minimax m4来自国内",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516144.html",
-    "title": "中国信通院全球大模型测试结果公布 榜单前十中minimax m4为 国模独苗",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516116.html",
-    "title": "昆仑万维skywork ai推出全球首个全音频一体化模型skyaudio",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516096.html",
-    "title": "这 就是2026中国ai的风向标 最值得关注的公司 产品 人物和方案 都在这里了",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516091.html",
-    "title": "千问创作上线happywan 首次生成限时免费",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516051.html",
-    "title": "全球智算网络跑出杭州黑马 95后团队手握超20万卡智算实战 带智算网络全链路硬核亮相迪拜",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516032.html",
-    "title": "打工人免费嘴替 我用网易ai输入神器把打字外包 15秒直出排版",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/515992.html",
-    "title": "倒计时1天 明天一起meet2027",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96eTFFakR6YzlFZlhGRGhPR2syazZRSEI4QVEwd2FlZDNlYVYwZ2JsLS00WVo2MTZCTjd6M1RKMVR0OUlRbmNBNVNORkd3QmdTaG1fWHByQTlqVC04NnFMbGZ6SlV4b252anlN?oc=5",
-    "title": "update aware reasoning in an internal openai model",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40d1BqOC05U1gtakRDZUFvaFFSM285T0FXTVEtRmxDMkNYOHI2UTBsd1k0MUF3a2lIcEU4LVhoVFp3UXhlN28wUHJrdXhYc2d3bWY5b3VCQQ?oc=5",
-    "title": "muse ember 1 1 pushing the intelligence efficiency frontier",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY0FzLVJPWlU5YkZrZTRqMmwyQ1pGYTBGNlZiTkdzdGlMa1NHbDJCaklzWFc2d3BIcENGelFnR3dEMVdGcTFjNkM1OGI4dHBTbWJHNXhxSTEzSUFBcW14VHpOX2tuMGRfOXROdzZZTFk2LUoxeEJJakxRdHhVQkM0TTZUaHVMcGprUUc5Qkh3?oc=5",
-    "title": "openai flags rare update aware reasoning in internal model",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wWDZyRTRVclFfUWtwWnFJRXhBOFpKRTVFZ1A1R3RUR1F0dmRFMHp6MGNQblVFeGgzdldpQzM3T05BQWp3TFdxeFZTaEpuaGNDUWlzWkZYRHBNSE8tcWphNHhZTzg3TVkxd3k1YVlDZzVfMERuVnpURXZEQjg?oc=5",
-    "title": "google launches nano banana 3 taking on openai and photoshop with more precise image editing",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXcxUElZZEg0bmt6VGVCeTFPcGZiMm1fbEFpU3k0Q2JsUEI0Vk82YUxZTTIwc1NUVENzZF9jM3FJc1VDRzNtVmVzWlFDQWo5cWk0ZzFBalZrSlpKa2gwSG5WUWpQMk1lRmpSSTNUZXdmRTFocDNIMWVlZkx4WDJtdTlZaGJURkNYd2RuSDRUSGVuTVRQNzg3ZWNla0hqUWVraGxBd0ZTcVB4T3luendBUGVfNExvb1ljSFRyd0lRcmlubWVyRVktNWRIRWszVVcx?oc=5",
-    "title": "bill gurley wants ai labs held accountable for chaos from their press releases that s a new risk for anthropic",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5",
-    "title": "well that s true but openai president greg brockman says meta s free muse can t match the much more powerful model behind chatgpt s 20 dots",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUxxWGg2bFFjM3lXMV9hZFNfbWtYTHBZRjhnSGNrUGl1dWhlOHFPY25vTDE1dU1IWWtEWHlXcDVyczltaHZkYi1RRXd5cjhod2tKQVRYLV9JSngxU2hwejNFQkFncFlwQ3psaUVpLTdZeWdZd285SThfdGw4c1ZoLUFzY19lVmxrR3RsOUNxOF9XUFVGZ0NBekQwZ2E0RWlybFNCcHY3YTVEMWxCNUl3?oc=5",
-    "title": "openai claims breakthrough on century old mathematics question",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pMV93aGZqRXlBQ0NqZ2t6RFhTMm0yNFVjeTdZVzU2MTBZclV3U3R4RlhqdzFqZVVGNndxczZVbmROeFRGckhubmZvQlNXUThsZ3VIVnEzNkdDZ0xGUjVDMUtMaDVMdlJ6aWFiSnRORC02V09UWEE?oc=5",
-    "title": "openai internal model reasons about impact on next generation models during training confirmed in 0 008 of cases",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTG96YWVTSktMMnE2YkNqMlJURWlWekVmb08xR0VTenJDZGVzSUR2X25XTXpIWkxaMklwQWRpU1d5aDlNazlaS2N2SW1qemVybVdEWllLR0FCUi1VZ2FTaW9ycHN4a0dIM1JvaGJtZ1lpd0xrU2VxaENDZEZ1NkpKVlkwZ0kwd1U?oc=5",
-    "title": "openai detects rare model reasoning about training updates",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://huggingface.co/GensPI/Vidu-S3",
-    "title": "genspi vidu s3",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://github.com/riseandignite/minimail",
-    "title": "minimail a gmail client for multiple accounts and ai agents",
-    "date": "2026-12-09"
-  },
-  {
     "url": "https://news.ycombinator.com/item?id=50822944",
     "title": "why are we taking ai executives seriously",
     "date": "2026-12-10"
@@ -2803,5 +1953,445 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
     "title": "deepseek releases v4 1 flash 1214 with computer use support",
     "date": "2026-12-14"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.18501",
+    "title": "openphysics bench measuring autonomous ai research at the frontier of physics",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.21728",
+    "title": "auxgeowam auxiliary geometry denoising for world action models",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.19433",
+    "title": "openocrv2 technical report towards the 2 0 era of open source general ocr systems",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.18082",
+    "title": "camel framework a comprehensive framework for scaling agent systems and applications",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.20313",
+    "title": "nextron next generation training engine for frontier models",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.20551",
+    "title": "sens self evolving llm via opd for needs driven synthesis",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.22396",
+    "title": "hidream video advancing physical and causal intelligence from native generation to agentic programmable and interactive worlds",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.22942",
+    "title": "track action model repurposing a 3d point tracker as a generalizable manipulation policy",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.18192",
+    "title": "cogrow agentic co evolution for mastering long horizon tasks",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "the judgement bubble",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "dynamic weird machine programming",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "title": "ai use is accelerating so is the gap between companies",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "title": "how meesho lets ai clear low risk pull requests",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "title": "openai and norad bring more holiday magic to norad tracks santa",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/meet-skydive",
+    "title": "meet skydive",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "title": "preserving human understanding in the age of superintelligence",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "title": "is insurance the answer",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "title": "lyria 4 evolving music generation into co production",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "title": "how gemini 4 is helping scientists accelerate their research",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "title": "a more helpful creative agent in google flow",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+    "title": "how scientists really use ai according to new data",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+    "title": "3 things we learned from 60 million ai interactions",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "title": "nvidia kumo labs tabular language prediction model brings tabular in context learning to llms",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "title": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "title": "building robust and domain adapted tabular foundation models",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "title": "introducing diffusers js local image video and music generation in your browser",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/blog/phonon-small",
+    "title": "phonon gets smaller open sourcing three text to speech models from 12 mb to 22 mb",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+    "title": "nvidia reportedly pauses ai chip shipments to china",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+    "title": "freebuff raises 15m as it bets ads can pay for free ai tools",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+    "title": "uk s cma orders whatsapp to allow other ai agents after it blocked instinct",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+    "title": "claude now lets you create widgets on ios and android",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+    "title": "neuralwatt says it can double inference capacity without new power plants here s how",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+    "title": "oracle thumbs its nose at ai bears says it s fully funded through 2030 for its ai build out",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+    "title": "perplexity raises at 35b valuation with participation from nvidia",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+    "title": "openai s skydive offers high speed voice controlled computer use",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+    "title": "apple says siri recap and live rewind won t ship with its latest software update",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+    "title": "kara raises 8 2m to cool ai chips with lab grown diamonds",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "title": "ai is getting smarter and better at hiding what it s up to",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "title": "muse ai now has a windows app",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "title": "google s lyria 4 lays out a song s structure before generating it",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "title": "wikimedia says its hardware costs have tripled and ai bot traffic isn t helping",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "title": "former microsoft exec joe belfiore is back with a new ai app",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "title": "public s new trading platform is built around ai",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "title": "in 2026 ai entertainment was still too sloppy for its own good",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "title": "fujifilm issues warning as vibe coded firmware goes viral",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "title": "openai claims chatgpt will use your computer faster than you can with skydive",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "title": "apple s ios 27 3 update expands siri ai",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517454.html",
+    "title": "国产ai用代码重建了整个卢浮宫 居然还是个flash模型",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517395.html",
+    "title": "物理ai撞墙 群核用机器狗 3d高斯爆改数据流水线 硅谷巨头排队上车",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517388.html",
+    "title": "国产超节点 旗舰 来了",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517377.html",
+    "title": "阿里发布世界模型happyoyster 1 5 新增实时文本指令控制 画面1秒响应",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517350.html",
+    "title": "倒反天罡 纯仿真训练效果逼近遥操 整套训练系统开源了",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517336.html",
+    "title": "正行创新开源lento 1 0 真机端到端闭环决策比gpt 6 astra快12 5倍",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517316.html",
+    "title": "成立仅两个月 斩获双项第一 逻辑起源登顶robodojo 珠峰",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517305.html",
+    "title": "从云端到终端 soul 华为云 元汐联合打造ai硬件新方案",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517293.html",
+    "title": "ai coding新基准 清华 北大 同济 unsw 厦大 自动化所联合发布首个参数化三维资产生成评测榜单",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517263.html",
+    "title": "ai视频年终战可灵扔了个王炸 一个preview干到sota 45秒一镜到底 高难度打斗戏全拿捏",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+    "title": "china s deepseek releases ai model upgrade trained on nvidia huawei chips",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5",
+    "title": "openai launches ai tool allowing users to control their computer by voice",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJQ1V3aVNyRjF6WDdsUk5udjczbUtlOVhReFZ5T0sxQms1ZjZ5alhMWmkyaEREclpFUklFLS0wRnVsZy02V2xaV2FKeU1MQVplejRvSm1rdlh6SldHU0lpamdOUklkQ0d2YUJrVEQ1aXVxenAyS2pZ?oc=5",
+    "title": "deepseek upgrades v4 1 flash as congress weighs model download checks",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLU16MFFJakd2SGo5NlhLSnpMY2hNRnBpaE9nRDRTQ0ViUFBQNXgyQUFfMGswUGphS0N1U0hmbGU0Qmg3LXJvSWhaNXFZZ3FRODUtYzBaTWJnRVh3U0ZOb2dNbWJCTXdRaG1oWkJxNUxXY01MUFBJbXNEaHhBRFhPQ2FxTXhEeE10Unc?oc=5",
+    "title": "the nvidia detail deepseek left out of its new model",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjBKTktTWVZCZjlCZzRrYjRmQ1RsaWYxMTRtdGZsR0FxY1V3bGJBLS1fd3lWTm9QUzE3MnBTVExqOEN1dmVFYkgtMXM2VHpCU09wMDQxeXFkWFo2UTZacW1QRG1kUHBCTUFvWFpQZF90TWFaenRYT1MxZ2txa1J2Yi1CS1dZeUl1V1hXRWtkT1A3Y1c0a2Nud0phY2x3cTV6dHNKMnhJRDhtNU51YzE5QmlQbWNDUnY5c2VUaWE2LVVkVEU2VkdrWg?oc=5",
+    "title": "openai launches skydive as fastest way for ai to operate a computer",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3J2ZEItdVFyODlwNDl3SVdJWFk5bHVvTWFxc1FTSTZJeFJFOVJXNkF1VjkyM0c0Vi03NFJrd2pSMU9LQUMwSURBVG11M0R2WFYwZEpKLUxPd2hUNHlWTi1ZQ2F2RW5YZ0lMMEdQekFwb08tdXA2WnU0NjFrelZyOEM5WUJnbkRTd0wxZ0tSUEZZOVBrMk1WVG1EMTlZeDlOUFduZm5MbzRTWEdyVW5DWU1SN3dTT212eUJJXw?oc=5",
+    "title": "sam altman says federal ai safety plan should target model development",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUxHQzcxMkRRNkxmSmp4ajZEdHdQVC1VLXZhSlRkbkxGd2Q1M0RFRUNYcUE5bUpsRENhT25CaDJyU3FvelMxQzhtaWd2bS1hNUs4Nml6M0t2VE9FVmFLZERjRHc1SDA2NV8zR1hNUWpQaHNLLVJnc2ZBTWR2cnl6RDRta3M2aTEzNGZSTmFLajk0WFhkRWlJ?oc=5",
+    "title": "deepseek s newest model beat rivals on hacking performance and price",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEo1bzZMRXNDX0tYSlFJaGRndndra18wLXRUbTNpRjlRN3pMSVZ3R3prOXJueW9iT1hCWEtTTGVCS2FOcU5kdUp1UTBoT0puWGxlajZTMHl2bEhtZGIwdm1iZmhhLTBxYjFLMzlYenk2RVk0NzdYbDhaSGdXNnA0T2JDd3o1d004TWcwMVlwNzJ3WjlCdHJxLUtQUks2MmFMRVdTcHhwX1VjT2hNem1ISVVUcXZ4UQ?oc=5",
+    "title": "openai launches skydive to control computers through voice text",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yOW41YUhrYTV4Z01yMmFVTnBYaEdMYktKY0Y4VGlFUTZLdUZFUFNQVGJ1ZVJMSmd1VzN4UUd5VWZ5eHVmLTBVWXV1SG52Y0NhY2pNSlNWUWhCNVlpU3VqSjExV054Nk5lMFRZQWdUcnJCRko2Uk51a1h3WkpuUQ?oc=5",
+    "title": "deepseek leverages huawei nvidia chips to train upgraded ai model",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "title": "ask hn how do you deal with ai anxiety",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "title": "wait till ai turns its attention to papers in the humanities and social sciences",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://nu-mcp.nubank.com.br?lang=en",
+    "title": "brazil s nubank will provide an mcp server for ai agents",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "title": "how ai is impacting math 55 at harvard",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
+    "title": "radio ga ga replaces screens with analog dials and e ink display for ai audio",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+    "title": "llm memory calculator",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://go.dev/blog/llm-era",
+    "title": "go contributions in the llm era",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/gradiated/grad",
+    "title": "show hn grad open source post training stack for developers",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50891739",
+    "title": "launch hn agentjam yc w25 allow your agent to speak to any agent on the web",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "title": "coherelabs cohere transcribe 2 0",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+    "title": "steelmanlabs dexter 1 0 8b",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/Cloudflare/clef-2",
+    "title": "cloudflare clef 2",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+    "title": "bilgem ai bilge 9b base",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "title": "baidu unlimited svg",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.mjanssen.nl/devbeacon",
+    "title": "devbeacon see which ai coding agents need you from the mac notch",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://bbodi.github.io/pomarlang",
+    "title": "pomar small fast compiling system programming language",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/walidboulanouar/freefall",
+    "title": "freefall",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "title": "sleepytoken",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/EschatiaLabs/localdive",
+    "title": "localdive",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/future-agi/omega",
+    "title": "omega",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/NVlabs/nanolize",
+    "title": "nanolize",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "title": "patchmind free api for blender",
+    "date": "2026-12-16"
   }
 ]
