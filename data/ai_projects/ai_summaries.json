@@ -3895,6 +3895,128 @@
         "Handles unrecognized values in extensible Tauric API fields.",
         "Distinguishes data that has not yet been published from missing data."
       ]
+    },
+    "a2ui-project/a2ui@cli-v0.7.0": {
+      "tag": "cli-v0.7.0",
+      "highlights": [
+        "- Breaking: Requires a2ui_core ^0.11.0 (a2ui_cli exposes a2ui_core types in its public API). Migration: update a2ui_core: ^0.10.0 - a2ui_core: ^0.11.0 in pubspe"
+      ]
+    },
+    "esengine/estella@v0.134.0": {
+      "tag": "v0.134.0",
+      "highlights": [
+        "**Building can follow a rule of the game.** `BuilderOptions.canPlace` is an optional rule, so previews and placement can both respect changing resource limits.",
+        "**Custom camera actions can respect panel input.** Use `isControllerMouseButtonDown` each frame to keep a"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.53": {
+      "tag": "engine-v0.1.53",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.53). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "googlechrome/modern-web-guidance@v1.0.5": {
+      "tag": "v1.0.5",
+      "highlights": [
+        "Updated the **[css]( guide to reference the `element-shape` guide for rendering non-rectangular element geometry like polygons, arrows, and speech bubbles.",
+        "Updated the **[client-side-encryption]( guide to specify transmitting serialized protected headers, binding wire bytes and capsules into AAD, and estab"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612151557": {
+      "tag": "gui-v1.0.202612151557",
+      "highlights": [
+        "**Version:** `1.0.202612151557` (build `202612151557`)",
+        "**File:** `NxNative-1.0.202612151557.dmg`",
+        "**SHA-256:** `ee34252a4e211d7b2cd0e06fe78c1ac032505c5448eff0b49e4a7321c64c1eef`"
+      ]
+    },
+    "glanderness/beeftv@v2.10.1": {
+      "tag": "v2.10.1",
+      "highlights": [
+        "统一工作空间与个人/团队算力余额池切换，并补齐 Agent 画布云同步同权（#902、#909）：",
+        "桌面后台静默自动更新、跨版本直达最新、新版功能速览与关闭窗口后台/托盘运行（#905、#908）：",
+        "视频模型能力与 Kling 4.0 计价"
+      ]
+    },
+    "tencent/teamai-cli@v0.32.0": {
+      "tag": "v0.32.0",
+      "highlights": [
+        "fix(grok): reassemble streamed session text",
+        "test(session): locate the unreadable migration fixture on Windows",
+        "fix(dashboard): bucket request costs by UTC day",
+        "fix(models): preserve Pi/OMP provider identity across collisions, recovery, and repeated switches"
+      ]
+    },
+    "michael-denyer/pstack-claude@v0.9.188": {
+      "tag": "v0.9.188",
+      "highlights": [
+        "OpenCode keeps routing in root sessions when a policy denies another pstack skill or a user skill replaces one. Routing still requires pstack-poteto-mode from t"
+      ]
+    },
+    "knowifylab/understand-anything@v2.10.0": {
+      "tag": "v2.10.0",
+      "highlights": [
+        "**Free:** public graphs with share links, and hosted MCP for them.",
+        "**Pro:** private graphs, and `/understand-publish --pull` to bring a graph onto another computer.",
+        "**Team:** a shared private workspace with admin and member roles, invite links, and multi-repo views that combine several repositories into one graph.",
+        "**Enterprise:** single sign-on (OpenID Connect), audit log, and a self-hosted build."
+      ]
+    },
+    "othmanadi/planning-with-files@v3.33.0": {
+      "tag": "v3.33.0",
+      "highlights": [
+        "@JowKobal added the tool mapping and tested session isolation in #414.",
+        "@pma1999 ran and documented the six Hermes sessions in #415 for #371."
+      ]
+    },
+    "garrytan/gbrain@v0.60.851.0": {
+      "tag": "v0.60.851.0",
+      "highlights": [
+        "Stable release v0.60.851.0: every change since the previous stable release, v0.60.849.0, newest first. What changed since v0.60.849.0: 3 changes. Plus 3 fixes a"
+      ]
+    },
+    "hkuds/nanobot@v0.5.1": {
+      "tag": "v0.5.1",
+      "highlights": [
+        "This patch reduces repeated work in long conversations and improves recovery when a connection drops. - Sessions and tools. nanobot reuses stable prompt content"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.12": {
+      "tag": "v2026.12.12",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.5": {
+      "tag": "langchain-core==1.9.5",
+      "highlights": [
+        "Changes since langchain-core==1.9.4 release(core): 1.9.5 (42478) revert(core): undo the v3 stream_events deprecation on chat models (42475) feat(core): deprecat"
+      ]
+    },
+    "comfy-org/comfyui@v0.49.0": {
+      "tag": "v0.49.0",
+      "highlights": [
+        "ACE Music V1 Flash",
+        "Various fixes, improvements and optimizations.",
+        "Update workflow templates to v0.11.131",
+        "Make SaveLoRA report its saved file and fix its file numbering"
+      ]
+    },
+    "langchain-ai/langgraph@checkpointconformance==0.0.3": {
+      "tag": "checkpointconformance==0.0.3",
+      "highlights": [
+        "Initial release"
+      ]
+    },
+    "anthropics/claude-code@v2.1.347": {
+      "tag": "v2.1.347",
+      "highlights": [
+        "Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps",
+        "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)",
+        "Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop",
+        "Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`"
+      ]
     }
   }
 }
