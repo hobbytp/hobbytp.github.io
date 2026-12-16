@@ -1,0 +1,9 @@
+{{- $cover := .Params.cover.image | default "" -}}
+{{- with $cover -}}
+  {{- $url := urls.Parse (replace . "\\" "/") -}}
+  {{- $path := strings.TrimPrefix "/" $url.Path -}}
+  {{- if not (or $url.IsAbs $url.Host (fileExists (path.Join "static" $path)) ($.Resources.Get $path) (resources.Get $path)) -}}
+    {{- $cover = "" -}}
+  {{- end -}}
+{{- end -}}
+{{- return $cover -}}

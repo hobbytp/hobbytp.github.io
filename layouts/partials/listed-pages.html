@@ -1,0 +1,2 @@
+{{- $untitled := where . "Title" "" -}}
+{{- return (complement (where $untitled "WordCount" 0) .) -}}

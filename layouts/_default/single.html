@@ -13,12 +13,14 @@
   <header class="post-header editorial-hero">
     <div class="editorial-kicker">
       <span>{{ $sectionLabel | humanize | upper }}</span>
+      {{- if not .Date.IsZero }}
       <span aria-hidden="true">/</span>
       <span>{{ .Date.Format "2006" }}</span>
+      {{- end }}
     </div>
 
     <h1 class="post-title entry-hint-parent">
-      {{ .Title }}
+      {{ partial "page-title.html" . }}
       {{- if .Draft }}
       <span class="entry-hint" title="Draft">DRAFT</span>
       {{- end }}
@@ -38,7 +40,7 @@
     {{- end }}
   </header>
 
-  {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
+  {{- $isHidden := or (.Param "cover.hiddenInSingle" | default (.Param "cover.hidden")) (not (partial "page-cover.html" .)) }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
 
   <div class="editorial-reading-grid{{ if not $hasToc }} editorial-reading-grid--solo{{ end }}">

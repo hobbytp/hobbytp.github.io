@@ -1,21 +1,9 @@
 [[main]]
 name = "Home"
 url = "/"
-icon = "home"
-weight = 1
-
-[[main]]
-name = "Posts"
 weight = 1
 [main.params]
 icon = "home"
-
-[[main]]
-name = "📝 Posts"
-url = "/posts/"
-weight = 2
-[main.params]
-icon = "edit"
 
 [[main]]
 name = "🏷️ Categories"
@@ -25,22 +13,8 @@ weight = 3
 icon = "category"
 
 [[main]]
-name = "📦 Products"
-url = "/categories/products/"
-weight = 4
-[main.params]
-icon = "package"
-
-[[main]]
 name = "🔍 Search"
 url = "/search/"
 weight = 6
 [main.params]
 icon = "search"
-
-[[main]]
-name = "About"
-url = "/about"
-weight = 17
-[main.params]
-icon = "info"

@@ -1,38 +1,42 @@
 {{- $u := urls.Parse .Destination -}}
 {{- $src := $u.String -}}
 {{- $fullSrc := $src -}}
-{{- $isLocal := false -}}
 
 {{- /* Check if it's a local resource to optimize */ -}}
-{{- if not $u.IsAbs -}}
+{{- if not (or $u.IsAbs $u.Host) -}}
 {{- /* Strip starting ./ or / for resource lookup */ -}}
 {{- $path := strings.TrimPrefix "./" $u.Path }}
 {{- $path := strings.TrimPrefix "/" $path }}
+{{- $suffix := replaceRE `^[^?#]+` "" $src -}}
 
 {{- /* Try to find the resource in page bundle or assets */ -}}
 {{- with or (.Page.Resources.Get $path) (resources.Get $path) -}}
-{{- $isLocal = true -}}
-{{- /* Resize to a reasonable max width for the page flow, e.g., 1200px */ -}}
-{{- /* We use fit to ensure we don't upscale small images */ -}}
-{{- $thumb := .Resize "1200x" -}}
-{{- $src = $thumb.RelPermalink -}}
-{{- $fullSrc = .RelPermalink -}}
+{{- $fullSrc = printf "%s%s" .RelPermalink $suffix -}}
+{{- $src = $fullSrc -}}
+{{- if and (in (slice "bmp" "gif" "jpeg" "png" "tiff" "webp") .MediaType.SubType) (gt .Width 1200) -}}
+{{- $src = printf "%s%s" (.Resize "1200x").RelPermalink $suffix -}}
+{{- end -}}
+{{- else -}}
+{{- if and .Page.File (not (hasPrefix $u.Path "/")) -}}
+{{- /* Files beside a standalone Markdown file are published beside its pretty URL. */ -}}
+{{- $sibling := path.Join .Page.File.Dir $path -}}
+{{- if fileExists (path.Join "content" site.Language.Lang $sibling) -}}
+{{- $src = printf "%s%s" ($sibling | relLangURL) $suffix -}}
+{{- else if fileExists (path.Join "static" $path) -}}
+{{- $src = printf "%s%s" ($path | relURL) $suffix -}}
+{{- else -}}
+{{- $src = "" -}}
+{{- end -}}
+{{- $fullSrc = $src -}}
+{{- end -}}
 {{- end -}}
 {{- end -}}
 
-{{- if not $isLocal -}}
-{{- /* For remote images, we can't resize, but we can still use lightbox */ -}}
-{{- with $u.RawQuery -}}
-{{- $src = printf "%s?%s" $src . -}}
-{{- $fullSrc = $src -}}
-{{- end -}}
-{{- with $u.Fragment -}}
-{{- $src = printf "%s#%s" $src . -}}
-{{- $fullSrc = $src -}}
-{{- end -}}
-{{- end -}}
-
+{{- if $src -}}
 {{- $attributes := merge .Attributes (dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading"
 "lazy" "class" "lightbox-image" "data-full-src" $fullSrc) -}}
 <img {{- range $k, $v :=$attributes -}} {{- if $v -}} {{- printf " %s=%q" $k $v | safeHTMLAttr -}} {{- end -}} {{- end
   -}}>
+{{- else -}}
+{{- .PlainText -}}
+{{- end -}}

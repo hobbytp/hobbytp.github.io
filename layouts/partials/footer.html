@@ -20,12 +20,12 @@
         function applyTheme(newTheme) {
             const html = document.querySelector("html");
             html.dataset.theme = newTheme;
-            localStorage.setItem("pref-theme", newTheme);
-            syncSidebarThemeButtons(newTheme);
-
-            if (window.initOrUpdateMermaid) {
-                window.initOrUpdateMermaid(newTheme);
+            try {
+                localStorage.setItem("pref-theme", newTheme);
+            } catch {
+                // The current page can still change theme when storage is blocked.
             }
+            syncSidebarThemeButtons(newTheme);
         }
 
         function toggleTheme() {

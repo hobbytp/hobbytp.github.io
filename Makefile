@@ -144,7 +144,7 @@ update-theme:
 # 验证架构完整性
 validate-architecture:
 	@echo "🔍 验证Hugo架构完整性..."
-	@./scripts/validate-architecture.sh
+	@bash scripts/validate-architecture.sh
 
 # 启动新的开发会话（清理后启动）
 fresh: clean dev

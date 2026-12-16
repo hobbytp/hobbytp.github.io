@@ -1,15 +1,16 @@
 {{- $index := slice -}}
-{{- range .Site.RegularPages -}}
-  {{- $page := dict "title" .Title -}}
+{{- range partial "listed-pages.html" .Site.RegularPages -}}
+  {{- $title := partial "page-title.html" . -}}
+  {{- $page := dict "title" $title -}}
   {{- $page = merge $page (dict "permalink" .Permalink) -}}
-  {{- $page = merge $page (dict "date" (.Date.Format "2006-01-02")) -}}
-  {{- $page = merge $page (dict "lastModified" (.Lastmod.Format "2006-01-02")) -}}
+  {{- $page = merge $page (dict "date" (cond .Date.IsZero "" (.Date.Format "2006-01-02"))) -}}
+  {{- $page = merge $page (dict "lastModified" (cond .Lastmod.IsZero "" (.Lastmod.Format "2006-01-02"))) -}}
 
   {{- /* 描述信息 */ -}}
   {{- with .Description -}}
     {{- $page = merge $page (dict "description" .) -}}
   {{- else -}}
-    {{- $summary := .Summary | plainify | truncate 200 -}}
+    {{- $summary := partial "page-summary.html" . | plainify | truncate 200 -}}
     {{- $page = merge $page (dict "description" $summary) -}}
   {{- end -}}
 
@@ -43,14 +44,14 @@
   {{- $page = merge $page (dict "weight" $weight) -}}
 
   {{- /* 主要内容用于搜索 */ -}}
-  {{- $searchContent := printf "%s %s" .Title (.Plain | htmlUnescape) -}}
+  {{- $searchContent := printf "%s %s" $title (.Plain | htmlUnescape) -}}
   {{- with .Description -}}
     {{- $searchContent = printf "%s %s" $searchContent . -}}
   {{- end -}}
   {{- $page = merge $page (dict "content" $searchContent) -}}
 
   {{- /* 关键词提取（从标题、描述、标签中提取） */ -}}
-  {{- $keywords := slice .Title -}}
+  {{- $keywords := slice $title -}}
   {{- with .Description -}}
     {{- $keywords = $keywords | append . -}}
   {{- end -}}

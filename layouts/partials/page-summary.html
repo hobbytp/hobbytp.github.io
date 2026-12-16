@@ -1,0 +1,5 @@
+{{- $summary := .Summary -}}
+{{- if and .File (eq .File.Ext "html") -}}
+  {{- $summary = $summary | replaceRE `(?is)^.*?<body\b[^>]*>` "" | plainify | truncate 200 -}}
+{{- end -}}
+{{- return $summary -}}

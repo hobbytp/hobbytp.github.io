@@ -1,0 +1,2 @@
+scripts/setup_git_hooks.sh text eol=lf
+scripts/validate-architecture.sh text eol=lf

@@ -6,9 +6,9 @@ tags: ["Opensource", "FastVLM-WebGPU", "apple", "VLM"]
 categories: ["large_models"]
 description: "本文介绍了苹果公司开源的FastVLM-WebGPU模型，并对其技术原理、主要贡献、论文方法、评估结果和局限性进行了详细解读。"
 
-ai_cover: "static/images/generated-covers/f790eb466d80c333d1754d1a363a3c83.webp"
+ai_cover: "/images/generated-covers/f790eb466d80c333d1754d1a363a3c83.webp"
 cover:
-  image: "static/images/generated-covers/f790eb466d80c333d1754d1a363a3c83.webp"
+  image: "/images/generated-covers/f790eb466d80c333d1754d1a363a3c83.webp"
   alt: "FastVLM-WebGPU 技术报告解读"
   ai_generated: true
 wordCount: 2488
