@@ -4017,6 +4017,136 @@
         "Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop",
         "Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`"
       ]
+    },
+    "stablyai/orca@v1.4.311": {
+      "tag": "v1.4.311",
+      "highlights": [
+        "Codex chats can switch to your other account on their own when they hit a usage limit",
+        "Smoother terminals that stay light on CPU",
+        "Switching a bot's agent keeps its Home Chat and becomes the bot's new default",
+        "🪟 **Drag out to a new window:** Drag a tab, workspace, project or bot past the window edge to open it in its own window. Drag it back to return it."
+      ]
+    },
+    "esengine/estella@v0.135.0": {
+      "tag": "v0.135.0",
+      "highlights": [
+        "**Materials with sheen reuse the base layer’s indirect lighting.** The surface shader now sa"
+      ]
+    },
+    "pbakaus/impeccable@ext-v1.5.5": {
+      "tag": "ext-v1.5.5",
+      "highlights": [
+        "- No unnecessary background checks when idle. The extension no longer repeats background session checks on startup or on a timer when no session is active, and "
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612160948": {
+      "tag": "gui-v1.0.202612160948",
+      "highlights": [
+        "**Version:** `1.0.202612160948` (build `202612160948`)",
+        "**File:** `NxNative-1.0.202612160948.dmg`",
+        "**SHA-256:** `17a36b64a47c19002d77aebd2c79433cebea66ca13402b2817262ef8d287666b`"
+      ]
+    },
+    "dmtrkovalenko/fframes@v1.5.0": {
+      "tag": "v1.5.0",
+      "highlights": [
+        "fix(docs): use the F shortcut in skill caption checks",
+        "fix(media): cache embedded audio as one file with its channel count",
+        "fix(docs): point Windows setup to the month-end FFmpeg 9.0 archive",
+        "feat(examples): add the Ripple koi animation"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.27": {
+      "tag": "v2.100.27",
+      "highlights": [
+        "Memory trace relay, Codex header parity, Daybreak 403 stop, and WebSocket cancel",
+        "Ultra Fast entitlement version, plan-type parity and allowlist surface",
+        "Recover Astra Persistent from the signed macOS app CLI (carry #9696)",
+        "Keep reset credit confirmations on the selected server"
+      ]
+    },
+    "twigpine/openclaude@v0.39.0": {
+      "tag": "v0.39.0",
+      "highlights": [
+        "**claude:** add Fable 5.2 to the first-party catalog ([8838e04](",
+        "**claude:** add Haiku 5.5 to the first-party catalog ([b726ad9](",
+        "**claude:** let first-party users select Claude 5 and 5.5 ([39edefa](",
+        "**config:** accept custom message-count compaction thresholds ([#2625]( ([bd27cfb]("
+      ]
+    },
+    "knowifylab/understand-anything@v2.10.1": {
+      "tag": "v2.10.1",
+      "highlights": [
+        "**Export:** PNG and SVG images show layer names and descriptions, file details and complexity, laid out as on screen.",
+        "**Filters:** turning node types on or off, switching between file and class view, or changing the persona recenters the graph.",
+        "**Welcome tour:** the steps describe the current interface, in all seven languages.",
+        "**Open code** in a published graph opens the file in its GitHub repository."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.81": {
+      "tag": "v6.19.81",
+      "highlights": [
+        "patch: Record the selected API key number on provider attempts"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.13": {
+      "tag": "v2026.12.13",
+      "highlights": [
+        "Custom log redaction patterns now work alongside built-in credential masking instead of replacing it (#218066; related #218030) Thanks @anmol0b and @jesse-merhi.",
+        "Main-session reminders keep going to the owner even after another allowed sender starts a direct chat  Thanks @obviyus.",
+        "Delivery checks can retry without sending the same reply twice  Thanks @etzelm.",
+        "Doctor backs up PostgreSQL session data before repairing legacy entries (#217542; related #217433) Thanks @SunnyShu0925 and @kolezka."
+      ]
+    },
+    "openai/codex@rust-v0.178.0": {
+      "tag": "rust-v0.178.0",
+      "highlights": [
+        "Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex.",
+        "`/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)",
+        "`codex exec --json` reports previously missing tool calls, hook prompts, and subagent activity. It also labels warnings so scripts can distinguish them from errors.",
+        "`codex exec` waits for an active goal’s follow-up turns before returning the final answer."
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.11": {
+      "tag": "@upstash/context7-mcp@4.9.11",
+      "highlights": [
+        "Patch Changes - 770b7bc: Remove antigravity/alwaysLoad from tool _meta. When Antigravity's prompt budget is tight it evicts alwaysLoad tools from both Eager: an"
+      ]
+    },
+    "github/spec-kit@v1.5.1": {
+      "tag": "v1.5.1",
+      "highlights": [
+        "chore: bump version to 1.5.1",
+        "Update Architecture Governance preset to v0.6.6",
+        "fix(workflows): preserve bracketed step IDs in status",
+        "fix(extensions): link the git extension README by URL in the github extension README"
+      ]
+    },
+    "langchain-ai/langgraph@cli==0.5.2": {
+      "tag": "cli==0.5.2",
+      "highlights": [
+        "release(cli): 0.5.2",
+        "fix(cli): patch minimatch in JavaScript examples",
+        "chore(cli): add deprecation warning for`langgraph up` and billing notice"
+      ]
+    },
+    "anthropics/claude-code@v2.1.348": {
+      "tag": "v2.1.348",
+      "highlights": [
+        "Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
+        "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
+        "Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting",
+        "Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text output in a terminal)"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.74.0": {
+      "tag": "v0.74.0",
+      "highlights": [
+        "fix(core): add a time limit to web search and stop retries on abort",
+        "refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime",
+        "chore(deps): update workspace dependencies and sandbox runtime pins",
+        "chore(gcp): tag superseded sandbox images with update-available lifecycle tags"
+      ]
     }
   }
 }
