@@ -4147,6 +4147,95 @@
         "chore(deps): update workspace dependencies and sandbox runtime pins",
         "chore(gcp): tag superseded sandbox images with update-available lifecycle tags"
       ]
+    },
+    "stablyai/orca@v1.4.312": {
+      "tag": "v1.4.312",
+      "highlights": [
+        "Type /usage in a Claude or Antigravity chat to see its account and remaining quota",
+        "Browse plugins in a new marketplace view, with Popular, Top themes and New this week",
+        "Cross-machine folder workspaces now work: link one folder project to folders on several machines",
+        "🧩 **A new plugin marketplace view:** See Popular tools, Top themes and New this week at a glance, then browse every catalog in one list sorted by installs, newest or name."
+      ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.4.4": {
+      "tag": "v1.4.4",
+      "highlights": [
+        "**OKF v0.3 Verification Invalidation & `%20` Stale-Synthesis Detection (`scripts/okf.py`, `scripts/vault_correct.py`, `scripts/vault_lint.py`, `skills/vault-correct/SKILL.md`)**:"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.54": {
+      "tag": "engine-v0.1.54",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.54). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "openai/codex-security@npm-v0.14.1": {
+      "tag": "npm-v0.14.1",
+      "highlights": [
+        "feat(cli): export dependency alerts as SARIF with cs dependency alerts",
+        "fix(scan): accept prepared worktrees in hosted repository and path scans"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612170148": {
+      "tag": "gui-v1.0.202612170148",
+      "highlights": [
+        "**Version:** `1.0.202612170148` (build `202612170148`)",
+        "**File:** `NxNative-1.0.202612170148.dmg`",
+        "**SHA-256:** `4373a4a26d289020dc7f3dea224adf2988180926973b23d85cab4cfff5c52068`"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.26": {
+      "tag": "v0.1.26",
+      "highlights": [
+        "The deployment recipe's `compose.yaml` passes `GRAPHICLE_DATABASE_URL`",
+        "Python SDK: `LocalServer` checks `port`, `startup_timeout`, `stop_timeout`,",
+        "Memory: in structured documents an inline span written with three",
+        "A read-only `sync` or `sync --quiet` no longer creates a freshness lock"
+      ]
+    },
+    "glanderness/beeftv@v2.11.2": {
+      "tag": "v2.11.2",
+      "highlights": [
+        "- 3D 导演片场连贯多镜导出上限解锁至 45 秒（947）：将 3D 导演片场单镜与多镜连贯导出总时长上限从 15 秒提升至 45 秒（全面适配 HappyWan 等长镜旗舰视频模型），同步放宽导出接口、Agent 桥接与本地 CLI 渲染超时，修正离屏长渲染时钟漂移与 FFmpeg 转码时长上限及超时，并更新内置 "
+      ]
+    },
+    "nvlabs/sol-pi@voxt-fast-v0.3.0": {
+      "tag": "voxt-fast-v0.3.0",
+      "highlights": [
+        "Download `Voxt-Fast.dmg`, open it and drag `Voxt Fast` onto *Applications*.",
+        "The app is not notarized by Apple. Clear the quarantine flag once before the first launch:",
+        "Open it and allow Microphone and Accessibility access when asked."
+      ]
+    },
+    "getzep/graphiti@v1.0.0": {
+      "tag": "v1.0.0",
+      "highlights": [
+        "Graphiti 1.0.0 Graphiti 1.0.0 establishes a stable public API for building and querying temporal knowledge graphs. It uses one search method and puts node and e"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.13": {
+      "tag": "@upstash/context7-mcp@4.9.13",
+      "highlights": [
+        "902ba20: Report successful tool listings and the known tools they contain in Prometheus.",
+        "699edbf: Use `view: \"sites\"` on experimental `analyze-impact` to inspect individual calls. Set `include_targets: true` on `search-code` to follow graph links from lexical results.",
+        "c224571: Attribute MCP requests on /mcp/oauth to the OAuth route in telemetry.",
+        "5b93b67: Validate find-symbol options and let agents select a reference target independently of the files they search."
+      ]
+    },
+    "langchain-ai/langgraph@1.3.4": {
+      "tag": "1.3.4",
+      "highlights": [
+        "release(langgraph): 1.3.4",
+        "release(checkpoint): 4.4.1",
+        "feat(langgraph): deprecate `step_timeout` on `invoke()` and `stream()`",
+        "release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3"
+      ]
+    },
+    "anthropics/claude-code@v2.1.351": {
+      "tag": "v2.1.351",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ]
     }
   }
 }
