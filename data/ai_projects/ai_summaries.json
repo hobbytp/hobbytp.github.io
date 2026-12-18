@@ -4236,6 +4236,141 @@
       "highlights": [
         "Bug fixes and reliability improvements"
       ]
+    },
+    "zseven-w/craft-flow@v0.5.3": {
+      "tag": "v0.5.3",
+      "highlights": [
+        "已使用 Mac 0.5.0 至 0.5.2 正式版 的用户可在「设置 → 检查更新」中升级。先保存工程，等生成和导入完成。只需重启 Craft Flow 的 **studio** 服务，重新打开面板，确认版本为 0.5.3。",
+        "在 Chrome 繁体中文界面打开已有的 Flow 项目，输入框留空。分别查看一张图片和一段视频的报价，核对模型、画幅比例及所需点数。到报价为止，无需确认生成。",
+        "如果仍出现错误，请在 [#11]( 留下系统、Chrome 版本、出错步骤和控件文字。请隐去账号和项目地址。"
+      ]
+    },
+    "stablyai/orca@v1.4.313": {
+      "tag": "v1.4.313",
+      "highlights": [
+        "When a terminal hits its usage limit, only that terminal moves to your next saved account",
+        "Orca opens faster and uses much less memory while idle",
+        "Settings is grouped into Agents, Connections, Workspace and App",
+        "🖥️ **Remote servers and SSH:** Update SSH-managed servers right from the Update remote Orca servers dialog, and connect wit"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612180119": {
+      "tag": "gui-v1.0.202612180119",
+      "highlights": [
+        "**Version:** `1.0.202612180119` (build `202612180119`)",
+        "**File:** `NxNative-1.0.202612180119.dmg`",
+        "**SHA-256:** `5ac4bbea32271dccb24ecd26f46a95a306831bd800b9fe8e6956ed9cc113ad79`"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.28": {
+      "tag": "v2.100.28",
+      "highlights": [
+        "SSH-free ephemeral links with instance generations and leases (link.ephemeral/1)",
+        "Support M4 in both native Coding Plan presets",
+        "Image cap and image_url.detail opt-out for any Chat provider",
+        "Retry an overflowing routed compaction once on its own route"
+      ]
+    },
+    "michael-denyer/pstack-claude@v1.0.0": {
+      "tag": "v1.0.0",
+      "highlights": [
+        "This release sets the version to 1.0.0. No skill, agent or installer behavior changed since 0.9.188: the changes since then are to CI and the test setup."
+      ]
+    },
+    "agricidaniel/claude-obsidian@v3.1.1": {
+      "tag": "v3.1.1",
+      "highlights": [
+        "Patch release for one lint performance fix. Lint no longer slows down quadratically on one very long line of repeated list or quote markers. Parsing is now line"
+      ]
+    },
+    "yc-software/qm@desktop-v0.1.16": {
+      "tag": "desktop-v0.1.16",
+      "highlights": [
+        "The Install QM disk image opens as a small window with the installer over the welcome screen's painting, and the installer's own window wraps its text (5033)."
+      ]
+    },
+    "knowifylab/understand-anything@v2.10.6": {
+      "tag": "v2.10.6",
+      "highlights": [
+        "**Chinese, Japanese and Korean queries** are segmented and find matching nodes.",
+        "**`/understand-explain`** accepts an exact ID, a unique name, a path or `file:function`. An ambiguous name returns ranked candidates.",
+        "**Dashboard search** follows the graph you are viewing and opens domain, flow and step results in place.",
+        "**MCP tools** can query domain graphs, also in projects without a structural graph."
+      ]
+    },
+    "garrytan/gbrain@v0.60.853.0": {
+      "tag": "v0.60.853.0",
+      "highlights": [
+        "Stable release v0.60.853.0: every change since the previous stable release, v0.60.851.0, newest first. What changed since v0.60.851.0: 1 change. Plus 1 fix and "
+      ]
+    },
+    "openclaw/openclaw@v2026.12.14": {
+      "tag": "v2026.12.14",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anomalyco/opencode@v2.6.3": {
+      "tag": "v2.6.3",
+      "highlights": [
+        "**Web UI auth and crash fixes**: Send same-origin credentials for reverse-proxy auth, guard startup Wasm warm-up, and fix a Firefox subagent crash. ([#72181]( [#72165]( [#72160](",
+        "**Wayland and Linux browser fixes**: Remember Wayland window size, maximized, and fullscreen state, and start the browser engine under `umask 0002`. ([#72136]( [#72201](",
+        "**macOS accents and custom themes**: Restore the macOS press-and-hold accent picker and load custom desktop theme JSON files from config folders. ([#72227]( [#72167](",
+        "**MCP Apps restored**: Re-enable experimental **MCP Apps** support in Desktop. ([#72076]("
+      ]
+    },
+    "openai/codex@rust-v0.179.0": {
+      "tag": "rust-v0.179.0",
+      "highlights": [
+        "Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft.",
+        "Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)",
+        "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)",
+        "Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)"
+      ]
+    },
+    "getzep/graphiti@v1.0.1": {
+      "tag": "v1.0.1",
+      "highlights": [
+        "Graphiti 1.0.1 Graphiti 1.0.1 establishes a stable public API for building and querying temporal knowledge graphs. It uses one search method and puts node and e"
+      ]
+    },
+    "microsoft/playwright-mcp@v0.0.88": {
+      "tag": "v0.0.88",
+      "highlights": [
+        "✨ Highlights This patch focuses on session isolation and reliability. There are no new MCP tools or options. 🐛 Fixes - fix(mcp): preserve isolated context durin"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.14": {
+      "tag": "@upstash/context7-mcp@4.9.14",
+      "highlights": [
+        "42c2d12: Measure MCP code request latency with finer Prometheus buckets between 50 ms and 2.5 seconds.",
+        "c2b859d: Guide agents to the right tool for each question when the full experimental catalog is enabled."
+      ]
+    },
+    "chromedevtools/chrome-devtools-mcp@chrome-devtools-mcp-v1.17.0": {
+      "tag": "chrome-devtools-mcp-v1.17.0",
+      "highlights": [
+        "add `performance_analyze_custom_track` tool ([823d5ba](",
+        "support recording the browser window in `screencast_start` ([f26094c](",
+        "forward MCP abort signal to WebMCP tool execution ([4cea5dd](",
+        "validate third-party developer tool schemas against draft-07 using ajv 8 ([aa1a45e]( [039df1d]("
+      ]
+    },
+    "anthropics/claude-code@v2.1.352": {
+      "tag": "v2.1.352",
+      "highlights": [
+        "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
+        "Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options",
+        "Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories",
+        "Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports"
+      ]
+    },
+    "google-gemini/gemini-cli@v0.74.1": {
+      "tag": "v0.74.1",
+      "highlights": [
+        "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1"
+      ]
     }
   }
 }
