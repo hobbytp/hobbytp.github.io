@@ -767,10 +767,18 @@
         padding: 0.5rem;
         border: 1px solid var(--border);
         border-radius: 6px;
-        background: var(--background);
-        color: var(--text);
         font-size: 0.9rem;
         min-width: 120px;
+    }
+
+    .filter-group select,
+    .filter-group option {
+        background-color: var(--entry);
+        color: var(--color-text);
+    }
+
+    [data-theme="dark"] .filter-group select {
+        color-scheme: dark;
     }
 
     /* 搜索结果区域 */
@@ -807,6 +815,15 @@
 
     #clearSearch:hover {
         background: var(--primary-hover, var(--primary));
+    }
+
+    [data-theme="dark"] #clearSearch {
+        background: var(--color-primary-50);
+        color: var(--primary);
+    }
+
+    [data-theme="dark"] #clearSearch:hover {
+        background: var(--color-primary-100);
     }
 
     .search-results-container {
