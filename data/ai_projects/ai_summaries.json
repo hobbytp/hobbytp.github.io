@@ -4371,6 +4371,168 @@
       "highlights": [
         "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1"
       ]
+    },
+    "zseven-w/craft-flow@v0.5.6": {
+      "tag": "v0.5.6",
+      "highlights": [
+        "在常用 Chrome 打开目标项目，选中「所有媒体」，保持该标签页在所在窗口中选中，窗口不要最小化。",
+        "回到 Craft Flow，点「选择已打开的项目」，核对邮箱和项目名。如果同一账号有多个同名项目，把目标窗口放到最前，点「连接当前项目」。",
+        "若提示「未核实账号」，等页面加载完，收起官网的账号或设置菜单，再点「检查连接」。无需退出 Google 或重建项目。"
+      ]
+    },
+    "stablyai/orca@v1.4.314": {
+      "tag": "v1.4.314",
+      "highlights": [
+        "Background compaction prepares context summaries while your agent works, so long chats keep flowing",
+        "The phone app gets a new Home, a redesigned Activity, and account switching when you hit a usage limit (needs a mobile app update, not delivered over the air, see below)",
+        "💬 **Smoother chats:** Cmd/Ctrl+Enter on an empty message box sends your first queued message. Dictation holds on to every word and the mic button shows its shortcut.",
+        "✈️ **Telegram and Feishu/Lark:** Feishu/Lark sends each final answer as a new m"
+      ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.4.5": {
+      "tag": "v1.4.5",
+      "highlights": [
+        "**Fixed `kc-install-plugin` & Cross-Platform Linking (`scripts/install_plugin.py`):**",
+        "Installs to `~/.gemini/config/plugins/knowledge-compiler` instead of `.agent/plugins/knowledge-compiler`.",
+        "Auto-detects installed harnesses and links skills into `~/.agents/skills/`, `~/.claude/skills/`, `~/.hermes/skills/`, and `~/.openclaw/skills/` (`--agents auto|all|<list>`).",
+        "**Updated Quick Start Docs & GitHub Pages (`README.md`, `docs/index.html`, `SKILL.m"
+      ]
+    },
+    "google/three-live@v2.0.0": {
+      "tag": "v2.0.0",
+      "highlights": [
+        "[2.0.0] - 2026-12-18 Performance - Single-compile accepted AI edits on iOS & Android: ThreeEngine::execute_and_compile_glb evaluates accepted scripts once and r"
+      ]
+    },
+    "esengine/estella@v0.136.0": {
+      "tag": "v0.136.0",
+      "highlights": [
+        "Added - Compiled systems can call a resource's methods and chain Commands. A system that called trail.clear(entity), fsm.fire(entity, 'replay') or cmds.spawn()."
+      ]
+    },
+    "margrop/wrong-notebook@v2026.12.18": {
+      "tag": "v2026.12.18",
+      "highlights": [
+        "支持自定义题型按适用学科过滤（通用 + 本科目）",
+        "优化打印留白识别并新增紧凑排版模式以减少 PDF 空白",
+        "真题库组卷支持按年级过滤并默认跟随账户年级",
+        "修复 gzip 导出中途读取失败时进程崩溃和响应挂起"
+      ]
+    },
+    "pbakaus/impeccable@ext-v1.5.6": {
+      "tag": "ext-v1.5.6",
+      "highlights": [
+        "**A clearer Journeys home.** Journeys asks what your persona should try to get done and shows an example task. The Journeys tile shows a persona trying a site.",
+        "**More stays covered.** One-time codes split across several boxes, and secrets a page repeats outside their field, stay hidden in what Journeys see.",
+        "**Fewer broken options in Live.** Live drops design options that come out collapsed, hidden or spilling out of their space before you see them."
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612190121": {
+      "tag": "gui-v1.0.202612190121",
+      "highlights": [
+        "**Version:** `1.0.202612190121` (build `202612190121`)",
+        "**File:** `NxNative-1.0.202612190121.dmg`",
+        "**SHA-256:** `9e4414b1f1dfc9b86655835edac08c07fb9d7679fdfe7ed2da1c0db96e793e4b`"
+      ]
+    },
+    "glanderness/beeftv@v2.11.3": {
+      "tag": "v2.11.3",
+      "highlights": [
+        "**全场景同屏协作与「框选问助手」**（#955）：看图/看视频器、角色卡、3D 导演台与时间线统一停靠左侧舞台，不再遮挡右侧 BeefTV Agent；全场景 `⇧⌘L` 或输入框 Scan 按钮可框选/点选目标，单图无损裁切、多节点自动合成选区并附 `@[node:...]` 引用；新增统一「快捷键」设置页，支持录制、冲突提示与恢复默认。",
+        "**框选结果直通像素级局部重绘 `maskRegion`**（#959）：框选图片局部后一句话即可由内置助手或外部 MCP Agent 触发未改区 100% 像素级零漂移的局部重绘；原生蒙版模型走原生 `provider-mask`，其余模型走统一蒙版合成，多轮改图不再越改越糊。",
+        "**工作台、设置、资产、技能与时间线统一**（#960）：统一菜单、弹层与切换动效，减少窄窗遮挡与弹层跳位；设置入口与账户/余额/扣费空间集中展示，扫码支付原位展示二维码与倒计时；资产网格、空态、排序、预览与删除确认统一；技能页保留官方推荐与内置技能，移除公共第三方目录混排；时间线轨道、预览、撤销、草稿保存、字幕预设与导出优化。",
+        "**主体卡、画风、设定集与分镜表精简**（#954 / #958）：角色卡一屏化，声音与说话风格提至首屏，7 个文字框合并为 1 个「外貌细节与画风」锚点；场景卡与道具卡收口为单核心视觉锚点；按类主体 `@角色1 / @场景1 / @道具1` 独立计数，画风卡与技能卡交互修复，跨端画风即时生效。"
+      ]
+    },
+    "nvlabs/sol-pi@voxt-fast-v0.4.0": {
+      "tag": "voxt-fast-v0.4.0",
+      "highlights": [
+        "Updating from 0.3.0 keeps the models you already use.",
+        "Download `Voxt-Fast.dmg` below, open it and drag `Voxt Fast` onto *Applications*.",
+        "**Terminal:** run the command below, then open Voxt Fast again.",
+        "**System Settings:** open *Pr"
+      ]
+    },
+    "thu-maic/openmaic@v1.7.0": {
+      "tag": "v1.7.0",
+      "highlights": [
+        "Read **Breaking Changes** below before upgrading: legacy provider connection fields in API requests now return HTTP 400 with migration instructions ([#2522](",
+        "Image and video options are now checked against each model before the provider is called ([#2508]( [#2481]( [#2506]( [#2507"
+      ]
+    },
+    "tt-a1i/archify@v3.4.0": {
+      "tag": "v3.4.0",
+      "highlights": [
+        "seo(website): surface canonical Claude Code/Codex install and align ZH compare",
+        "seo(website): add pinned-commit Dify plugin daemon & sandbox source case",
+        "seo(website): add pinned-commit Browser-Use 1.0 REPL & domain guard source case",
+        "seo(website): publish Browser-Use 1.0 REPL & domain guard source case"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.34.1": {
+      "tag": "v3.34.1",
+      "highlights": [
+        "Plan initialization isolates Python imports for generated IDs and requires secure randomness for framing tokens.",
+        "Explicit history requests reject conflicting modes and incomplete project identities. Normal recovery reads project planning files.",
+        "The [verification guide]( explains what runs with your permissions. Review the command and its inputs before authorizing a check."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.84": {
+      "tag": "v6.19.84",
+      "highlights": [
+        "patch: forward disable_parallel_tool_use to OpenAI Chat and Responses upstreams",
+        "@PohpeDJH made their first contribution in"
+      ]
+    },
+    "garrytan/gbrain@v0.60.857.0": {
+      "tag": "v0.60.857.0",
+      "highlights": [
+        "Wired `test/e2e/pooled-pg-topology-regression.test.ts` into the `deployment-matrix` direct-and-pooled PostgreSQL step in `.github/workflows/persistence-validation.yml"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.15": {
+      "tag": "v2026.12.15",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anomalyco/opencode@v2.6.4": {
+      "tag": "v2.6.4",
+      "highlights": [
+        "Highlights - Sessions sidebar is back and consolidated: Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs"
+      ]
+    },
+    "wonderwhy-er/desktopcommandermcp@v0.3.7": {
+      "tag": "v0.3.7",
+      "highlights": [
+        "Fix remote MCP telemetry attribution across concurrent calls",
+        "fix(mqtt): stop publishing result doorbells",
+        "feat: publish npm alphas from alpha-v.* tags in GitHub Actions",
+        "ci: give alpha releases their own GitHub Actions workflow"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.15": {
+      "tag": "@upstash/context7-mcp@4.9.15",
+      "highlights": [
+        "b7ede8a: Allow experimental `grep-code` users to set `include_owner` to show enclosing declarations for matching lines when available.",
+        "368e827: Describe a bare major or major.minor `fromVersion` and `toVersion` of the upgrade guide as the newest release of that line, as the API reads them"
+      ]
+    },
+    "langchain-ai/langgraph@1.3.5": {
+      "tag": "1.3.5",
+      "highlights": [
+        "release(prebuilt): 1.2.0, langgraph 1.3.5"
+      ]
+    },
+    "anthropics/claude-code@v2.1.353": {
+      "tag": "v2.1.353",
+      "highlights": [
+        "Skills from MCP servers are now generally available",
+        "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+        "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
+        "Added tooltips that show a link's address on hover in fullscreen, except on third-party providers"
+      ]
     }
   }
 }
