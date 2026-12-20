@@ -1,135 +1,5 @@
 [
   {
-    "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "title": "ukisai swift qwen4 35b a3b",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-    "title": "strata engine qwen4 35b a3b strata",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-    "title": "google may have paused its work with data labeling startup mercor",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-    "title": "ex openai and anthropic safety insiders turn to lawmakers to rein in former employers",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-    "title": "openai reportedly sees major revenue slowdown",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "title": "researchers derailed ai cyberattacks with video games",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "title": "openai s new water and power numbers are missing the big picture",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516721.html",
-    "title": "qwen svg离大谱 连声音都能coding了",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516713.html",
-    "title": "通用大模型之外 机器人还需 养成 物理直觉丨酷哇科技meet2027",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516705.html",
-    "title": "听懂 正在成为端侧智能的 第一瓶颈",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/516677.html",
-    "title": "京东这个personal agent 已经进化到替我尽孝了",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNdIBpAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNQ?oc=5",
-    "title": "google deepmind releases alphafold kinome 154m kinase predictions across 6 species",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHJucjBkWjZaU1JpSDN3dWNMR09XWnZiRUt1TUJWRkJVRTB4MWJpVEpYaG5BbmZzZ0RLSE5yb19LZVRxNVdUd2x2WE5OVF91UXJ2YkVoSVZUNXhYNWgzVmxKUVZ6TFJfY1YyU08wMlhxZDhzM2U5NXU1RjFIVUVITU92WVlRLUFCVEFvVXpVMEZCeGcwZlE?oc=5",
-    "title": "anthropic model 7 186 32 score r d risk uncertain",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUY5dkhfblFuSlMxdWlFbHo2Q01FYzlqWmoxLXo3Wkw0dmFsV05wSmliWXB2QmxMeXhITHZWS19Db3U1MEs4TnAtM2RmZzZsNWhTZGRncG9KblgwVFp3NzZfcGljeVdfMVNPSGRZdGpIVFdpOEtrVGlBYTUyWC16Wk1XRQ?oc=5",
-    "title": "openai releases proposed proof of the extended riemann hypothesis",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kbklqNlNOX0RsREFsSWhmN0wwLXpWWklqWEZZd214ZW9FZmozSXV3SWFYcnVCaE5YQnBxakZ0TTlyWnM4elJnTzR6eW5WT2dtZklkVHBVd1RMU0ZJRHA0Vjc3Vk9vX1ZDZjBsLTE3OA?oc=5",
-    "title": "gpt 6 3 astra openai s new model adds 24 hour mode",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83N0JCRmMyRGNOZkozUTdXaDctYmNBdHlPV3hzOW9Za0FWM2htRHpZMnVCVHdHZk1PMXVTWFJ1eW9EeVRmVDdWVWVLRHhPMUFSZ0xhWW94d0M2R01OM1lYamhoYjJ2djNpMXZHWDZoR1AxQQ?oc=5",
-    "title": "openai releases gpt 6 3 astra",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://github.com/tuct/alpstuga-esphome",
-    "title": "show hn fixing ikea s locked air monitor by writing to its sensor s i²c bus",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-    "title": "ai is about to bestow income inequality we ve never seen before",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://no-slop-ui.dev",
-    "title": "show hn no slop ui",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://arxiv.org/abs/2509.24372",
-    "title": "evolution strategies at scale llm fine tuning beyond reinforcement learning",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-    "title": "i asked my agent for a kubernetes cluster it built me buubernetes",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-    "title": "openai claims a proof of schanuel s conjecture pdf",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://cribbinsb.github.io/nanocodec",
-    "title": "i left ai agents running for 15 days to build a video codec",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://veeragoni.github.io/hackernews-powertools",
-    "title": "hacker news power tools",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://afonsopaiva.github.io/kanko",
-    "title": "local git hook for active code review help needed",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://github.com/Exploit-Garbage/Plumb",
-    "title": "plumb",
-    "date": "2026-12-13"
-  },
-  {
     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
     "title": "ai agent cracks hdmi s hdcp 2 x encryption with keys from 303 monitors",
     "date": "2026-12-14"
@@ -2148,5 +2018,150 @@
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
     "title": "thinkingmachines inkling 2 mini base",
     "date": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/Exploit-Garbage/Plumb",
+    "title": "plumb",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://github.com/slow-app07/presonus-notion-7",
+    "title": "presonus notion 7",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://github.com/51bodila/multi-model-cheat-codes",
+    "title": "multi model cheat codes",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://dumpclaude.com",
+    "title": "cancel claude and keep ai research open",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "title": "google releases an open source tool that reduces coding agent token usage",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "title": "british tax agency was hacked and never told 8 5m people their data was stolen",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "title": "unsloth muse glimmer 1 5 30b gguf",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "title": "atomicchat deepseek v4 1 flash 1214 uncensored gsq rco gguf",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+    "title": "fishaudio realtime1 mini thinker",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+    "title": "sandflow dust research v1 9b",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50954111",
+    "title": "formal verification for typescript",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+    "title": "faa whistleblower says ai rollout is leaving air traffic controllers confused and frustrated",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+    "title": "is anthropic restricting ai research for safety or to kneecap its competitors",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "title": "the year ai got better and the backlash got worse",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "title": "of course ai can t make gta vi",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "title": "our favorite installer things of 2026",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/518011.html",
+    "title": "清华数学系退学转码做3a 他带着1个亿逐梦游戏圈",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/518009.html",
+    "title": "绷 gpt 6 3 astra学会汽修了 听声就能修",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517999.html",
+    "title": "a社ceo也嘉豪 本可血洗ai圈但我忍住了 少赚数十亿美元",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517993.html",
+    "title": "ai正在推动生物工程走向可编程时代 分子之心张德强 meet2027",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517995.html",
+    "title": "菲尔兹奖得主上车ai一天连发3篇论文 陶哲轩用35页解释ai五页证明",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/517989.html",
+    "title": "刚刚 谷歌发布新一代gemini 为并行开发而生",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+    "title": "former employees say openai and anthropic prioritized winning over safety",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5",
+    "title": "openai releases model generated proof of bsd rank conjecture",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
+    "title": "openai launches skydive to let chatgpt control computers via live video",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+    "title": "anthropic launches claude conjectures biopharma s winners and losers and more",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JMFpHcEVXRVZXdzZmcUtNYllvcXQwM1I3ckUwdUMzbWxQcmhNVktHRFR3eFFZMEF3czhaQjJnQW12ckd4TUs3dkl4Wl9DN0F0bFBDdlpHQUlxeE8t?oc=5",
+    "title": "anthropic launches claude conjectures with 100 million in grants to advance ai driven scientific discovery",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VeG15ZnJqZHVJb2tQeF9SRndJUEFFR3BWVXZva2JGRXF0WUlicXN4QXJ4OHF4eVNpdld5RkRCM0tpTWptY3daYWJsaUEzMEloWWRLSVk0TjlRcE85a1hLbEtlU2ExX28yRVE?oc=5",
+    "title": "anthropic built a programming language to verify ai generated code but there s a catch",
+    "date": "2026-12-20"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWYzNWNJaE1OUmlNVXVGQVZSUnRvMWNhQnBTUmtSWGUtQWV2eDhEWktNMDFRYWQtMHFERFhHQVhvWjVJdi13VDduM0ltcHdobVpUYVk3WnFLRDE4RTBqOXpZNWJLbmRjWC1Idmw2LVhWRl9YTlJBbjZTcENaVUc4aUZZMkp4dm1YT1BuZmNLajBnQQ?oc=5",
+    "title": "anthropic unveils claude conjectures pledges up to 100m in lab grants",
+    "date": "2026-12-20"
   }
 ]
