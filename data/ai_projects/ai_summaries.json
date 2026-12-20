@@ -4533,6 +4533,81 @@
         "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
         "Added tooltips that show a link's address on hover in fullscreen, except on third-party providers"
       ]
+    },
+    "zseven-w/craft-flow@v0.5.7": {
+      "tag": "v0.5.7",
+      "highlights": [
+        "修复简体中文 Google Flow 项目连接 [下载 Mac 正式版](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.7/Craft-Flow-0.5.7-Mac.zip) · [SHA-256](https://github.com/ZS"
+      ]
+    },
+    "stablyai/orca@v1.4.315": {
+      "tag": "v1.4.315",
+      "highlights": [
+        "Mark up a paused video and send your notes straight to your agent",
+        "Send all your queued messages at once, even while your agent is working",
+        "Feishu/Lark bots now get forwarded messages and quoted replies in full",
+        "📁 **Bot Folders:** Organize your bots and group chats into folders. How to use them:"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612191820": {
+      "tag": "gui-v1.0.202612191820",
+      "highlights": [
+        "**Version:** `1.0.202612191820` (build `202612191820`)",
+        "**File:** `NxNative-1.0.202612191820.dmg`",
+        "**SHA-256:** `2b8589b6f5f2655aed77999c2c8bba14703f7041eb9ba102a5498750eb46b64c`"
+      ]
+    },
+    "glanderness/beeftv@v2.11.4": {
+      "tag": "v2.11.4",
+      "highlights": [
+        "- 修复项目画布中内置创作助手「继续处理」丢失参考素材、反复确认与生成前检查卡住的问题（979）：助手在同一会话的后续回合（包括中途断流后点击「继续处理」）会自动沿用此前上传或引用过的图片/视频素材，不再误判无权访问；项目画布也会正确识别当前画布节点正在使用的素材与资源，避免参考节点为空、反复确认或无法通过生成前检查。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.29": {
+      "tag": "v2.100.29",
+      "highlights": [
+        "Per-link Codex authless routing for ocx-child links (link.codex-routing/1)",
+        "Add sans-IO SSE decoder, frame buffer, turn state, and stream oracle",
+        "Add isolated M1-v1 ocx-host evaluation binary",
+        "Add isolated zero-trust native/ocx-acp crate"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.34.2": {
+      "tag": "v3.34.2",
+      "highlights": [
+        "Local history replay ends with the requested excerpts. The helper no longer directs the agent to run Git, update planning files or continue the task.",
+        "Metadata output explains that viewing excerpts requires a separate request.",
+        "Attestation changes require the owner's approval for the selected plan. Scheduling and cancellation use the host's supported controls and require authorization for the task or job.",
+        "[Shivansh Dwivedi (@shvuuuu)]( restored named-plan catch-up, corrected MastraCode transcript decoding and added cross-adapter tests in [#417]("
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.19.85": {
+      "tag": "v6.19.85",
+      "highlights": [
+        "patch: Enable Pyrefly’s all preset and block new type errors"
+      ]
+    },
+    "garrytan/gbrain@v0.60.865.0": {
+      "tag": "v0.60.865.0",
+      "highlights": [
+        "Preserved raw history reads whe"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.16": {
+      "tag": "v2026.12.16",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anomalyco/opencode@v2.6.5": {
+      "tag": "v2.6.5",
+      "highlights": [
+        "Made Gemini Helium the default Google AI plan model while retaining Hydrogen and the other supported models. ([#73058](",
+        "Continue model execution after an empty stop response instead of prematurely ending the session. ([#73539](",
+        "Made Code Mode `llm()` calls stateless so they no longer create temporary session history, while still recording usage against the parent session. ([#73209](",
+        "Publish the first streamed model delta immediately instead of waiting for another event. ([#72486]("
+      ]
     }
   }
 }
