@@ -1,18 +1,18 @@
 {
-  "week": "2026-W51",
-  "date": "2026-12-14",
-  "title": "AI 开源项目周报 (2026-W51)：orca、knowledge-compiler、three-live 等新锐项目入库与生态追踪",
-  "description": "汇总 2026-W51 周期内 @hobbytp GitHub Stars 最新收录的 AI 开源项目（orca、knowledge-compiler、three-live 等）、核心框架版本迭代要点与 CHAOSS 健康度追踪。",
-  "url": "/zh/projects/weekly/2026-w51/",
+  "week": "2026-W52",
+  "date": "2026-12-21",
+  "title": "AI 开源项目周报 (2026-W52)：lemo-opuscar、taste-skill、craft-flow 等新锐项目入库与生态追踪",
+  "description": "汇总 2026-W52 周期内 @hobbytp GitHub Stars 最新收录的 AI 开源项目（lemo-opuscar、taste-skill、craft-flow 等）、核心框架版本迭代要点与 CHAOSS 健康度追踪。",
+  "url": "/zh/projects/weekly/2026-w52/",
   "newly_starred_sample": [
-    "orca",
-    "knowledge-compiler",
-    "three-live",
-    "sculta"
+    "lemo-opuscar",
+    "taste-skill",
+    "craft-flow",
+    "orca"
   ],
   "release_sample": [
-    "orca v1.4.310",
-    "nxnative gui-v1.0.202612140953",
-    "opencodex v2.100.25"
+    "nxnative gui-v1.0.202612210123",
+    "BeefTV v3.0.1",
+    "wrong-notebook v2026.12.20"
   ]
 }

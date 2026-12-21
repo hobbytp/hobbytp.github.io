@@ -4608,6 +4608,89 @@
         "Made Code Mode `llm()` calls stateless so they no longer create temporary session history, while still recording usage against the parent session. ([#73209](",
         "Publish the first streamed model delta immediately instead of waiting for another event. ([#72486]("
       ]
+    },
+    "lemomo-ai/lemo-opuscar@v2.0.0": {
+      "tag": "v2.0.0",
+      "highlights": [
+        "**33 new styles, 99 in all**, in 15 categories sorted by what the picture looks like. Crayon World 3D was contributed by [@2nd1st](",
+        "**A new gallery** in [English]( and [Chinese]( a page for every style, with its demo film, stills and style prompt.",
+        "**Smoother setup.** One quick check before the agent's questions, sample libraries fetched together before a render, clearer errors.",
+        "Some demo films remade, bugs fixed, style prompts improved."
+      ]
+    },
+    "leonxlnx/taste-skill@v2.6.0": {
+      "tag": "v2.6.0",
+      "highlights": [
+        "**Writing.** The guide covers headings, navigation, buttons, forms and error messages. It comes with the design skill and works on its own as Taste Copywriting."
+      ]
+    },
+    "stablyai/orca@v1.4.316": {
+      "tag": "v1.4.316",
+      "highlights": [
+        "Pause over a link in your terminal to see what's behind it",
+        "Orca confirms what you did right where you clicked",
+        "See your GitHub label colors across Tasks, pickers and hover cards",
+        "🐧 **WSL reconnect:** On Windows, choosing Reconnect brings your WSL host back as soon as it's available again, so New bot and your WSL projects pick up right where they were."
+      ]
+    },
+    "google/three-live@v2.0.1": {
+      "tag": "v2.0.1",
+      "highlights": [
+        "[2.0.1] - 2026-12-20 Changed - Unified selected-meshes API & selectedNodeIndices (breaking cleanup prior to v2.0 announcement): Collapsed the singular selected-"
+      ]
+    },
+    "margrop/wrong-notebook@v2026.12.20": {
+      "tag": "v2026.12.20",
+      "highlights": [
+        "支持批量手动修改错题掌握状态（待复习/复习中/已掌握）",
+        "手机端开放与 PC 一致的全部录题入口并适配窄屏表单",
+        "优化自部署首次初始化引导与令牌粘贴入口",
+        "手机端录入页新增与相册平齐的弱化文件导入入口"
+      ]
+    },
+    "pbakaus/impeccable@loop-v0.3.2": {
+      "tag": "loop-v0.3.2",
+      "highlights": [
+        "**Loop is no longer labelled Beta.**",
+        "**Artifact cards** open at their final height instead of growing as they load. Hovering comment pins is smoother, and comments look and behave like the rest of Loop.",
+        "**Long cards** open at a comfortable width, and their full notes are shown.",
+        "**Cards in a conversation** show inline, and the shelf handle is easier to grab."
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612210123": {
+      "tag": "gui-v1.0.202612210123",
+      "highlights": [
+        "**Version:** `1.0.202612210123` (build `202612210123`)",
+        "**File:** `NxNative-1.0.202612210123.dmg`",
+        "**SHA-256:** `bf9763d3efc3d15b64ee876682b217baece5362a6ce218ab63b26f5ffa2f33a4`"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.27": {
+      "tag": "v0.1.27",
+      "highlights": [
+        "Memory: Rust imports resolve in more crate layouts: a crate below a",
+        "Python SDK: the numeric spellings of a loopback address, such as `127.1`,",
+        "Python SDK: `Tools.call` raises `TypeError` for `arguments` that are not a",
+        "`connect`, `setup` and `disconnect` refuse a JSON config with an unclosed"
+      ]
+    },
+    "glanderness/beeftv@v3.0.1": {
+      "tag": "v3.0.1",
+      "highlights": [
+        "**长图模型默认模式补齐与高级设置记忆修复**（#986）：修复可灵长图（Kling Long Image 4.0）在未手动切换模式时直接生成报参数错误的问题，提交前自动按模型目录声明补齐默认控制项；修复 MiniMax H3 调整提示词扩写模式后切走再切回被复位的问题。"
+      ]
+    },
+    "garrytan/gbrain@v0.60.871.0": {
+      "tag": "v0.60.871.0",
+      "highlights": [
+        "Local zero-mutation shadow observation for `memor"
+      ]
+    },
+    "anomalyco/opencode@v2.6.6": {
+      "tag": "v2.6.6",
+      "highlights": [
+        "Replace the **Media** panel's 24-item **Newer** / **Older** pagination with infinite scroll and windowed thumbnails, loading 48 file"
+      ]
     }
   }
 }
