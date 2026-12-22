@@ -4691,6 +4691,141 @@
       "highlights": [
         "Replace the **Media** panel's 24-item **Newer** / **Older** pagination with infinite scroll and windowed thumbnails, loading 48 file"
       ]
+    },
+    "zseven-w/craft-flow@v0.5.8": {
+      "tag": "v0.5.8",
+      "highlights": [
+        "**Edge** 需要 Microsoft Edge 和 `agent-browser`。可连接已启用的本机调试会话，或打开独立配置的 Edge 窗口。新开项目时保留原标签页。",
+        "**Ego-lite** 需要 `ego-browser`，使用独立的 Craft Flow 工作区。下载文件名不匹配时会停止导入。",
+        "两种选项均为实验功能，仅用于 Google Flow 图片和视频。请先完成待取回任务并断开连接，再在面板切换浏览器、核对账号并重新查价。Mac 的 Flow Music 仍使用 Chrome。",
+        "更新简中输入框识别，区分「请描述图片内容」和「请描述视频内容」。"
+      ]
+    },
+    "stablyai/orca@v1.4.318": {
+      "tag": "v1.4.318",
+      "highlights": [
+        "Bots send your queued messages as soon as your quota resets",
+        "Pick a repository in a task folder to get its branch, files and commit box",
+        "Find in Files regex supports look-around and backreferences"
+      ]
+    },
+    "a2ui-project/a2ui@cli-v0.8.0": {
+      "tag": "cli-v0.8.0",
+      "highlights": [
+        "- Breaking: Requires a2ui_core ^0.12.0 for compatibility with the breaking a2ui_core 0.12.0 release (see dart-a2ui_core 0.12.0 in upstream release notes). Migra"
+      ]
+    },
+    "esengine/estella@v0.137.0": {
+      "tag": "v0.137.0",
+      "highlights": [
+        "Added - Compiled TypeScript now has exceptions and generics. throw, try, catch and finally compile, and an error that leaves the compiled code reaches JavaScrip"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.55": {
+      "tag": "engine-v0.1.55",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.55). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "openai/codex-security@action-v0.15.1": {
+      "tag": "action-v0.15.1",
+      "highlights": [
+        "GitHub Action for [Codex Security 0.15.1](https://github.com/openai/codex-security/releases/tag/npm-v0.15.1). Installs @openai/codex-security@0.15.1. yaml uses:"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612220246": {
+      "tag": "gui-v1.0.202612220246",
+      "highlights": [
+        "**Version:** `1.0.202612220246` (build `202612220246`)",
+        "**File:** `NxNative-1.0.202612220246.dmg`",
+        "**SHA-256:** `fb1349ffd555429a44dddb93fc293934cb0b88d5a48bf8ceae9e1a87fa59571e`"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.30": {
+      "tag": "v2.100.30",
+      "highlights": [
+        "Report the indexed byte offset with request history pages",
+        "Keep Windows test relays supervised and avoid lifecycle stalls",
+        "Preserve the operator's ACP delegation choice on direct starts",
+        "Treat minimal JSON keepalive heartbeat as non-committing in preflight"
+      ]
+    },
+    "volcengine/openviking@v0.5.10": {
+      "tag": "v0.5.10",
+      "highlights": [
+        "中文 v0.5.10 新增统一元数据存储入口（SQLite / MySQL / PostgreSQL / HTTP）及 File → SQLite 迁移工具、ROOT 全量备份与恢复，精简开源 MCP 工具集并移除目录 TTL，同时在检索结果中返回文件大小，并修复存储、网关、解析与 Compile 等多处问题。 主要更"
+      ]
+    },
+    "michael-denyer/pstack-claude@v1.0.1": {
+      "tag": "v1.0.1",
+      "highlights": [
+        "On Pi, the opus and sonnet family names now run Claude Opus 5.6 and Sonnet 5.6 (anthropic/claude-opus-5-6 and anthropic/claude-sonnet-5-6) when the session's mo"
+      ]
+    },
+    "earendil-works/pi@v1.11.0": {
+      "tag": "v1.11.0",
+      "highlights": [
+        "**New models**: Claude Opus 5.6 and Claude Sonnet 5.6 on the `anthropic` provider, and Gemini Helium, now the Google AI Ultra plan's default. See [Google AI Ultra plan]("
+      ]
+    },
+    "twigpine/openclaude@v0.39.1": {
+      "tag": "v0.39.1",
+      "highlights": [
+        "**dream:** cap the background dream at 30 turns ([#2660]( ([e3898c0](",
+        "**dream:** stamp the consolidation clock when /dream completes ([#2661]( ([34dd15a](",
+        "**env:** support TWIGPINE settings for the custom model picker ([#2671]( ([2fb88b8](",
+        "**gemini-vertex:** use .rep hosts for us and eu multi-region locations ([#2683]( ([13d5617]("
+      ]
+    },
+    "othmanadi/planning-with-files@v3.35.0": {
+      "tag": "v3.35.0",
+      "highlights": [
+        "Set `PWF_SKIP_SLASH=1` to skip Claude Code’s plan injection on slash commands. Other prompts and lifecycle hooks keep their usual behavior.",
+        "[Shivansh Dwivedi (@shvuuuu)]( fixed UTF-8 output in four catch-up scripts and transcript decoding in Hermes ([#418](",
+        "[@sunznx]( reproduced the workspace mismatch and proposed explicit root selection ([#419](",
+        "[@hodosbuild]( isolated the false completion result to a single extra space ([#420]("
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.20.0": {
+      "tag": "v6.20.0",
+      "highlights": [
+        "minor: Accept connections only from this computer by default",
+        "@Var5h1l made their first contribution in"
+      ]
+    },
+    "garrytan/gbrain@v0.60.875.0": {
+      "tag": "v0.60.875.0",
+      "highlights": [
+        "Changes the default for memory_moment.correction_mode from off to draft_only on eligible personal brains (fresh and upgraded installs)."
+      ]
+    },
+    "openclaw/openclaw@v2026.12.17": {
+      "tag": "v2026.12.17",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.6": {
+      "tag": "langchain-core==1.9.6",
+      "highlights": [
+        "Changes since langchain-core==1.9.5 release(core): 1.9.6 (42572) perf(core): stop re-sending run inputs when a traced run ends (42570) perf(core): cache data co"
+      ]
+    },
+    "wonderwhy-er/desktopcommandermcp@v0.3.9": {
+      "tag": "v0.3.9",
+      "highlights": [
+        "Full Changelog: https://github.com/wonderwhy-er/DesktopCommanderMCP/compare/v0.3.8...v0.3.9"
+      ]
+    },
+    "anthropics/claude-code@v2.1.354": {
+      "tag": "v2.1.354",
+      "highlights": [
+        "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+        "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+        "Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (`bedrock-mantle`)",
+        "Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)"
+      ]
     }
   }
 }
