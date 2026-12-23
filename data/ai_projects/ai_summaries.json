@@ -4826,6 +4826,139 @@
         "Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (`bedrock-mantle`)",
         "Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)"
       ]
+    },
+    "stablyai/orca@v1.4.319": {
+      "tag": "v1.4.319",
+      "highlights": [
+        "Agent auto updates, experimental threads 💡 Not seeing Claude Opus 5.6? Run claude update in a terminal to get the latest model. Orca now keeps Claude Code up to"
+      ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.4.6": {
+      "tag": "v1.4.6",
+      "highlights": [
+        "Resolves #39 (reported"
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.13.20": {
+      "tag": "skill-v4.13.20",
+      "highlights": [
+        "Impeccable 4.13.20 (beta). What's new: https://impeccable.style/changelog/v4.13.20. Beta users: npx impeccable@beta update --channel beta"
+      ]
+    },
+    "openai/codex-security@action-v0.16.0": {
+      "tag": "action-v0.16.0",
+      "highlights": [
+        "GitHub Action for [Codex Security 0.16.0](https://github.com/openai/codex-security/releases/tag/npm-v0.16.0). Installs @openai/codex-security@0.16.0. yaml uses:"
+      ]
+    },
+    "panniantong/agent-reach@v1.6.3": {
+      "tag": "v1.6.3",
+      "highlights": [
+        "YouTube 字幕不再默认先抢机器翻译，避免频繁触发限流；点开播放列表里的视频链接，也只读你给的那一条，避免为展开整个列表而超时或拿错字幕。",
+        "网页阅读器遇到限流时会自动改用备用通道，不影响全网搜索；目标网页返回 404 时不再当成成功内容返回。",
+        "GitHub 的文件、目录和发布页链接可以直接用 `read` 读取；Reddit 被网络封锁时的提示页不再被当成帖子正文。",
+        "雪球现在可以正常查沪市 ETF（如 `510300`）和美股分类股、OTC 股票（如 `BRK.B`、`NSRGY`），生成的雪球链接也不再出错。"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612230148": {
+      "tag": "gui-v1.0.202612230148",
+      "highlights": [
+        "**Version:** `1.0.202612230148` (build `202612230148`)",
+        "**File:** `NxNative-1.0.202612230148.dmg`",
+        "**SHA-256:** `6153d9087f30cb27b831cf3f186ab26e028f6d2757eeb48c47b9175afe5890eb`"
+      ]
+    },
+    "alphaxiv/openresearch@v0.3.0": {
+      "tag": "v0.3.0",
+      "highlights": [
+        "<!-- desktop-downloads:start -- Download OpenResearch Install the desktop app to get everything you need. No separate installation or terminal setup required. <"
+      ]
+    },
+    "glanderness/beeftv@v3.0.2": {
+      "tag": "v3.0.2",
+      "highlights": [
+        "**画布体验与浅色主题优化**（#993 / #996 / #997 / #1003 / #1008）：任务状态区分云端「排队中」与「处理中」；修复浅色模式对比度、预览关闭、主题同步与画布浮层避让；优化自动排布短标题分组与框选分组覆盖；新增官方案例检索与工程 ZIP 导入操作，并优化 3D 导演台动作提示词与插件兼容（#1004 / #1005）。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.33": {
+      "tag": "v2.100.33",
+      "highlights": [
+        "Prefer HTTP temporarily after repeated WebSocket disconnects",
+        "Close small gaps around reasoning lists the user chose",
+        "Never update a Windows Child automatically",
+        "Limit request bodies on the login callback and the management routes"
+      ]
+    },
+    "debpalash/voicestudio@v0.6.2": {
+      "tag": "v0.6.2",
+      "highlights": [
+        "Download | Platform | Download | Signing | |---|---|---| | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.2/VoiceStud"
+      ]
+    },
+    "thu-maic/openmaic@v1.7.1": {
+      "tag": "v1.7.1",
+      "highlights": [
+        "Security advisory: [GHSA-3qc9-r3w9-wqhp]( Thanks to @hgrgr for the report and for retesting the fix."
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.20.1": {
+      "tag": "v6.20.1",
+      "highlights": [
+        "patch: Stop corrected requests from using up tries"
+      ]
+    },
+    "garrytan/gbrain@v0.60.879.0": {
+      "tag": "v0.60.879.0",
+      "highlights": [
+        "Hid `submit_agent` and `get_agent_job` from MCP stdio `tools/list`, `request_tools` discovery, hidd"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.18": {
+      "tag": "v2026.12.18",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anomalyco/opencode@v2.6.7": {
+      "tag": "v2.6.7",
+      "highlights": [
+        "**Export sessions as Markdown**: Export full transcripts as Markdown or JSON from the `Export` menu or command palette on Desktop and OpenCode Web. ([#74448](",
+        "**Inline HTML previews**: Preview local HTML files right inside `Files` instead of leaving the panel, with live CSS, JS, assets, and links on Desktop. ([#72714](",
+        "**Screen-reader mode**: Choose `Auto`, `On`, or `Off` under `Settings → Appearance → Screen reader` for native browse mode and thinking or stopping cues. ([#74793]( [#74804](",
+        "Offer `Persistent` on Responses API models declaring `disabled` effort, with per-API effort lists and no subagent inheritance. ([#74258]("
+      ]
+    },
+    "openai/codex@rust-v0.180.0": {
+      "tag": "rust-v0.180.0",
+      "highlights": [
+        "Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)",
+        "Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)",
+        "Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies.",
+        "Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.19": {
+      "tag": "@upstash/context7-mcp@4.9.19",
+      "highlights": [
+        "abb51f9: Show the native sign-in button in Claude Code Desktop when an anonymous caller reaches the monthly limit.",
+        "1fbc427: The experimental `submit-docs-feedback` tool now asks agents to describe the result in their own words and avoid quoting the user.",
+        "4dd5c28: Start native sign-in in OpenCode 2 and Oh My Pi when an anonymous caller reaches the monthly limit."
+      ]
+    },
+    "langchain-ai/langgraph@1.3.6": {
+      "tag": "1.3.6",
+      "highlights": [
+        "release(checkpoint): 4.4.2, langgraph 1.3.6",
+        "feat(langgraph): let TranscriptChannel give each entry its search text",
+        "fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel"
+      ]
+    },
+    "anthropics/claude-code@v2.1.356": {
+      "tag": "v2.1.356",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ]
     }
   }
 }
