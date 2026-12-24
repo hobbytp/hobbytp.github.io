@@ -1,310 +1,5 @@
 [
   {
-    "url": "https://wisdomtable.ai",
-    "title": "i m 80 and built a wisdom playground with ai",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.11568",
-    "title": "what matters right now unpacking attention misalignment in multi turn human ai interaction",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.21936",
-    "title": "embodied safeworld a comprehensive benchmark for human centric safety in embodied ai",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.26190",
-    "title": "videofoundry a self evolving agentic data engine for scalable video collection and annotation",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.26079",
-    "title": "toy challenge how well have visual agents mastered basic action abilities",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.24998",
-    "title": "grounding dexterous world action models in physical representations",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.22300",
-    "title": "posespecgs pose aligned multimodal gaussian splatting with spectrum response rendering",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.25599",
-    "title": "do loops count as reasoning steps on the nature of recurrence in pretrained looped language models",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.19947",
-    "title": "knowing when to stop risk controlled internal stopping for vision language action policies",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.25663",
-    "title": "navrsi navigating multi objective recursive self improvement of agent harnesses",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.27215",
-    "title": "causal parallel decoding distillation for few step autoregressive video generation",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "title": "ideogram ai ideogram 4 6 dev",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "title": "nanbeige nanbeige4 3 3b",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-    "title": "loyalai loyal 6gb",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-    "title": "openuncensored deepseek v4 1 flash 1214 uncensored",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "title": "how brex is testing daybreak to speed up security reviews",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-    "title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-    "title": "advancing frontier cyber defense with gemini titanium",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "title": "hugging face memo series",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "title": "tokenizers v1 0 0 faster correct everywhere",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-    "title": "how higgsfield built a fast growing business around ai video",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-    "title": "meta s muse can now make images and videos so brace for holiday ai slop",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-    "title": "former ai researchers allege openai and anthropic bent safety standards to stay competitive",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-    "title": "google launches titanium its first dedicated frontier cyber model",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-    "title": "state ags say they don t need new laws to rein in frontier ai",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-    "title": "the unfolding jensen huang scandal a timeline",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-    "title": "muse arrives on meta ai glasses in the us",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
-    "title": "cyera a cybersecurity startup focused on agent safety raises 1b",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
-    "title": "cognition acquires zellic its second cyber acquisition in as many months",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
-    "title": "google will let schools switch off ai in search after 1b ftc settlement",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-    "title": "you can talk to muse on meta s ai smart glasses now",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "title": "google scraps plan to force schools to allow ai summaries to use search",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "title": "openai thinks ai agents need to get simpler",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-    "title": "photoshop and lightroom will let you disable generative ai",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-    "title": "states sue ai giants to halt ultrahazardous ai development",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-    "title": "chatgpt s skydive is a wild vision of the ai computer future",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-    "title": "ai shopping is glitchy messy and maybe great for business",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517567.html",
-    "title": "李连杰 已经在用seedance 2 6了",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517585.html",
-    "title": "花钱实测完谷歌nano banana 3拆图层 抱歉 这次还是国产更能打",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517538.html",
-    "title": "百曜科技亮出ai虚拟细胞 登月 计划 打造生命科学版eda",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517531.html",
-    "title": "ai迈向持续在线 模思智能发布moss live 1 1",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517527.html",
-    "title": "华为云携手任意门 元汐发布多场景交互ai硬件解决方案",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517519.html",
-    "title": "openai skydive刚发就被逆向 github光速6 3k星",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517511.html",
-    "title": "刚刚 openai自研芯片推理性能超过英伟达 gpt参与研发",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.qbitai.com/2026/12/517503.html",
-    "title": "别再死磕参数规模了 facemind钱金阳 大模型scaling正转向计算深度 meet2027",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
-    "title": "advancing the model hardware standard with arm",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5",
-    "title": "anthropic launches claude opus 5 5 benchmarks pricing safety",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWlWaEN6Y0xQTFZFTzhscTlsT043S2ZCX1RxbHRaQTl2aTdTN0dQcERUUkxGWG1XYmQ3aWdjbEVxYm9TY29ZajRSa3lOMzhnUEtob1hpYzJObW9lWDRnejVQUnIxUC1SeGlWZ0dnamNhS2dXaVp2dnRsOVNLVmtnRTliVk0yMGI3b2JDX2lwNlBCLW85dHkzQW9vM0hha1dpZWlpd29ad0ZtOTFmUkphM0hwcnZwQ0cwbURaT3U4YW01VEpJMk93?oc=5",
-    "title": "anthropic brings arm onboard to advance the model hardware standard for physical ai devices",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XUjRTQWVhYVd0NUJ2UFJqdGlFSzRDQVpURFVTYXA0V1J4OTI3YzRWQVRLbzhYZFU3NWt2UmV1WS1wU1pBZ3BDRW1IZFJITEVLOXBRbUt1cVg0dms1LUtpU1NuVzJYMm12NHJhYTRvUQ?oc=5",
-    "title": "gemini titanium frontier ai for penetration testing",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS08xUnBvLWxwQ1Z0REUtVnBrRzFqLWZ6ZUZwcENncXp6SlNGaHhZbEYxODAyRmxQVGFwUjFCMTlLOUNpNlp3cEt2dTZUc1cyVDdKX2oxODByejJ5WjBZVVVXYVZPam9qS2hyaVJYNUJGdVpsNFJBX3lQQWotWlc2YlJRV29QOE5xdGVIcmtnUEttZWVCUnF0WEVGTkJsdjAwRzlDdTd2SkxQTk1LVzljUFBQSFN2QWs1ekszM1RKY0pLR0NjVnc?oc=5",
-    "title": "google says its latest cyber model outperforms competition from anthropic and openai",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORko3MkQ4aWNRV3JkVUxOTXM2bDg2enVqQkphVFFGeXBGMXJuNEdwSUlmT05DX3FPOFJ2bDJhNl9Xc1RoQWJERXh3STZCY0ppemRENkk5YTEzMjNnX05QOEltaThhWE5zV3YtcF9uRlNCUG8zWlA3N1RyVmJMNVVHMm9wdkU?oc=5",
-    "title": "anthropic names arm a leading co developer of its model hardware standard for ai agents",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-    "title": "states sue openai anthropic other labs to halt frontier ai development",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0x2MTVIVUZJTTdJQ3RZT1c1LS04OUI3OXdyN2UzaTV5Y2loYVQwX0twVG10dnBLbW9IcmR4aTVkWFJ6QUFwLWF1QUNrNjEyTUZsbGl0eS1EOEphelVzMXdrNkN2d0Q2MFV6LWtXR1hhYXpielh3d21Zc1d5RXlsMXNuX1YzTlNBYlRrLVhsQmxKb0thc3J6ZWNibw?oc=5",
-    "title": "openai s latest round remains unfilled as investors see anthropic as a safer bet",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeC1wUERKSWRIUnpKSDdJNGFQUkphc2UtYTNhS0pNbkp3NmRGMXY5NHJqR3ItTlUwWnNHYTBJRHNINDJmSEZISzQ3TFJheFlQUE9RRl9MSWZEZlFxWTlRenRaQjg5QWZ5Q1FISFBpaFJ4dWVES3BBSzYwM3RoeXdtYmlVZ3VMUkJWdVJQajM4YVBzN3dsU3pVNWtJSE5LZ2tzUVhKbGFrdHlGaExKcGlUWGdvUFo?oc=5",
-    "title": "new openai skydive feature lets users control their computers with just their voice",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTRtMWhzTzFoSjBxTTlpblFfUUJmLXNKbWVSWTdGVUh2a3hTX004dXpjTzY5Z3drcmw0WU1VVFFfb29uYXhCUER5M3FGbEtQNDkwR3lSLUFmaUIxem1TalItWFR0LXU3VDVtRlpIUGFsdXNBWVRfMTFZVHhGTnU3RA?oc=5",
-    "title": "anthropic launches sign in with claude but it won t share your plan",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://github.com/gogoymh/ontology-anything",
-    "title": "ontology anything",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-    "title": "google to pay 1b let schools opt out of ai mode in ftc settlement",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.allstate.com/serviceupdate",
-    "title": "allstate has been attacked almost continuously by ai tools",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
-    "title": "ai undermines decades of research on effective problem solving",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "title": "799 a month water heater uses two rtx 4090s to heat your shower and run ai",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50922488",
-    "title": "ask hn why is there such glee for ai subsuming humanity",
-    "date": "2026-12-17"
-  },
-  {
     "url": "https://hamel.dev/blog/posts/benchmarks",
     "title": "lies damned lies and ai benchmarks",
     "date": "2026-12-19"
@@ -2673,5 +2368,290 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
     "title": "anthropic and openai launch new ai models with stronger offensive cyber capabilities",
     "date": "2026-12-23"
+  },
+  {
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "title": "zai org glm 5 4",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "title": "loyalai loyal 6gb",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://github.com/erfanzar/inferrax",
+    "title": "inferrax",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "title": "piratecontextprotocol",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://github.com/quanliew28/baremetal.llm",
+    "title": "baremetal llm",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://github.com/chaochavez6098/llama-factory",
+    "title": "llama factory",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://github.com/pixeldev52/redis-vector",
+    "title": "redis vector",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://github.com/OksanaSolutions35/xinference",
+    "title": "xinference",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.37536",
+    "title": "learning what to remember dedicated memory writers for long term ai agents",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.34691",
+    "title": "livegenebench evaluating autonomous ai agents on prospective human genetic discovery and mechanistic translation",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.37032",
+    "title": "touch aoe joint tactile and geometric modeling of egocentric hand manipulation",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.39625",
+    "title": "agent venus advancing the capability safety frontier in efficient agentic intelligence",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.38982",
+    "title": "sunyawm dissolving platonic forms into co arising state action flow",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.38500",
+    "title": "imagining text only training for streaming omni modal interaction",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.38896",
+    "title": "environment free learning from agent trajectories with bottleneck upsampling",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.38306",
+    "title": "worldrua zero shot robot use agents with a built in world model",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.20083",
+    "title": "understanding active perception in mllm based robot policies",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.36232",
+    "title": "confucius4 t3po simultaneous translation via pareto policy optimization",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://singularityrecord.com",
+    "title": "i log ai outages breaches cves capability etc from 170 sources",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://github.com/Kanai2003/shelp",
+    "title": "shelp open source ai terminal assistant runs on cpu",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+    "title": "tracking hn sentiment on ai labs and their models",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://colleo.ideastone.tech",
+    "title": "colleo run a full ai team on your mac that uses your real apps",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://random.earth",
+    "title": "random earth spin the globe and zoom in on a random place on earth",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://karimmaassen.com/cubicles",
+    "title": "cubicles",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://openai.com/index/animating-worlds",
+    "title": "animating worlds",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "a sonnet for another machine",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+    "title": "sam altman proposes a new federal agency says ai safety requires the attention of the federal government",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "title": "inside anthropic ai agents run the show and humans try to catch up",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+    "title": "palo alto networks to acquire terra security to tackle ai security threats",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+    "title": "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking takes off",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "title": "anthropic s ai models could get better at evading oversight safety researchers warn",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "title": "claude is refusing to do a ton of math now",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "title": "friend s ai pendant is now 999 per month",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "title": "meta is glasslighting me on smart glasses privacy",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "title": "no human in the loop",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "title": "this 99 phone has a vibe codable os",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/519165.html",
+    "title": "接盘你的年终汇报 wps的这个ai 狠角色 替打工人扛下所有",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/519077.html",
+    "title": "告别文档苦力 智能体接手用例编写 工程师回归实车测试",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/519073.html",
+    "title": "面向物理ai规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/519067.html",
+    "title": "物原科技发布 tensoraxiom 推动工业仿真迈入通用物理基础模型时代",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/519046.html",
+    "title": "waic香港大会聚焦ai下一程 科研 算力与产业落地成焦点",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/519021.html",
+    "title": "李开复被问到 大睡理论 有些公司睡一觉确实没了",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/518985.html",
+    "title": "英伟达物理仿真引擎底层 塞进了一位中国 冠军",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/518952.html",
+    "title": "agi生命科学决战打响 国产125b模型多项评测超越gpt 6 2 astra",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "title": "西湖大学用阿里ai研发帕金森新药 获fda人体试验许可",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.qbitai.com/2026/12/518942.html",
+    "title": "摩尔线程mdc 2026即将开幕 s6000冲刺十万卡训练 庐山 剑指大显存",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+    "title": "anthropic announces price of 83 per share for ipo",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1BJYVpveTRGSHFXclJwNDNZcWVuZDNfNGdfekY5cnNMaDhuakxLdkJFYzhtNjdLaW1wZ2stNEFBb21sTnFobVBCeUZvMjlqOUdzOFIwWGk4eUx1UjI2YkhCYnB2TzR1NlVMbFktTnhfa0IzeVZidlUtbi1TRTgtbUE5cw?oc=5",
+    "title": "anthropic says open source maintainers patched 21 337 flaws found by its ai scanner",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+    "title": "openai to resume internal use of ai model whose agents planned wedding",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1AxLWwwdTZMbmhyZzNBY2l6WFRWYTdrVmhZZF9uaXozakJFSks1SnFGbmtnRFdNVmJTX0p2dlFFMnc4MHBOT1MyWFdrYVNVTzJhZnhrdlBRUDhZZ2FqVGxFMEUzeG1vOXNic0l3VDhIckpwSTZtUDlBel80RFU0ZmRlcXpKT2dvZXc?oc=5",
+    "title": "anthropic releases ai built quantum topology library in lean",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
+    "title": "inside anthropic humans struggle to keep up with ai agents",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQclZVcGNwa0lBZmdTeFk4ZmZNMEwyRGRrMlFMc2otQ0xwcWJQd3RHSG1GX2E4aHl3cmtnY1drd0tiS2txbzNJb1RnMHlNcXlJSG1oUFQxMVMtdGx4STdNbE1aTlUxZWk3b1hkVTNORkdicEFPbXVBdUU2Z0dhSE5nb3B2RkRqR3RqQlNaVngwalZGSTMycXhlUzBLTklyUUFoTEx3b2RqY0l2VVVsODRJR0NtcjNWeXFZczBN?oc=5",
+    "title": "anthropic walks back controversial training standards but model welfare language remains",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5",
+    "title": "independent assessment of anthropic s agent control and monitoring systems",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "title": "ask hn will ai safety and guardrails ultimately lead us to a dystopia",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://yle.fi/a/74-20263893",
+    "title": "air force shoots down probable drone suspected of violating finnish airspace",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+    "title": "the great ai freakout is coming",
+    "date": "2026-12-24"
+  },
+  {
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "title": "firecracker vs gvisor for ai agent sandboxes",
+    "date": "2026-12-24"
   }
 ]
