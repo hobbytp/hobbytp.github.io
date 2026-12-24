@@ -4959,6 +4959,105 @@
       "highlights": [
         "Bug fixes and reliability improvements"
       ]
+    },
+    "stablyai/orca@v1.4.321": {
+      "tag": "v1.4.321",
+      "highlights": [
+        "🤖 **Agent logos on worker rows:** Workers under an assistant in the sidebar show the logo of the agent they run, such as Claude, Codex, or Antigravity, right before their name.",
+        "🗂️ Customizable left sidebar sections (**Projects**, **Bots**, and **Threads**) you can show, hide, and resize",
+        "🪟 Drag live terminal panes between tabs while keeping your session, chat, and draft intact",
+        "🔄 Continue usage-limited chats and terminals in place after switching host accounts"
+      ]
+    },
+    "wrong-nebula/sculta@v0.4.8": {
+      "tag": "v0.4.8",
+      "highlights": [
+        "**Data-file import :** sandboxed `heightfield()` (ESRI ASCII `.asc` or 2D grids), `load_csv()`, and `load_json(key=)` under `load()` path/byte limits.",
+        "**Full gear family :** helical `gear(..., helix=)`, internal ring `gear(..., internal=true, rim=)`, `bevel_gear()`, and `worm()`.",
+        "**Pure-Rust TrueType `.ttf` (`#386`):** zero-dependency TrueType outline loader for `text3d(..., font=\"file.ttf\")`.",
+        "**Vector PDF blueprints (`#338`) & CLI turntables (`#140`):** `--draw part.pdf` / `export(\"part.pdf\")` and `sculta render --turntable`."
+      ]
+    },
+    "openai/codex-security@action-v0.17.0": {
+      "tag": "action-v0.17.0",
+      "highlights": [
+        "GitHub Action for [Codex Security 0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0). Installs @openai/codex-security@0.17.0. yaml uses:"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612240202": {
+      "tag": "gui-v1.0.202612240202",
+      "highlights": [
+        "**Version:** `1.0.202612240202` (build `202612240202`)",
+        "**File:** `NxNative-1.0.202612240202.dmg`",
+        "**SHA-256:** `1a169ab3c0a1737a69eb20729623ef4ddd042e8d7bb0979b6a12395fd5f547e2`"
+      ]
+    },
+    "glanderness/beeftv@v3.0.3": {
+      "tag": "v3.0.3",
+      "highlights": [
+        "**画布视觉降噪与剪辑时间线胶片条**（#1019）：柔化浅色画布底色、淡化点阵网格与未选中节点外框，统一工具条表面样式并消除浅色底栏深色阴影；移除节点输入框底栏冗余的旧摄像机入口；剪辑时间线视频与图片轨升高并铺满缩略图胶片条，标题与叠化/倍速徽标增加暗渐变衬底，工具栏按功能清晰分组。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.35": {
+      "tag": "v2.100.35",
+      "highlights": [
+        "A Codex update reads permissions itself before it starts PowerShell",
+        "Compress old usage history behind an opt-in setting",
+        "Details of the limits for finished Codex updates",
+        "A waiting read no longer counts as failed during a Codex update on Windows"
+      ]
+    },
+    "tencent/teamai-cli@v0.33.0": {
+      "tag": "v0.33.0",
+      "highlights": [
+        "test(uninstall): observe driver rejection before lock release resumes",
+        "test(import): match the write-failure message on Windows too",
+        "fix(lint): check preview options inside TypeScript assertions",
+        "fix(lint): stop reading Git flags at the path separator"
+      ]
+    },
+    "garrytan/gbrain@v0.60.881.0": {
+      "tag": "v0.60.881.0",
+      "highlights": [
+        "Before you purge facts: a purge can remove more than its preview shows, with --yes or without. Until this is fixed, purge only when the preview says it will rem"
+      ]
+    },
+    "openclaw/openclaw@v2026.12.19": {
+      "tag": "v2026.12.19",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "comfy-org/comfyui@v0.50.0": {
+      "tag": "v0.50.0",
+      "highlights": [
+        "Optimize resident quantized weights for GEMM",
+        "Fix portable release CI.",
+        "Update workflow templates to v0.11.136",
+        "Use comfy-kitchen mesh ops on HIP as well as CUDA"
+      ]
+    },
+    "bmad-code-org/bmad-method@v7.3.0": {
+      "tag": "v7.3.0",
+      "highlights": [
+        "![Amelia Forges Her Destiny, BMad 7.3 comic cover. Amelia hammers glowing code on an anvil as reviewers cheer and an owl stamps a green check.](https://github.c"
+      ]
+    },
+    "anthropics/claude-code@v2.1.357": {
+      "tag": "v2.1.357",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ]
+    },
+    "tauricresearch/tradingagents@v1.0.4": {
+      "tag": "v1.0.4",
+      "highlights": [
+        "Updates: **Update automatically**, in the update prompt, installs new releases in the background.",
+        "Updates: Ctrl+C stops an update that is downloading.",
+        "Ratings: every instrument rated in one question is saved, not only the last.",
+        "Plan mode: the step list also works when no agents are available, as without a Tauric key."
+      ]
     }
   }
 }
