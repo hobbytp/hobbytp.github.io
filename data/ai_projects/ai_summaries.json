@@ -5058,6 +5058,100 @@
         "Ratings: every instrument rated in one question is saved, not only the last.",
         "Plan mode: the step list also works when no agents are available, as without a Tauric key."
       ]
+    },
+    "stablyai/orca@v1.4.322": {
+      "tag": "v1.4.322",
+      "highlights": [
+        "**Drag between windows.** Move a bot, workspace, project or tab into a compatible Orca window, or drag files from Orca out to other apps.",
+        "**Reopen closed chats.** Press **⌘⇧T** on Mac or **Ctrl+Shift+T** on Windows and Linux to bring back the conversation, pin and tab color.",
+        "**Chat with Muse Code.** Pick Muse Code for a chat or bot and see its replies, tool calls and usage in Orca.",
+        "**Get prompt suggestions.** Turn on prompt suggestions in Settings to see a suggested next message while you chat."
+      ]
+    },
+    "wrong-nebula/sculta@v0.5.0": {
+      "tag": "v0.5.0",
+      "highlights": [
+        "**Measured Apple Silicon (macOS) speedups** (deterministic, watertight, byte-identical rendered/exported outputs):",
+        "`pipe_macro_128`: `1.806 ms → 0.286 ms` (**6.3× faster**)",
+        "`pipe_grid_64`: `0.581 ms → 0.173 ms` (**3.4× faster**)",
+        "`prim_spheres_32`: `5.229 ms → 1.747 ms` (**3.0× faster**)"
+      ]
+    },
+    "esengine/estella@v0.138.1": {
+      "tag": "v0.138.1",
+      "highlights": [
+        "**A game that keeps loading and unl"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.56": {
+      "tag": "engine-v0.1.56",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.56). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612250233": {
+      "tag": "gui-v1.0.202612250233",
+      "highlights": [
+        "**Version:** `1.0.202612250233` (build `202612250233`)",
+        "**File:** `NxNative-1.0.202612250233.dmg`",
+        "**SHA-256:** `665e2b73a0f05587da872bf8f143f55d24639931c2a2aa0442e80bf5f6b7006f`"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.28": {
+      "tag": "v0.1.28",
+      "highlights": [
+        "The HTML graph view can group communities whose labels share a first",
+        "A file that lost symbols to a syntax error records it on its file node",
+        "A Markdown wikilink with a declared predicate (`is_a:: [[Note]]`) keeps",
+        "Arduino sketches (`.ino`) are extracted as C++, from Graphify."
+      ]
+    },
+    "glanderness/beeftv@v3.0.4": {
+      "tag": "v3.0.4",
+      "highlights": [
+        "**桌面端一键导出剪映专业版与 CapCut 草稿**（#1039）：剪辑页「导出成片」下拉菜单新增「导出剪映专业版草稿」「导出 CapCut 草稿」，「输出设置 → 附带导出」支持保存 MP4 后同步导出对应草稿，并自动探测本机安装状态与默认草稿目录、正确处理多轨重叠与复用素材时长（网页版不开放本机草稿导出）。"
+      ]
+    },
+    "volcengine/openviking@v0.6.0": {
+      "tag": "v0.6.0",
+      "highlights": [
+        "**buckets 命名空间与多模态记忆**：新增 `viking://buckets/temp/`，按用户和日期存放临时上传，默认保留 2 天（[#9681]( `viking://buckets/user/{user_id}/memory/`，消息和提取出的记忆保留可长期访问的 `viking://` 图片引用，仅本人可读（[#9732](",
+        "**上下文 API（原名网关）**：产品名改为 OpenViking 上下文 API，地址前缀改为 `/context`（[#9406]( `host_routing: true` 开启（[#9183]( 可从供应商目录选择上游，自动填写地址与模型列表（[#9789]("
+      ]
+    },
+    "debpalash/voicestudio@v0.6.3": {
+      "tag": "v0.6.3",
+      "highlights": [
+        "Download | Platform | Download | Signing | |---|---|---| | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.3/VoiceStud"
+      ]
+    },
+    "michael-denyer/pstack-claude@v1.0.2": {
+      "tag": "v1.0.2",
+      "highlights": [
+        "On Antigravity, both thermos reviewers and every readonly: true subagent now always run on the built-in research. The mapping sent a reviewer that needed gh, th"
+      ]
+    },
+    "garrytan/gbrain@v0.60.886.0": {
+      "tag": "v0.60.886.0",
+      "highlights": [
+        "A restored backup keeps each source's owner_only setting (iMessage and Apple Contacts sources included) and an extract_atoms opt-out.",
+        "If you use Hermes, run gbrain setup hermes --instructions-only once (with the --name or --surface you gave at setup; gbrain doctor prints the exact command).",
+        "On a Postgres brain, gbrain now refuses a separate direct database address when nothing shows that it reaches the same database as the brain's own address.",
+        "Run gbrain doctor after upgrading if you use an agent policy."
+      ]
+    },
+    "openclaw/openclaw@v2026.12.20": {
+      "tag": "v2026.12.20",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anthropics/claude-code@v2.1.358": {
+      "tag": "v2.1.358",
+      "highlights": [
+        "Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
+      ]
     }
   }
 }
