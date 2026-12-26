@@ -5152,6 +5152,69 @@
       "highlights": [
         "Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
       ]
+    },
+    "stablyai/orca@v1.4.323": {
+      "tag": "v1.4.323",
+      "highlights": [
+        "**Pin your favorites.** Choose **Pin** from a bot, group chat or folder menu in the main window, then drag to reorder your pins.",
+        "**See who needs you.** Orange badges count pending requests in Bots. Click a folder’s number to review a request without expanding it.",
+        "**Organize new bots.** Create a bot directly inside a folder.",
+        "**Catch up in Unreads.** Newest notifications appear first. The one you’re reading stays visible, and the count drops unless you still need to act."
+      ]
+    },
+    "wrong-nebula/sculta@v0.5.1": {
+      "tag": "v0.5.1",
+      "highlights": [
+        "**Multi-line `+` continuation:** Supports leading/trailing `+` across line breaks in `Sculta-Pipe`.",
+        "**Compact fresh-scene observation diff:** Collapses `diff: +p1; +p2; ...` into `diff: +N parts` whe"
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.13.21": {
+      "tag": "skill-v4.13.21",
+      "highlights": [
+        "Impeccable 4.13.21 (beta). What's new: https://impeccable.style/changelog/v4.13.21. Beta users: npx impeccable@beta update --channel beta"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612260202": {
+      "tag": "gui-v1.0.202612260202",
+      "highlights": [
+        "**Version:** `1.0.202612260202` (build `202612260202`)",
+        "**File:** `NxNative-1.0.202612260202.dmg`",
+        "**SHA-256:** `bf3b18c045d2f45f88cf113c2c74a61ea4d37750c60b5951a019816822486c96`"
+      ]
+    },
+    "earendil-works/pi@v1.12.0": {
+      "tag": "v1.12.0",
+      "highlights": [
+        "Changed the Radius MCP install description",
+        "Changed the Google AI Ultra plan's expired sign-in and sign-in errors to say \"Please sign in again\" instead of \"Run /login to sign in again\"",
+        "Fixed a moderate ReDoS in version range parsing by updating `semver` to 7.8.6 ([GHSA-rfgr-cjwv-66j6]("
+      ]
+    },
+    "garrytan/gbrain@v0.60.887.0": {
+      "tag": "v0.60.887.0",
+      "highlights": [
+        "gbrain transcripts audit-unwritten is deprecated and will be removed on or after 2027-01-12.",
+        "`gbrain compile-context` with `--include-core` or `--include-rules` (and the `codex-global` target) now writes only to a file that git ignores, and exits 2 otherwise.",
+        "The nightly cleanup still erases a deleted page after 72 hours, but now keeps a copy first that only you can see, and it no longer erases archived sources.",
+        "gbrain repair frontmatter and gbrain frontmatter validate --fix now show every line they would change and leave the file alone until you agree."
+      ]
+    },
+    "openclaw/openclaw@v2026.12.21": {
+      "tag": "v2026.12.21",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.20": {
+      "tag": "@upstash/context7-mcp@4.9.20",
+      "highlights": [
+        "bcba361: Show the native sign-in prompt in the Claude Code CLI (2.1.349 and later) when an anonymous caller reaches the hosted monthly limit.",
+        "6bbb0fa: Start sign-in in GitHub Copilot CLI when an anonymous caller reaches the hosted monthly limit.",
+        "767eb78: The experimental `grep-code` tool takes `-o` (only the matching text) and `-v` (the lines that do not match), and accepts a list of up to 4 paths, as ripgrep does.",
+        "c8bbefa: The hosted server logs the argument names, never the values, of an experimental code tool call that it refuses."
+      ]
     }
   }
 }
