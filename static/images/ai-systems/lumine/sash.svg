@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 505" width="840" height="505" role="img" aria-labelledby="title" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">哪一帧能进长期记忆？</title>
+<rect x="0" y="0" width="840" height="505" rx="16" fill="#0e1a2f" opacity="1"/>
+<rect x="34" y="32" width="6" height="32" rx="3" fill="#c9a3ff" opacity="1"/>
+<text x="56" y="58" font-size="30" text-anchor="start" font-weight="700" fill="#edf4fc">哪一帧能进长期记忆？</text>
+<text x="805" y="56" font-size="19" text-anchor="end" font-weight="700" fill="#c9a3ff">LUMINE 2</text>
+<line x1="34" y1="88" x2="806" y2="88" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="156" font-size="23" text-anchor="start" font-weight="600" fill="#c9a3ff">决策层</text>
+<line x1="165" y1="151" x2="790" y2="151" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="282" font-size="23" text-anchor="start" font-weight="600" fill="#72dfba">近期层</text>
+<text x="36" y="314" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">帧数</text>
+<line x1="165" y1="363" x2="794" y2="363" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<path d="M165 363 L350 289 L350 363 Z" stroke="#72dfba" stroke-width="1.5" fill="#72dfba" opacity="0.09" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165 363 L350 289" stroke="#72dfba" stroke-width="4" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="350" y1="289" x2="350" y2="363" stroke="#72dfba" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<line x1="350" y1="289" x2="350" y2="183" stroke="#c9a3ff" stroke-width="1.8" stroke-dasharray="6 5" opacity="1"/>
+<circle cx="350" cy="289" r="6" fill="#c9a3ff" opacity="1"/>
+<rect x="323" y="127" width="54" height="47" rx="8" fill="#c9a3ff" opacity="1"/>
+<text x="350" y="158.9" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">A</text>
+<path d="M350 363 L622 254 L622 363 Z" stroke="#72dfba" stroke-width="1.5" fill="#72dfba" opacity="0.09" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350 363 L622 254" stroke="#72dfba" stroke-width="4" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="622" y1="254" x2="622" y2="363" stroke="#72dfba" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<line x1="622" y1="254" x2="622" y2="183" stroke="#c9a3ff" stroke-width="1.8" stroke-dasharray="6 5" opacity="1"/>
+<circle cx="622" cy="254" r="6" fill="#c9a3ff" opacity="1"/>
+<rect x="595" y="127" width="54" height="47" rx="8" fill="#c9a3ff" opacity="1"/>
+<text x="622" y="158.9" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">B</text>
+<path d="M622 363 L764 306 L764 363 Z" stroke="#72dfba" stroke-width="1.5" fill="#72dfba" opacity="0.09" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M622 363 L764 306" stroke="#72dfba" stroke-width="4" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="764" y1="306" x2="764" y2="363" stroke="#72dfba" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<line x1="764" y1="306" x2="764" y2="183" stroke="#c9a3ff" stroke-width="1.8" stroke-dasharray="6 5" opacity="1"/>
+<circle cx="764" cy="306" r="6" fill="#c9a3ff" opacity="1"/>
+<rect x="737" y="127" width="54" height="47" rx="8" fill="#c9a3ff" opacity="1"/>
+<text x="764" y="158.9" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">C</text>
+<text x="165" y="210" font-size="21" text-anchor="start" font-weight="500" fill="#c9a3ff">保留决策轮</text>
+<text x="165" y="403" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">时间推进</text>
+<path d="M275 395 H792 l-10 -6 M792 395 l-10 6" stroke="#b2c3d9" stroke-width="2" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="260" font-size="21" text-anchor="middle" font-weight="500" fill="#edf4fc">逐帧追加</text>
+<line x1="34" y1="438" x2="806" y2="438" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="480" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">示意  ·  A、B、C 各保留原图、思考和动作。每次思考后，近期层归零。</text>
+</svg>

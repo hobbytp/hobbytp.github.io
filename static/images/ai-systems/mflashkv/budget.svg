@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 452" width="840" height="452" role="img" aria-labelledby="title" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">命中率决定了窗口内要搬多少数据</title>
+<rect x="0" y="0" width="840" height="452" rx="16" fill="#0e1a2f" opacity="1"/>
+<rect x="34" y="32" width="6" height="32" rx="3" fill="#f7bd68" opacity="1"/>
+<text x="56" y="58" font-size="30" text-anchor="start" font-weight="700" fill="#edf4fc">命中率决定了窗口内要搬多少数据</text>
+<text x="805" y="56" font-size="19" text-anchor="end" font-weight="700" fill="#f7bd68">MFLASHKV</text>
+<line x1="34" y1="88" x2="806" y2="88" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="130" font-size="22" text-anchor="start" font-weight="500" fill="#b2c3d9">命中率</text>
+<text x="254" y="130" font-size="22" text-anchor="end" font-weight="500" fill="#b2c3d9">缺块</text>
+<text x="305" y="130" font-size="22" text-anchor="start" font-weight="500" fill="#b2c3d9">最低有效带宽（GB/s）</text>
+<text x="36" y="184" font-size="24" text-anchor="start" font-weight="600" fill="#edf4fc">50%</text>
+<text x="254" y="184" font-size="25" text-anchor="end" font-weight="500" fill="#edf4fc">256</text>
+<rect x="305" y="158" width="395.83744" height="34" rx="5" fill="#83d6ff" opacity="1"/>
+<text x="715.83744" y="184" font-size="24" text-anchor="start" font-weight="700" fill="#83d6ff">5.24</text>
+<text x="36" y="242" font-size="24" text-anchor="start" font-weight="600" fill="#edf4fc">75%</text>
+<text x="254" y="242" font-size="25" text-anchor="end" font-weight="500" fill="#edf4fc">128</text>
+<rect x="305" y="216" width="197.91872" height="34" rx="5" fill="#f7bd68" opacity="1"/>
+<text x="517.91872" y="242" font-size="24" text-anchor="start" font-weight="700" fill="#f7bd68">2.62</text>
+<text x="36" y="300" font-size="24" text-anchor="start" font-weight="600" fill="#edf4fc">87.5%</text>
+<text x="254" y="300" font-size="25" text-anchor="end" font-weight="500" fill="#edf4fc">64</text>
+<rect x="305" y="274" width="98.95936" height="34" rx="5" fill="#83d6ff" opacity="1"/>
+<text x="418.95936" y="300" font-size="24" text-anchor="start" font-weight="700" fill="#83d6ff">1.31</text>
+<text x="36" y="358" font-size="24" text-anchor="start" font-weight="600" fill="#edf4fc">93.75%</text>
+<text x="254" y="358" font-size="25" text-anchor="end" font-weight="500" fill="#edf4fc">32</text>
+<rect x="305" y="332" width="49.47968" height="34" rx="5" fill="#83d6ff" opacity="1"/>
+<text x="369.47968000000003" y="358" font-size="24" text-anchor="start" font-weight="700" fill="#83d6ff">0.66</text>
+<line x1="305" y1="148" x2="305" y2="369" stroke="#edf4fc" stroke-width="1.2" stroke-dasharray="none" opacity="1"/>
+<line x1="34" y1="385" x2="806" y2="385" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="427" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">推算  ·  每层 512 块，每块 4 KiB，读窗口 200 微秒，忽略协议和排队。</text>
+</svg>
