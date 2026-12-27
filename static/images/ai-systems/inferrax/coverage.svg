@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 517" width="840" height="517" role="img" aria-labelledby="title" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">一层里，多少专家至少被选过一次？</title>
+<rect x="0" y="0" width="840" height="517" rx="16" fill="#0e1a2f" opacity="1"/>
+<rect x="34" y="32" width="6" height="32" rx="3" fill="#75dbff" opacity="1"/>
+<text x="56" y="58" font-size="30" text-anchor="start" font-weight="700" fill="#edf4fc">一层里，多少专家至少被选过一次？</text>
+<text x="805" y="56" font-size="19" text-anchor="end" font-weight="700" fill="#75dbff">INFERRAX</text>
+<line x1="34" y1="88" x2="806" y2="88" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="79" y="400" font-size="21" text-anchor="end" font-weight="500" fill="#b2c3d9">0</text>
+<line x1="97" y1="392" x2="773" y2="392" stroke="#34475e" stroke-width="1.4" stroke-dasharray="4 6" opacity="1"/>
+<text x="79" y="334.72" font-size="21" text-anchor="end" font-weight="500" fill="#b2c3d9">128</text>
+<line x1="97" y1="326.72" x2="773" y2="326.72" stroke="#34475e" stroke-width="1.4" stroke-dasharray="4 6" opacity="1"/>
+<text x="79" y="269.44" font-size="21" text-anchor="end" font-weight="500" fill="#b2c3d9">256</text>
+<line x1="97" y1="261.44" x2="773" y2="261.44" stroke="#34475e" stroke-width="1.4" stroke-dasharray="4 6" opacity="1"/>
+<text x="79" y="204.16" font-size="21" text-anchor="end" font-weight="500" fill="#b2c3d9">384</text>
+<line x1="97" y1="196.16" x2="773" y2="196.16" stroke="#34475e" stroke-width="1.4" stroke-dasharray="4 6" opacity="1"/>
+<text x="79" y="138.88" font-size="21" text-anchor="end" font-weight="500" fill="#b2c3d9">512</text>
+<line x1="97" y1="130.88" x2="773" y2="130.88" stroke="#34475e" stroke-width="1.4" stroke-dasharray="4 6" opacity="1"/>
+<text x="97" y="425" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">0</text>
+<text x="181.48000000000002" y="425" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">16</text>
+<text x="265.96000000000004" y="425" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">32</text>
+<text x="434.92" y="425" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">64</text>
+<text x="603.88" y="425" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">96</text>
+<text x="772.84" y="425" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">128</text>
+<path d="M97,392.00 102.28,386.90 107.56,381.90 112.84,377.00 118.12,372.19 123.4,367.48 128.68,362.86 133.96,358.33 139.24,353.88 144.52,349.53 149.8,345.26 155.08,341.07 160.36,336.96 165.64,332.94 170.92000000000002,328.99 176.2,325.12 181.48000000000002,321.33 186.76,317.61 192.04000000000002,313.96 197.32,310.39 202.60000000000002,306.88 207.88,303.44 213.16000000000003,300.07 218.44,296.77 223.72,293.53 229,290.35 234.28,287.24 239.56,284.18 244.84,281.19 250.12,278.25 255.4,275.38 260.68,272.55 265.96000000000004,269.79 271.24,267.07 276.52,264.41 281.8,261.80 287.08000000000004,259.25 292.36,256.74 297.64,254.28 302.92,251.87 308.20000000000005,249.51 313.48,247.19 318.76,244.92 324.04,242.69 329.32000000000005,240.51 334.6,238.37 339.88,236.27 345.16,234.21 350.44,232.19 355.72,230.21 361,228.27 366.28000000000003,226.37 371.56,224.51 376.84000000000003,222.68 382.12,220.88 387.40000000000003,219.13 392.68,217.40 397.96000000000004,215.71 403.24,214.06 408.52000000000004,212.43 413.8,210.84 419.08000000000004,209.28 424.36,207.75 429.64000000000004,206.24 434.92,204.77 440.2,203.33 445.48,201.91 450.76,200.53 456.04,199.17 461.32,197.83 466.6,196.53 471.88,195.24 477.16,193.99 482.44,192.75 487.72,191.54 493,190.36 498.28000000000003,189.20 503.56,188.06 508.84000000000003,186.94 514.12,185.85 519.4000000000001,184.77 524.6800000000001,183.72 529.96,182.69 535.24,181.68 540.52,180.69 545.8,179.71 551.08,178.76 556.36,177.82 561.6400000000001,176.91 566.9200000000001,176.01 572.2,175.13 577.48,174.26 582.76,173.41 588.04,172.58 593.32,171.77 598.6,170.97 603.88,170.19 609.16,169.42 614.44,168.67 619.72,167.93 625,167.21 630.28,166.50 635.5600000000001,165.80 640.84,165.12 646.12,164.45 651.4,163.79 656.6800000000001,163.15 661.96,162.52 667.24,161.90 672.52,161.30 677.8000000000001,160.70 683.08,160.12 688.36,159.55 693.64,158.99 698.9200000000001,158.44 704.2,157.90 709.48,157.37 714.76,156.86 720.0400000000001,156.35 725.32,155.85 730.6,155.36 735.88,154.89 741.1600000000001,154.42 746.44,153.96 751.72,153.51 757,153.07 762.2800000000001,152.63 767.5600000000001,152.21 772.84,151.79 " stroke="#75dbff" stroke-width="4" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="181.48000000000002" cy="321.32967495672403" r="6" fill="#75dbff" opacity="1"/>
+<text x="181.48000000000002" y="304.32967495672403" font-size="23" text-anchor="middle" font-weight="700" fill="#75dbff">139</text>
+<circle cx="265.96000000000004" cy="269.7857854286222" r="6" fill="#75dbff" opacity="1"/>
+<text x="265.96000000000004" y="252.7857854286222" font-size="23" text-anchor="middle" font-weight="700" fill="#75dbff">240</text>
+<circle cx="434.92" cy="204.7725292032109" r="6" fill="#75dbff" opacity="1"/>
+<text x="434.92" y="187.7725292032109" font-size="23" text-anchor="middle" font-weight="700" fill="#75dbff">367</text>
+<circle cx="772.84" cy="151.79033192420104" r="6" fill="#75dbff" opacity="1"/>
+<text x="772.84" y="134.79033192420104" font-size="23" text-anchor="middle" font-weight="700" fill="#75dbff">471</text>
+<text x="775" y="367" font-size="22" text-anchor="end" font-weight="500" fill="#b2c3d9">横轴为 token 数</text>
+<line x1="34" y1="450" x2="806" y2="450" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="492" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">理论对照  ·  每次从 512 个专家中均匀选 10 个，假设不同 token 独立。</text>
+</svg>

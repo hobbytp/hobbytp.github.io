@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 472" width="840" height="472" role="img" aria-labelledby="title" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">同样两份财报，先后查还是同时查？</title>
+<rect x="0" y="0" width="840" height="472" rx="16" fill="#0e1a2f" opacity="1"/>
+<rect x="34" y="32" width="6" height="32" rx="3" fill="#67e8d4" opacity="1"/>
+<text x="56" y="58" font-size="30" text-anchor="start" font-weight="700" fill="#edf4fc">同样两份财报，先后查还是同时查？</text>
+<text x="805" y="56" font-size="19" text-anchor="end" font-weight="700" fill="#67e8d4">HYDRA</text>
+<line x1="34" y1="88" x2="806" y2="88" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<line x1="158" y1="144" x2="158" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="158" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">0</text>
+<line x1="248" y1="144" x2="248" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="248" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">2</text>
+<line x1="338" y1="144" x2="338" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="338" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">4</text>
+<line x1="428" y1="144" x2="428" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="428" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">6</text>
+<line x1="518" y1="144" x2="518" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="518" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">8</text>
+<line x1="608" y1="144" x2="608" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="608" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">10</text>
+<line x1="698" y1="144" x2="698" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="698" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">12</text>
+<line x1="788" y1="144" x2="788" y2="381" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="788" y="129" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">14</text>
+<text x="37" y="129" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">分钟</text>
+<text x="37" y="190" font-size="26" text-anchor="start" font-weight="500" fill="#edf4fc">轮流查</text>
+<rect x="158" y="154" width="266" height="51" rx="8" fill="#67e8d4" opacity="1"/>
+<text x="291" y="187.9" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">甲查表  6</text>
+<rect x="428" y="154" width="266" height="51" rx="8" fill="#8cb8ff" opacity="1"/>
+<text x="561" y="187.9" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">乙查表  6</text>
+<rect x="698" y="154" width="90" height="51" rx="8" fill="#ffd69a" opacity="1"/>
+<text x="743" y="187.2" font-size="22" text-anchor="middle" font-weight="700" fill="#081729">合并</text>
+<text x="37" y="298" font-size="26" text-anchor="start" font-weight="500" fill="#edf4fc">分头查</text>
+<rect x="158" y="236" width="266" height="49" rx="8" fill="#67e8d4" opacity="1"/>
+<text x="291" y="268.9" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">甲查表  6</text>
+<rect x="158" y="293" width="266" height="49" rx="8" fill="#8cb8ff" opacity="1"/>
+<text x="291" y="325.9" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">乙查表  6</text>
+<line x1="428" y1="260" x2="428" y2="320" stroke="#edf4fc" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<rect x="433" y="263" width="85" height="51" rx="8" fill="#ffd69a" opacity="1"/>
+<text x="475.5" y="296.2" font-size="22" text-anchor="middle" font-weight="700" fill="#081729">合并</text>
+<line x1="518" y1="291" x2="788" y2="291" stroke="#67e8d4" stroke-width="2" stroke-dasharray="7 7" opacity="1"/>
+<line x1="788" y1="278" x2="788" y2="305" stroke="#67e8d4" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="652" y="275" font-size="25" text-anchor="middle" font-weight="700" fill="#67e8d4">省 6 分钟</text>
+<text x="518" y="380" font-size="25" text-anchor="middle" font-weight="700" fill="#67e8d4">8 分钟</text>
+<text x="793" y="380" font-size="25" text-anchor="end" font-weight="500" fill="#b2c3d9">14 分钟</text>
+<line x1="34" y1="405" x2="806" y2="405" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="447" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">示例  ·  两次查表各用 6 分钟，合并用 2 分钟。忽略通信开销。</text>
+</svg>

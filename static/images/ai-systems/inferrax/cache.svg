@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 458" width="840" height="458" role="img" aria-labelledby="title" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">缓存上限与实际占用相差多少？</title>
+<rect x="0" y="0" width="840" height="458" rx="16" fill="#0e1a2f" opacity="1"/>
+<rect x="34" y="32" width="6" height="32" rx="3" fill="#75dbff" opacity="1"/>
+<text x="56" y="58" font-size="30" text-anchor="start" font-weight="700" fill="#edf4fc">缓存上限与实际占用相差多少？</text>
+<text x="805" y="56" font-size="19" text-anchor="end" font-weight="700" fill="#75dbff">INFERRAX</text>
+<line x1="34" y1="88" x2="806" y2="88" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="133" font-size="22" text-anchor="start" font-weight="500" fill="#b2c3d9">上限</text>
+<text x="160" y="133" font-size="22" text-anchor="start" font-weight="500" fill="#b2c3d9">热态解码（token/s）</text>
+<text x="794" y="133" font-size="22" text-anchor="end" font-weight="500" fill="#b2c3d9">进程峰值</text>
+<text x="36" y="191" font-size="23" text-anchor="start" font-weight="600" fill="#edf4fc">12 GiB</text>
+<rect x="160" y="165" width="59.925000000000004" height="34" rx="5" fill="#75dbff" opacity="1"/>
+<text x="234.925" y="191" font-size="24" text-anchor="start" font-weight="700" fill="#75dbff">25.5</text>
+<text x="794" y="191" font-size="24" text-anchor="end" font-weight="550" fill="#edf4fc">16.08 GiB</text>
+<text x="36" y="247" font-size="23" text-anchor="start" font-weight="600" fill="#edf4fc">16 GiB</text>
+<rect x="160" y="221" width="124.08" height="34" rx="5" fill="#75dbff" opacity="1"/>
+<text x="299.08" y="247" font-size="24" text-anchor="start" font-weight="700" fill="#75dbff">52.8</text>
+<text x="794" y="247" font-size="24" text-anchor="end" font-weight="550" fill="#edf4fc">20.32 GiB</text>
+<text x="36" y="303" font-size="23" text-anchor="start" font-weight="600" fill="#edf4fc">19 GiB</text>
+<rect x="160" y="277" width="214.085" height="34" rx="5" fill="#d1adff" opacity="1"/>
+<text x="389.08500000000004" y="303" font-size="24" text-anchor="start" font-weight="700" fill="#d1adff">91.1</text>
+<text x="794" y="303" font-size="24" text-anchor="end" font-weight="550" fill="#edf4fc">23.19 GiB</text>
+<text x="36" y="359" font-size="23" text-anchor="start" font-weight="600" fill="#edf4fc">28 GiB</text>
+<rect x="160" y="333" width="376.235" height="34" rx="5" fill="#75dbff" opacity="1"/>
+<text x="551.235" y="359" font-size="24" text-anchor="start" font-weight="700" fill="#75dbff">160.1</text>
+<text x="794" y="359" font-size="24" text-anchor="end" font-weight="550" fill="#edf4fc">24.95 GiB</text>
+<line x1="160" y1="156" x2="160" y2="375" stroke="#edf4fc" stroke-width="1.2" stroke-dasharray="none" opacity="1"/>
+<line x1="34" y1="391" x2="806" y2="391" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="433" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">项目实测  ·  M5 Max 64 GiB，短提示，MXFP4 + MTP，贪心解码。</text>
+</svg>

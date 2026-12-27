@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 438" width="840" height="438" role="img" aria-labelledby="title" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">选块提前两层，读取只有一层时间</title>
+<rect x="0" y="0" width="840" height="438" rx="16" fill="#0e1a2f" opacity="1"/>
+<rect x="34" y="32" width="6" height="32" rx="3" fill="#f7bd68" opacity="1"/>
+<text x="56" y="58" font-size="30" text-anchor="start" font-weight="700" fill="#edf4fc">选块提前两层，读取只有一层时间</text>
+<text x="805" y="56" font-size="19" text-anchor="end" font-weight="700" fill="#f7bd68">MFLASHKV</text>
+<line x1="34" y1="88" x2="806" y2="88" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="168" font-size="23" text-anchor="start" font-weight="500" fill="#edf4fc">主计算</text>
+<text x="36" y="253" font-size="23" text-anchor="start" font-weight="500" fill="#edf4fc">选块</text>
+<text x="36" y="338" font-size="23" text-anchor="start" font-weight="500" fill="#edf4fc">远端 I/O</text>
+<rect x="160" y="126" width="170" height="66" rx="8" fill="#92a6c5" opacity="1"/>
+<text x="245" y="167.05" font-size="23" text-anchor="middle" font-weight="700" fill="#081729">ℓ−2 的 MoE</text>
+<rect x="336" y="126" width="276" height="66" rx="8" fill="#83d6ff" opacity="1"/>
+<text x="474" y="167.4" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">第 ℓ−1 层</text>
+<rect x="618" y="126" width="186" height="66" rx="8" fill="#f7bd68" opacity="1"/>
+<text x="711" y="167.4" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">ℓ 层注意力</text>
+<rect x="160" y="215" width="170" height="58" rx="8" fill="#bbcdf0" opacity="1"/>
+<text x="245" y="251.7" font-size="22" text-anchor="middle" font-weight="700" fill="#081729">索引与去重</text>
+<rect x="336" y="300" width="244" height="58" rx="8" fill="#83d6ff" opacity="1"/>
+<text x="458" y="337.05" font-size="23" text-anchor="middle" font-weight="700" fill="#081729">批量读取到 HBM</text>
+<line x1="160" y1="190" x2="160" y2="216" stroke="#bbcdf0" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<path d="M330 244 H336 V329" stroke="#83d6ff" stroke-width="2" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580 329 H615 V201 l-7 9 m7 -9 l7 9" stroke="#f7bd68" stroke-width="3" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="615" y1="195" x2="615" y2="364" stroke="#f7bd68" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="637" y="279" font-size="22" text-anchor="start" font-weight="600" fill="#f7bd68">最晚就绪</text>
+<text x="637" y="310" font-size="22" text-anchor="start" font-weight="600" fill="#f7bd68">时刻</text>
+<text x="578" y="257" font-size="22" text-anchor="end" font-weight="500" fill="#b2c3d9">可与计算重叠</text>
+<line x1="34" y1="371" x2="806" y2="371" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="413" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">简化时序  ·  参考论文式 1–2。各段长度示意，未按实测时间绘制。</text>
+</svg>

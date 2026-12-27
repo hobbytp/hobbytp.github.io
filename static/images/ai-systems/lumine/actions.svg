@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 453" width="840" height="453" role="img" aria-labelledby="title" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">一张截图，六段按键</title>
+<rect x="0" y="0" width="840" height="453" rx="16" fill="#0e1a2f" opacity="1"/>
+<rect x="34" y="32" width="6" height="32" rx="3" fill="#c9a3ff" opacity="1"/>
+<text x="56" y="58" font-size="30" text-anchor="start" font-weight="700" fill="#edf4fc">一张截图，六段按键</text>
+<text x="805" y="56" font-size="19" text-anchor="end" font-weight="700" fill="#c9a3ff">LUMINE 2</text>
+<line x1="34" y1="88" x2="806" y2="88" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="37" y="151" font-size="24" text-anchor="start" font-weight="500" fill="#edf4fc">画面采样</text>
+<line x1="188" y1="141" x2="789" y2="141" stroke="#34475e" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<circle cx="189" cy="141" r="8" fill="#c9a3ff" opacity="1"/>
+<circle cx="788" cy="141" r="8" fill="#c9a3ff" opacity="1"/>
+<text x="205" y="149" font-size="23" text-anchor="start" font-weight="600" fill="#c9a3ff">0 ms</text>
+<text x="772" y="149" font-size="23" text-anchor="end" font-weight="600" fill="#c9a3ff">200 ms</text>
+<text x="238" y="210" font-size="23" text-anchor="middle" font-weight="600" fill="#b2c3d9">K1</text>
+<line x1="188" y1="175" x2="188" y2="360" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="338" y="210" font-size="23" text-anchor="middle" font-weight="600" fill="#b2c3d9">K2</text>
+<line x1="288" y1="175" x2="288" y2="360" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="438" y="210" font-size="23" text-anchor="middle" font-weight="600" fill="#b2c3d9">K3</text>
+<line x1="388" y1="175" x2="388" y2="360" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="538" y="210" font-size="23" text-anchor="middle" font-weight="600" fill="#b2c3d9">K4</text>
+<line x1="488" y1="175" x2="488" y2="360" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="638" y="210" font-size="23" text-anchor="middle" font-weight="600" fill="#b2c3d9">K5</text>
+<line x1="588" y1="175" x2="588" y2="360" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="738" y="210" font-size="23" text-anchor="middle" font-weight="600" fill="#b2c3d9">K6</text>
+<line x1="688" y1="175" x2="688" y2="360" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<line x1="788" y1="175" x2="788" y2="360" stroke="#34475e" stroke-width="1.5" stroke-dasharray="5 6" opacity="1"/>
+<text x="37" y="263" font-size="23" text-anchor="start" font-weight="500" fill="#edf4fc">按键 W</text>
+<text x="37" y="332" font-size="23" text-anchor="start" font-weight="500" fill="#edf4fc">按键 D</text>
+<rect x="190" y="229" width="296" height="50" rx="8" fill="#c9a3ff" opacity="1"/>
+<text x="338" y="262.4" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">持续按住 W</text>
+<rect x="390" y="295" width="296" height="50" rx="8" fill="#72dfba" opacity="1"/>
+<text x="538" y="328.4" font-size="24" text-anchor="middle" font-weight="700" fill="#081729">持续按住 D</text>
+<path d="M694 260 H782 M694 272 H782" stroke="#b2c3d9" stroke-width="1.5" fill="none" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="738" y="330" font-size="21" text-anchor="middle" font-weight="500" fill="#b2c3d9">松开</text>
+<line x1="34" y1="386" x2="806" y2="386" stroke="#34475e" stroke-width="2" stroke-dasharray="none" opacity="1"/>
+<text x="36" y="428" font-size="21" text-anchor="start" font-weight="500" fill="#b2c3d9">编码示例  ·  每格约 33 毫秒。相邻两格都有同一个键时，无须重复按下。</text>
+</svg>
