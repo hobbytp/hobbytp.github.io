@@ -5215,6 +5215,67 @@
         "767eb78: The experimental `grep-code` tool takes `-o` (only the matching text) and `-v` (the lines that do not match), and accepts a list of up to 4 paths, as ripgrep does.",
         "c8bbefa: The hosted server logs the argument names, never the values, of an experimental code tool call that it refuses."
       ]
+    },
+    "margrop/wrong-notebook@v2026.12.26": {
+      "tag": "v2026.12.26",
+      "highlights": [
+        "简化 AI 设置页交互与渐进式折叠布局",
+        "support per-task thinking level policy and cross-model clamping",
+        "桌面版支持可选的局域网安全访问",
+        "支持 Debian/Ubuntu APT 源自动发布并同步 README 与 Wiki"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612270103": {
+      "tag": "gui-v1.0.202612270103",
+      "highlights": [
+        "**Version:** `1.0.202612270103` (build `202612270103`)",
+        "**File:** `NxNative-1.0.202612270103.dmg`",
+        "**SHA-256:** `d6c9926a83ee4daa55da3baf6efabb2133bd6b1bc7fbb05918d93b283413914e`"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.37": {
+      "tag": "v2.100.37",
+      "highlights": [
+        "Reserve the expected size of a compressed request and raise the shared default to 1 GiB",
+        "Keep a pooled request on its account while other requests rotate",
+        "Describe how a compressed request's reservation settles and waits",
+        "#10284 fix(server): reserve the expected size of a compressed request and raise the shared default to 1 GiB @lidge-jun"
+      ]
+    },
+    "michael-denyer/pstack-claude@v1.0.3": {
+      "tag": "v1.0.3",
+      "highlights": [
+        "On Antigravity, the SessionStart hook in [agy-context.awk](plugins/pstack/hooks/agy-context.awk) now accepts Gemini, Claude, GPT-, and Orchestrator (...) model "
+      ]
+    },
+    "othmanadi/planning-with-files@v3.36.0": {
+      "tag": "v3.36.0",
+      "highlights": [
+        "[Furkan Yıldız (@xfurqan0)]( fixed the Windows Codex dispatcher and added regression tests ([#422](",
+        "[Tanmay Shah (@TanmayShah29)]( caught a gap in the UTF-8 test during [review of #422]("
+      ]
+    },
+    "alishahryar1/free-claude-code@v6.20.3": {
+      "tag": "v6.20.3",
+      "highlights": [
+        "patch: Stop overriding OpenCode compaction settings",
+        "@Engsam1990 made their first contribution in"
+      ]
+    },
+    "garrytan/gbrain@v0.60.889.0": {
+      "tag": "v0.60.889.0",
+      "highlights": [
+        "`--dry-run` is now refused (exit 2, before anything runs) on every gbrain command form that has no preview.",
+        "A purge job that names no scope (gbrain jobs submit purge, or the submit_job tool) now only erases deleted pages past their restore window.",
+        "The dream cycle no longer skips transcripts that contain the word medical or therapy.",
+        "A paid run you start and approve no longer has a spending limit you did not set."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.7": {
+      "tag": "langchain-core==1.9.7",
+      "highlights": [
+        "Changes since langchain-core==1.9.6 release(core): 1.9.7 (42663) fix(core): default to empty properties in BaseTool.args (39916) chore(core): add @override anno"
+      ]
     }
   }
 }
