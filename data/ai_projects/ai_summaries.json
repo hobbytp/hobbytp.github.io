@@ -5276,6 +5276,123 @@
       "highlights": [
         "Changes since langchain-core==1.9.6 release(core): 1.9.7 (42663) fix(core): default to empty properties in BaseTool.args (39916) chore(core): add @override anno"
       ]
+    },
+    "zseven-w/craft-flow@v0.5.9": {
+      "tag": "v0.5.9",
+      "highlights": [
+        "改进项目窗口定位。使用带标签页标识的浏览器时，「查看原项目」会带上更完整的定位信息。",
+        "更新了三平台的安装说明和下载入口。感谢 @kuasha420 在 [#21]( 贡献 Linux 支持。[Windows x64]( 和 [Linux]( 分别提供独立预览包。",
+        "0.5.0 至 0.5.8 正式版可在「设置 → 检查更新」升级。其他版本请下载 Mac ZIP 手动安装。"
+      ]
+    },
+    "stablyai/orca@v1.4.324": {
+      "tag": "v1.4.324",
+      "highlights": [
+        "**Spot agent-driven browser tabs.** Browser tabs controlled by an agent show a soft violet inner glow and a larger cursor over the site icon in the tab strip.",
+        "✅ **Available now:** [Download the Android APK](",
+        "⏳ **Google Play:** pending Google’s review",
+        "**Paste spreadsheet cells into Orca's Markdown editor.** They become an editable table."
+      ]
+    },
+    "googlecloudplatform/knowledge-compiler@v1.4.7": {
+      "tag": "v1.4.7",
+      "highlights": [
+        "**Mixed-Identifier CJK Tokenization & Subdirectory-Scoped 1-Hop Graph Expansion (`scripts/vault_query.py`)**:",
+        "Emits adjacent 2-character CJK/Kana/Hangul bigrams inside mixed-script identifiers (`AI模型`, `GCP東京1`, `推理v2`, `AI모델`) without 2× CamelCase wrapper double-counting (#43, #44",
+        "**Graph Path Resolution, Multiline Inline-Code Protection & Subfolder Pattern Sync (`scripts/vault_graph.py`, `scripts/vault_correct.py`, `scripts/sync_patterns.py`)**:",
+        "Resolves local relative Markdown `.md` links strictly by exact vault path instead of falling back to unrelated same-basename notes in other folders (#48"
+      ]
+    },
+    "esengine/estella@v0.138.2": {
+      "tag": "v0.138.2",
+      "highlights": [
+        "Added - When the graphics process ends, main-errors.log says how much work the editor and the game had given it. A gpu-work entry for each names the graphics ba"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.57": {
+      "tag": "engine-v0.1.57",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.57). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612280132": {
+      "tag": "gui-v1.0.202612280132",
+      "highlights": [
+        "**Version:** `1.0.202612280132` (build `202612280132`)",
+        "**File:** `NxNative-1.0.202612280132.dmg`",
+        "**SHA-256:** `1e65d0dda9c67626b61f93d3ff65a6be7523d88971c7b3fb96af6eb946cb4e3e`"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.29": {
+      "tag": "v0.1.29",
+      "highlights": [
+        "**You run Graphicle on a computer that other people also have accounts on.** They could get at keys and passwords the running server can read, or at your workspace.",
+        "**You host Graphicle for several workspaces with different owners.** The owner of one workspace could get at keys and passwords of the server.",
+        "**You give keys to people you do not fully trust,** also keys that may only read. One request with such a key could stop the server.",
+        "**Update.** `brew upgrade graphicle`, run the install script again, or take the program from the release page. Check with `graphicle --version`: it must say 0.1.29 or later."
+      ]
+    },
+    "wuyoscar/gpt-image2-skill@v0.5.0": {
+      "tag": "v0.5.0",
+      "highlights": [
+        "**Clearer docs.** Both READMEs are rewritten in plainer language, and the install docs are organized by agent."
+      ]
+    },
+    "glanderness/beeftv@v3.0.5": {
+      "tag": "v3.0.5",
+      "highlights": [
+        "**账号余额实时刷新与原地用量账单**（#1087 / #1090 / #1093）：任务结束后自动刷新账户余额并实时推送更新界面；「设置 → 账号与余额」新增轻量原地用量、消费明细、充值记录与积分有效期查看。",
+        "**视频超分智能选型、剪辑导出与桌面稳定性修复**（#1059 / #1063 / #1081）：视频超分改为按视频时长上限自动选择可用模型，如实展示中文失败原因并支持长任务进度与退避轮询；修复 macOS 内置剪辑转场/倍速滤镜缺失及本地渲染误报问题；支持外部 MCP 离线先握手、懒连接热刷新与存储迁移自动跟随。"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.38": {
+      "tag": "v2.100.38",
+      "highlights": [
+        "Defer MCP SDK imports until a client or server starts",
+        "Carry wave 2g (auto mode classifier usage, orca codex routing, omo role layout & restore)",
+        "Carry Telnyx, OpenLux, and AIGROW API-key presets",
+        "Follow Codex 16-model spawn window, flag dead roster picks, and add opt-in Any model"
+      ]
+    },
+    "tt-a1i/archify@v3.5.0": {
+      "tag": "v3.5.0",
+      "highlights": [
+        "release: publish v3.4.0 stable update manifest",
+        "chore: sync dev with main and start v3.4.1-dev.1 cycle",
+        "docs(site,geo,readme): sync v3.4.0 positioning hero, GEO fact spine, and compare pages to dev",
+        "docs(site,geo,readme): refresh v3.4.0 positioning hero, GEO fact spine, and compare pages"
+      ]
+    },
+    "twigpine/openclaude@v0.40.0": {
+      "tag": "v0.40.0",
+      "highlights": [
+        "**compact:** implement cached microcompact decision module ([#2699]( ([5921f6b](",
+        "**compact:** per-provider compaction model ([#2701]( ([47306dc](",
+        "**openrouter:** attribute usage to OpenClaude ([#2697]( ([a0f8227](",
+        "**openrouter:** cache prompts for Claude models ([#2698]( ([681af72]("
+      ]
+    },
+    "othmanadi/planning-with-files@v3.37.0": {
+      "tag": "v3.37.0",
+      "highlights": [
+        "The guide asks agents to test each reported defect separately through the public API and preserve the limits and exceptions in the request.",
+        "[@Oscar-Williams]( fixed the Pi progress preview and added regression tests for all three cases ([#428](",
+        "[@TanmayShah29]( verified the Pi fix against the previous code and compared the preview with `tail -n 20` on macOS ([#428]("
+      ]
+    },
+    "garrytan/gbrain@v0.60.890.0": {
+      "tag": "v0.60.890.0",
+      "highlights": [
+        "A stdio server that names a member (gbrain serve --stdio-member, or config mcp.stdio_member) now answers only while that member is enabled."
+      ]
+    },
+    "getzep/graphiti@mcp-v2.0.0": {
+      "tag": "mcp-v2.0.0",
+      "highlights": [
+        "**Use `http` or `stdio` for transport.** If your configuration specifies `sse`, update it before starting the server. HTTP clients use the `/mcp/` endpoint.",
+        "**Build communities separately.** Remove `update_communities` from `add_memory` calls. Call `build_communities` with `group_ids` when you want to refresh community summaries.",
+        "**Use Python 3.11 or later** when running from source."
+      ]
     }
   }
 }

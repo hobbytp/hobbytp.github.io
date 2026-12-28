@@ -1,9 +1,9 @@
 {
-  "week": "2026-W52",
-  "date": "2026-12-21",
-  "title": "AI 开源项目周报 (2026-W52)：lemo-opuscar、taste-skill、craft-flow 等新锐项目入库与生态追踪",
-  "description": "汇总 2026-W52 周期内 @hobbytp GitHub Stars 最新收录的 AI 开源项目（lemo-opuscar、taste-skill、craft-flow 等）、核心框架版本迭代要点与 CHAOSS 健康度追踪。",
-  "url": "/zh/projects/weekly/2026-w52/",
+  "week": "2026-W53",
+  "date": "2026-12-28",
+  "title": "AI 开源项目周报 (2026-W53)：lemo-opuscar、taste-skill、craft-flow 等新锐项目入库与生态追踪",
+  "description": "汇总 2026-W53 周期内 @hobbytp GitHub Stars 最新收录的 AI 开源项目（lemo-opuscar、taste-skill、craft-flow 等）、核心框架版本迭代要点与 CHAOSS 健康度追踪。",
+  "url": "/zh/projects/weekly/2026-w53/",
   "newly_starred_sample": [
     "lemo-opuscar",
     "taste-skill",
@@ -11,8 +11,8 @@
     "orca"
   ],
   "release_sample": [
-    "nxnative gui-v1.0.202612210123",
-    "BeefTV v3.0.1",
-    "wrong-notebook v2026.12.20"
+    "nxnative gui-v1.0.202612280132",
+    "openclaude v0.40.0",
+    "GPT-Image2-Skill v0.5.0"
   ]
 }
