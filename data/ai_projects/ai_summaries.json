@@ -5393,6 +5393,74 @@
         "**Build communities separately.** Remove `update_communities` from `add_memory` calls. Call `build_communities` with `group_ids` when you want to refresh community summaries.",
         "**Use Python 3.11 or later** when running from source."
       ]
+    },
+    "stablyai/orca@v1.4.326": {
+      "tag": "v1.4.326",
+      "highlights": [
+        "**A new, cleaner sidebar view** that puts threads and workspaces in one list.",
+        "**Start a chat without picking a project** directly from the new start page.",
+        "**Send GitLab, Linear, and Jira tasks to bots.** From any GitLab, Linear, or Jira task (and on your phone), choose **Send to bot…** to kick off a bot in a new chat.",
+        "**Adjust reasoning effort from the keyboard.** Press **Shift+↑** and **Shift+↓** in chat to step reasoning effort up or down."
+      ]
+    },
+    "wrong-nebula/sculta@v0.6.0": {
+      "tag": "v0.6.0",
+      "highlights": [
+        "Contributors were asked for their consent in #362. Code and tests from contributors who had not agreed were rewritten for this release.",
+        "v0.5.1 and earlier releases stay under the license they were published with.",
+        "**`hull(...)` and `imprint(...)`** could write a different file on each run from the same script. They now give identical output every time.",
+        "The same fix applies to hole filling, one-sided surfaces, DAE files that don't say which source holds the positions, STEP colour order, workplane faces and the print check."
+      ]
+    },
+    "pbakaus/impeccable@skill-v4.13.22": {
+      "tag": "skill-v4.13.22",
+      "highlights": [
+        "Impeccable 4.13.22 (beta). What's new: https://impeccable.style/changelog/v4.13.22. Beta users: npx impeccable@beta update --channel beta"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612290319": {
+      "tag": "gui-v1.0.202612290319",
+      "highlights": [
+        "**Version:** `1.0.202612290319` (build `202612290319`)",
+        "**File:** `NxNative-1.0.202612290319.dmg`",
+        "**SHA-256:** `4fbfd56c301f3281f9166fb1ae67dadd4d4a8bb046e7318a769eb4b65c8b1346`"
+      ]
+    },
+    "glanderness/beeftv@v3.0.6": {
+      "tag": "v3.0.6",
+      "highlights": [
+        "**中英双语界面与网页版工作台统一升级**（#1102 / #1110）：新增中英双语（简体中文 / English）界面支持（可在「设置 → 通用设置 → 界面语言」切换），并按站点域名动态切换官网与文档链接；网页版未登录首页统一为与桌面端一致的创作启动台与实时案例墙，支持明暗主题切换、移动端适配及登录后自动保留草稿。"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.37.1": {
+      "tag": "v3.37.1",
+      "highlights": [
+        "The shell list now counts the first phase when a UTF-8 byte order mark precedes its heading.",
+        "[Johannes Duman (@johannesduman)]( reported the rejected phase, found the incorrect completion count and fixed both in sh and PowerShell ([#431](",
+        "[@hyofeng]( kept named plans separate from the root plan in both plugins and added regression tests ([#429]("
+      ]
+    },
+    "garrytan/gbrain@v0.60.893.0": {
+      "tag": "v0.60.893.0",
+      "highlights": [
+        "The code of the first Rust engine, retired earlier (`rust_engine_retired_gbra1976`), is gone from this release.",
+        "The first Rust engine, an experiment that was off by default, is retired, and its commands stop working in this release.",
+        "gbrain no longer fills thin pages, because doing so could replace what you had written on a page with whatever the model answered, a question or an apology included.",
+        "Three search settings are deprecated and will be removed on or after 2027-01-19: search.alias_token_hop, search.keyword_phrase and search.title_qualified."
+      ]
+    },
+    "openclaw/openclaw@v2026.12.22": {
+      "tag": "v2026.12.22",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "langchain-ai/langchain@langchain-core==1.9.8": {
+      "tag": "langchain-core==1.9.8",
+      "highlights": [
+        "Changes since langchain-core==1.9.7 release(core): 1.9.8 (42700) fix(core): keep declared message fields when converting message dicts (42696)"
+      ]
     }
   }
 }
