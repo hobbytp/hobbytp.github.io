@@ -5461,6 +5461,101 @@
       "highlights": [
         "Changes since langchain-core==1.9.7 release(core): 1.9.8 (42700) fix(core): keep declared message fields when converting message dicts (42696)"
       ]
+    },
+    "zseven-w/craft-flow@v0.5.10": {
+      "tag": "v0.5.10",
+      "highlights": [
+        "发送前会再次核对原对话和草稿。切换了页面、改动了输入或无法确认工作区时，插件会停止发送。音乐任务进行中会阻止切换浏览器。",
+        "Ego-lite 直接接收 MP3，核对文件和时长后导入工程。时间线已有配乐时，新曲保存在「工程音轨」。音乐使用独立积分，单次费用可能未知。结果不明时先检查原对话，避免重复发送。",
+        "0.5.0 至 0.5.9 正式版可在「设置 → 检查更新」升级。更早版本请手动安装 Mac ZIP。"
+      ]
+    },
+    "stablyai/orca@v1.4.327": {
+      "tag": "v1.4.327",
+      "highlights": [
+        "**A new smoother agent status loader.** Working agents now show moving dots in place of the spinning yellow ring, on for everyone. To go back"
+      ]
+    },
+    "google/three-live@v2.1.0": {
+      "tag": "v2.1.0",
+      "highlights": [
+        "**Three-Live Studio (Web, Android, iOS & Local Bridge):**",
+        "**Photo Liv"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.58": {
+      "tag": "engine-v0.1.58",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.58). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "hkuds/deeptutor@v1.8.0": {
+      "tag": "v1.8.0",
+      "highlights": [
+        "DeepTutor v1.8.0 Release Notes Release Date: 2026.12.29 Since [v1.7.7](ver1-7-7.md), DeepTutor ships a focused workspace layout with top tab bars, rebuilds mode"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612300218": {
+      "tag": "gui-v1.0.202612300218",
+      "highlights": [
+        "**Version:** `1.0.202612300218` (build `202612300218`)",
+        "**File:** `NxNative-1.0.202612300218.dmg`",
+        "**SHA-256:** `b5107ee1a0a2e46f849f17f7512d401b774b66d3ce083c3f3cf2abe766110d50`"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.39": {
+      "tag": "v2.100.39",
+      "highlights": [
+        "**Multi-home Windows `\\opencodex-proxy` Task Scheduler stop/update block:** applies *only* when upgrading from `v2.100.38` and is fixed in `v2.100.39` .",
+        "Default-open delegation, account quota probe and pool selector",
+        "Add standalone Codex (App Server) provider adapter",
+        "Add pure zero-I/O ocx-core-wasm Rust crate and TypeScript bridge"
+      ]
+    },
+    "codewhale-hq/codewhale@v0.10.6": {
+      "tag": "v0.10.6",
+      "highlights": [
+        "What's in v0.10.6 Upgrade notes Computer Use and ChatGPT. On macOS and Windows x64, open /plugin and choose Computer Use. It starts off for new users. Turning i"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.37.2": {
+      "tag": "v3.37.2",
+      "highlights": [
+        "The [Forks & Extensions table]( now lists [PWF Interview]( a community Codex skill for resuming a requirements or design interview at the next open question ([#433](",
+        "[Furkan Yıldız (@xfurqan0)]( fixed Copilot’s plan selection at startup and tested both shells ([#435](",
+        "[@gu-xionghong]( preserved shared plan permissions and covered the case where the replacement already has the right group ([#434](",
+        "[Jiekai Wang (@lutaria)]( built PWF Interview and shared its integration tests ([#433]("
+      ]
+    },
+    "openclaw/openclaw@v2026.12.23": {
+      "tag": "v2026.12.23",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "anomalyco/opencode@v2.7.0": {
+      "tag": "v2.7.0",
+      "highlights": [
+        "**New `opencode_api` permission**: `opencode://` requests use `opencode_api` (for example `POST /api"
+      ]
+    },
+    "upstash/context7@@upstash/context7-mcp@4.9.21": {
+      "tag": "@upstash/context7-mcp@4.9.21",
+      "highlights": [
+        "0140d29: Add `query` to `get-upgrade-guide`: the tool returns only the changes that match it, or a short overview of the whole upgrade, instead of long pages.",
+        "0787f1a: The hosted instructions A/B test leaves out callers with experimental tools: they keep the instructions of those tools.",
+        "b7915d6: The hosted server can give an experimental tool to a percentage of the callers who did not turn on any. Each tool's percentage starts at 0."
+      ]
+    },
+    "langchain-ai/langgraph@checkpointpostgres==3.3.1": {
+      "tag": "checkpointpostgres==3.3.1",
+      "highlights": [
+        "release(checkpoint-postgres): 3.3.1",
+        "feat(checkpoint-postgres): prune threads that use a DeltaChannel",
+        "release(checkpoint): 4.4.2, langgraph 1.3.6",
+        "release(checkpoint): 4.4.1"
+      ]
     }
   }
 }
