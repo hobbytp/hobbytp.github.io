@@ -5556,6 +5556,88 @@
         "release(checkpoint): 4.4.2, langgraph 1.3.6",
         "release(checkpoint): 4.4.1"
       ]
+    },
+    "zseven-w/craft-flow@v0.6.0": {
+      "tag": "v0.6.0",
+      "highlights": [
+        "Craft Flow 0.6.0 · Mac 正式版 [下载 Mac 正式版](https://github.com/ZSeven-W/craft-flow/releases/download/v0.6.0/Craft-Flow-0.6.0-Mac.zip) · [SHA-256](https://github.com"
+      ]
+    },
+    "stablyai/orca@v1.4.328": {
+      "tag": "v1.4.328",
+      "highlights": [
+        "Custom agents, Workspaces tab on mobile Install custom ACP and CLI agents in Settings → Agents, and open Workspaces straight from its own tab on mobile Home. 💡 "
+      ]
+    },
+    "google/three-live@v2.2.1": {
+      "tag": "v2.2.1",
+      "highlights": [
+        "[2.2.1] - 2026-12-31 Fixed - Android libraries on JitPack: 2.2.0 failed to build there, so com.github.google.three-live::v2.2.0 doesn't exist. Use v2.2.1. The c"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202612310244": {
+      "tag": "gui-v1.0.202612310244",
+      "highlights": [
+        "**Version:** `1.0.202612310244` (build `202612310244`)",
+        "**File:** `NxNative-1.0.202612310244.dmg`",
+        "**SHA-256:** `f55e0b0a4311026111b77ebdd65594c52d4920698bfa208472780f75c5d5f1fe`"
+      ]
+    },
+    "graphicle-ai/graphicle@v0.1.30": {
+      "tag": "v0.1.30",
+      "highlights": [
+        "Sign in to the web app again after the update, for example with",
+        "Large PostgreSQL stores: the first start changes the tables and builds new",
+        "Redis queues: let the queue run empty, then update and restart the",
+        "A worker beside a server with a public address is started with"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.40": {
+      "tag": "v2.100.40",
+      "highlights": [
+        "Unify backend, CLI, macOS menu bar, and Tauri displays to remaining percentage (% left)",
+        "Add file-size v2, repo bloat ratchets, and source-oracle ban",
+        "Harmonize dashboard layout, surface tokens, action hierarchy, and responsive overlays",
+        "Unify all quota displays and meters to remaining percentage (% left)"
+      ]
+    },
+    "thu-maic/openmaic@v1.8.0": {
+      "tag": "v1.8.0",
+      "highlights": [
+        "1.8.0 introduces a standalone Runtime kernel with a public client contract, the openmaic command-line interface, and zero-setup bundled PostgreSQL 16 for source"
+      ]
+    },
+    "michael-denyer/pstack-claude@v1.0.4": {
+      "tag": "v1.0.4",
+      "highlights": [
+        "Grok Build and OpenCode skills that mine or audit a transcript now tell the agent to read that runtime's own history, and to write skill copies into that runtim"
+      ]
+    },
+    "garrytan/gbrain@v0.60.895.0": {
+      "tag": "v0.60.895.0",
+      "highlights": [
+        "When your brain's drive isn't there, GBrain stops and says so. It no longer starts an empty brain in its place.",
+        "After a power cut, repairing a PGLite brain no longer loses rows that were saved, and it keeps a complete copy of the old folder.",
+        "`gbrain migrate --force` keeps a copy of the brain it replaces, and says so first.",
+        "Two files with the same page name no longer overwrite each other's page, and notes ending in `.MD` are read like all others."
+      ]
+    },
+    "pimzino/spec-workflow-mcp@v3.1.0": {
+      "tag": "v3.1.0",
+      "highlights": [
+        "The dashboard sends `Cross-Origin-Resource-Policy: same-origin`, so browsers do not let other websites load its files.",
+        "Changing the status of a task no longer brings `tasks.md` back when it was deleted at the same moment.",
+        "Implementation logs with Windows line endings are read correctly, so you can filter them by task."
+      ]
+    },
+    "agentgateway/agentgateway@v1.9.0": {
+      "tag": "v1.9.0",
+      "highlights": [
+        "Surpassed 150 million container image pulls (up from just 100k at the start of the year)",
+        "Grew from 1,500 to 7,000+ GitHub stars.",
+        "Grew from 53 to 374 unique contributors.",
+        "Grew from 14 to 76 contributing organizations."
+      ]
     }
   }
 }
