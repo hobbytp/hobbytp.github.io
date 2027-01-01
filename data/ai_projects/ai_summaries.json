@@ -5638,6 +5638,85 @@
         "Grew from 53 to 374 unique contributors.",
         "Grew from 14 to 76 contributing organizations."
       ]
+    },
+    "stablyai/orca@v1.4.329": {
+      "tag": "v1.4.329",
+      "highlights": [
+        "🎆 Happy New Year! Thank you to everyone in our community for supporting Orca in 2026. Every piece of feedback, every share, and every moment you spent with us k"
+      ]
+    },
+    "google/three-live@v2.2.2": {
+      "tag": "v2.2.2",
+      "highlights": [
+        "**Shadows under eaves and overhangs (Web):** low sun no longer leaks light under them."
+      ]
+    },
+    "margrop/wrong-notebook@v2026.12.31": {
+      "tag": "v2026.12.31",
+      "highlights": [
+        "为桌面单机版增加 GitHub/CNB 双源择优与全自动静默更新机制",
+        "智能练习页支持直接打印本题与导出 Markdown",
+        "百度网盘同步改为上传全部各平台安装包",
+        "正式版自动同步常用安装包至百度网盘固定目录"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202701010233": {
+      "tag": "gui-v1.0.202701010233",
+      "highlights": [
+        "**Version:** `1.0.202701010233` (build `202701010233`)",
+        "**File:** `NxNative-1.0.202701010233.dmg`",
+        "**SHA-256:** `d6fdc22381987298a632a3b0562ad6323fc8634a2c2ab599ee6b6b389e5d0f67`"
+      ]
+    },
+    "glanderness/beeftv@v3.1.0": {
+      "tag": "v3.1.0",
+      "highlights": [
+        "- 3D 导演片场 V2 全面升级：Seed3D 3.0 道具、本地模型导入与一句话摆戏（1162 / 1165 / 1174 / 1179 / 1184 / 1187）：顶栏拆分为「3D 道具」与单一主入口 「导出到画布」（弹层内提供「¥0 免费导出」与「立即免费导出到画布」，底部保留云端 WAND Previs 动"
+      ]
+    },
+    "othmanadi/planning-with-files@v3.37.4": {
+      "tag": "v3.37.4",
+      "highlights": [
+        "PowerShell now falls back to the original ASCII conversion when .NET rejects a name during Unicode normalization.",
+        "[Marcello Zamproni (@Marcello00921)]( found the dropped letters in Portuguese names, fixed all five initializers and added regression tests ([#443]("
+      ]
+    },
+    "garrytan/gbrain@v0.60.896.0": {
+      "tag": "v0.60.896.0",
+      "highlights": [
+        "Two things you told GBrain both stay when they only sound alike. A fact ends when you correct it, and the corrected fact no longer gets lost when its page is saved.",
+        "A page field with a very long number, such as the ID of a post, keeps every digit. Before, it was rounded when the page was read or saved.",
+        "Purging a page no longer deletes the only copy of a file that came from your notes folder. The answer names every file it kept.",
+        "After you copy or move a brain's folder, an older copy no longer puts its text over newer text."
+      ]
+    },
+    "openclaw/openclaw@v2026.12.25": {
+      "tag": "v2026.12.25",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "upstash/context7@@upstash/context7-sdk@0.7.2": {
+      "tag": "@upstash/context7-sdk@0.7.2",
+      "highlights": [
+        "98a38b7: Library search results show each title and description on one line, also when the text contains line breaks."
+      ]
+    },
+    "pimzino/spec-workflow-mcp@v3.3.0": {
+      "tag": "v3.3.0",
+      "highlights": [
+        "Added - The dashboard asks for support now and then, in a small card in the bottom corner. It first shows two weeks after you start using the dashboard, then at"
+      ]
+    },
+    "microsoft/pyrit@v1.3.0": {
+      "tag": "v1.3.0",
+      "highlights": [
+        "**Choose what a scan runs:** a random sample from your datasets, an exact list of seed groups, or new ones that a target writes at launch (#5583, #5712, #5763).",
+        "**See problems before a scan starts.** CoPyRIT links each one to the field that fixes it (#5480, #5531, #5283).",
+        "**One error no longer ends a scan.** A run skips a broken technique and carries on with the others .",
+        "**Test your own policy.** Describe it in `foundry.assert_policy`, and the scan writes ASSERT tests for it and runs them (#4033, #5820)."
+      ]
     }
   }
 }
