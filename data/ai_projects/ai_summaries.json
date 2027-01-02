@@ -5717,6 +5717,78 @@
         "**One error no longer ends a scan.** A run skips a broken technique and carries on with the others .",
         "**Test your own policy.** Describe it in `foundry.assert_policy`, and the scan writes ASSERT tests for it and runs them (#4033, #5820)."
       ]
+    },
+    "zseven-w/craft-flow@v0.7.0": {
+      "tag": "v0.7.0",
+      "highlights": [
+        "Craft Flow 0.7.0 · Mac 正式版 [下载 Mac 正式版](https://github.com/ZSeven-W/craft-flow/releases/download/v0.7.0/Craft-Flow-0.7.0-Mac.zip) · [SHA-256](https://github.com"
+      ]
+    },
+    "google/three-live@v2.3.1": {
+      "tag": "v2.3.1",
+      "highlights": [
+        "**Robotics Release 2 — recordings, replay & native Rust CLI:**",
+        "Added `three-live-cli render --recording` for headless recorded renders. See [`docs/robotics.md`](docs/robotics.md).",
+        "**Studio XR and Project tabs:** Moved the phone QR code to the Project tab and upgraded the XR tab.",
+        "**Mobile WebGPU defaults & Studio performance:** Fixed mobile walkthrough double-rendering, picking, bookmark scrolling, and We"
+      ]
+    },
+    "pbakaus/impeccable@engine-v0.1.59": {
+      "tag": "engine-v0.1.59",
+      "highlights": [
+        "Prebuilt impeccable engine binaries (engine-v0.1.59). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.st"
+      ]
+    },
+    "seedds/nxnative@gui-v1.0.202701020244": {
+      "tag": "gui-v1.0.202701020244",
+      "highlights": [
+        "**Version:** `1.0.202701020244` (build `202701020244`)",
+        "**File:** `NxNative-1.0.202701020244.dmg`",
+        "**SHA-256:** `44be7680da2f4dd103f37515c500b1a09fd59c998a0d7fe02c9c504853604836`"
+      ]
+    },
+    "lidge-jun/opencodex@v2.100.41": {
+      "tag": "v2.100.41",
+      "highlights": [
+        "Share compatible MCP stdio connections across chats",
+        "Transcribe with gemini-transcribe-1, also as an MCP tool",
+        "Show Vercel AI Gateway Token Pass windows and skip paused keys",
+        "Support Fast and Persistent selection together"
+      ]
+    },
+    "thu-maic/openmaic@v1.8.1": {
+      "tag": "v1.8.1",
+      "highlights": [
+        "**Direct page authoring is enabled by default**: the workbench agent now authors pages directly unless you opt out via `OPENMAIC_AGENT_DIRECT_PAGE_AUTHORING=false` (or `0`).",
+        "**Custom host extensions (`host/`)**:",
+        "`WorkbenchShellExtensions.courseActions`: returns a declarative `{ primary?, menuItems? }` object instead of a raw `ReactNode`.",
+        "`BrandProvider`: `isDesktop` / `useIsDesktop()` is renamed to `hideChromeBrand` / `useHideChromeBrand()`."
+      ]
+    },
+    "garrytan/gbrain@v0.60.897.0": {
+      "tag": "v0.60.897.0",
+      "highlights": [
+        "A search that prefers recent pages went from 2.2 seconds to 0.25 on the same brain.",
+        "With 300,000 saved facts, half of the questions to `recall` find their facts in 1.2 seconds or less. Before, it was 4.9.",
+        "GBrain keeps the disk less busy between your questions: autopilot, status commands and the upkeep after a sync no longer read whole tables again and again.",
+        "Files attached to a page go when you purge the page, and a purge no longer deletes a file that something else still uses."
+      ]
+    },
+    "openclaw/openclaw@v2026.12.27": {
+      "tag": "v2026.12.27",
+      "highlights": [
+        "[Release notes]( — formatted for people.",
+        "[Changelog]( — plain Markdown for AI agents and tools."
+      ]
+    },
+    "pimzino/spec-workflow-mcp@v2027.1.0": {
+      "tag": "v2027.1.0",
+      "highlights": [
+        "`--auth password` for one password",
+        "`--auth accounts` for a team",
+        "`--auth external` if your proxy has a login",
+        "**`SPEC_WORKFLOW_ALLOW_EXTERNAL_ACCESS` has no effect any more.** Remove it, and choose a login as above."
+      ]
     }
   }
 }
